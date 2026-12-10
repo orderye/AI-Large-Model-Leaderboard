@@ -19,7 +19,9 @@ export function useModelsData(): UseModelsDataState {
 
     async function load() {
       try {
-        const res = await fetch('/data/models.json', { cache: 'no-cache' });
+        // 跟随 Vite 基址，GitHub Pages 子路径部署也能取到数据
+        const dataUrl = `${import.meta.env.BASE_URL}data/models.json`;
+        const res = await fetch(dataUrl, { cache: 'no-cache' });
         if (!res.ok) {
           throw new Error(`加载 models.json 失败 (HTTP ${res.status})`);
         }
