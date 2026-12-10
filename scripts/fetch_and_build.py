@@ -60,6 +60,13 @@ PUBLIC_OUTPUT_PATH = os.path.join(ROOT, "public", "data", "models.json")
 RADAR_PATH = os.path.join(ROOT, "data", "new_models_radar.md")
 REPORT_PATH = os.path.join(ROOT, "data", "sync_report.md")
 
+# AA 来源冲突护栏：OpenRouter rankings 内嵌的 AA 值与既有值（镜像 / 基线种子 /
+# 上次缓存）偏离超过该阈值时不覆盖，保留既有值并记入冲突清单。
+AA_CONFLICT_THRESHOLD = 10.0
+# AA Math 融合值作为通用推理分兜底时的标定上限：LiveBench 推理锚点顶端为 94→90，
+# 数学单项分再高也不应直接充当通用推理分。
+AA_MATH_REASONING_CAP = 90.0
+
 FLAGSHIP_PREFIXES = (
     "openai/",
     "anthropic/",
@@ -670,6 +677,10 @@ def main() -> None:
     # 1. 拉取全部 8 个真实公开数据源（单源失败自动回退缓存）
     # ------------------------------------------------------------------
     source_status: dict[str, dict[str, Any]] = {}
+    # OpenRouter/AA 冲突拦截清单（键 / 既有值 / OpenRouter 值 / 偏离），见 AA 护栏。
+    aa_conflicts: list[dict[str, Any]] = []
+    # OpenRouter 合并前的 AA 镜像快照（模型级护栏的既有值来源之一）。
+    _mirror_aa_intelligence: dict[str, Any] = {}
     or_data: dict[str, dict[str, Any]] = dict(cached_or)
     raw_or_items: list[dict[str, Any]] = []
 
@@ -728,11 +739,65 @@ def main() -> None:
         if "openrouter_aa" in enabled_sources:
             try:
                 aa_extra, meta = fetch_openrouter_aa()
+                _mirror_aa_intelligence = dict(live_aa["intelligence"])
+                # AA 冲突护栏：OpenRouter 内嵌 AA 值只覆盖与既有值偏离在阈值内的模型。
+                # 既有值优先级：镜像（新鲜）> 基线种子（人工）> 上次缓存；键按
+                # normalize/canonical 两种形式建索引，两种键形都拦。
+                _aa_baseline: dict[str, float] = {}
+                for _src_map in (
+                    live_aa["intelligence"],
+                    DEFAULT_AA_SEED,
+                    cached_benchmarks.get("aa_intelligence") or {},
+                ):
+                    for _k, _v in _src_map.items():
+                        for _form in (normalize_key(_k), canonical_key(_k)):
+                            _aa_baseline.setdefault(_form, float(_v))
+                _blocked_forms: set[str] = set()
+                for _k, _v in aa_extra["intelligence"].items():
+                    _base = _aa_baseline.get(
+                        _k,
+                        _aa_baseline.get(normalize_key(_k), _aa_baseline.get(canonical_key(_k))),
+                    )
+                    if _base is not None and abs(float(_v) - _base) > AA_CONFLICT_THRESHOLD:
+                        # 同一模型在 aaData 里有 slug / 规范键等多个键形，只记一次。
+                        if canonical_key(_k) in _blocked_forms:
+                            continue
+                        _blocked_forms.add(canonical_key(_k))
+                        aa_conflicts.append(
+                            {
+                                "key": str(_k),
+                                "baseline": round(_base, 1),
+                                "openrouter": round(float(_v), 1),
+                                "delta": round(float(_v) - _base, 1),
+                            }
+                        )
+                if _blocked_forms:
+                    aa_extra["intelligence"] = {
+                        _k: _v
+                        for _k, _v in aa_extra["intelligence"].items()
+                        if canonical_key(_k) not in _blocked_forms
+                    }
+                    aa_extra["intelligence_ranks"] = {
+                        _k: _v
+                        for _k, _v in aa_extra["intelligence_ranks"].items()
+                        if canonical_key(_k) not in _blocked_forms
+                    }
                 # Fresh AA index from the OpenRouter rankings page overrides the
-                # stale third-party mirror for every model it covers.
+                # stale third-party mirror for every model it covers, unless the
+                # conflict guard above blocked it.
                 live_aa["intelligence"].update(aa_extra["intelligence"])
                 live_aa["intelligence_ranks"].update(aa_extra["intelligence_ranks"])
                 source_status["openrouter_aa"] = meta
+                if _blocked_forms:
+                    source_status["openrouter_aa"]["conflicts_blocked"] = len(_blocked_forms)
+                    print(
+                        f"[WARN] OpenRouter/AA 冲突拦截 {len(_blocked_forms)} 款 "
+                        f"(偏离 > {AA_CONFLICT_THRESHOLD} 分，保留既有值): "
+                        + ", ".join(
+                            f"{c['key']} {c['baseline']}→{c['openrouter']}"
+                            for c in aa_conflicts
+                        )
+                    )
                 print(
                     f"[LIVE] OpenRouter/AA index: {meta['records']} score levels, "
                     f"{meta['models']} models"
@@ -923,6 +988,45 @@ def main() -> None:
         # (b) Artificial Analysis (AA 智力指数 + GPQA / MMLU-Pro / MATH-500 / AIME / LiveCodeBench / SciCode)
         aa_alias = aliases.get("aa") or aliases.get("arena")
         aa_idx, aa_idx_match = resolve_alias(live_aa["intelligence"], aa_alias)
+        # AA 冲突护栏（模型级兜底）：合并时按键过滤会漏掉 aaData 里的裸名 / 日期变体键
+        #（如 "mimo-v2.6-pro"、"ling-3.2-air"），但 resolve_alias 仍能通过模型别名命中它们。
+        # 此处按模型别名再核对一次：live 值与既有值偏离 > 阈值时丢弃 live 值、改用既有值。
+        if aa_idx is not None:
+            _m_base = None
+            _m_base_src = ""
+            _mir_val, _ = resolve_alias(
+                _mirror_aa_intelligence or live_aa["intelligence"], aa_alias
+            )
+            if _mir_val is not None:
+                _m_base, _m_base_src = float(_mir_val), "mirror"
+            elif DEFAULT_AA_SEED.get(mid) is not None:
+                _m_base, _m_base_src = float(DEFAULT_AA_SEED[mid]), "seed"
+            else:
+                _m_base = _lookup_cached_benchmark(
+                    cached_benchmarks.get("aa_intelligence", {}), mid, aa_alias
+                )
+                if _m_base is not None:
+                    _m_base_src = "cache"
+            if _m_base is not None and abs(float(aa_idx) - _m_base) > AA_CONFLICT_THRESHOLD:
+                if not any(
+                    c["baseline"] == round(_m_base, 1)
+                    and c["openrouter"] == round(float(aa_idx), 1)
+                    for c in aa_conflicts
+                ):
+                    aa_conflicts.append(
+                        {
+                            "key": mid,
+                            "baseline": round(_m_base, 1),
+                            "openrouter": round(float(aa_idx), 1),
+                            "delta": round(float(aa_idx) - _m_base, 1),
+                        }
+                    )
+                print(
+                    f"[WARN] AA 冲突拦截（模型级）: {mid} {_m_base}→{aa_idx}"
+                    f"（既有值来源 {_m_base_src}），保留既有值"
+                )
+                aa_idx = float(_m_base)
+                aa_idx_match = None
         aa_is_proxy = False
         if aa_idx is not None and aa_idx_match:
             owner_id = aa_owner.get(canonical_key(str(aa_idx_match)))
@@ -1030,12 +1134,18 @@ def main() -> None:
             raw_by_dim["reasoning"][mid] = float(lb_val)
             updated_cache_benchmarks["reasoning"][mid] = float(lb_val)
             live_hits["livebench"] += 1
+        elif fb_reason is not None:
+            # LiveBench 缺失时优先用缓存的上次 LiveBench 原始分，其次才用 AA Math。
+            raw_by_dim["reasoning"][mid] = fb_reason
+            detail["livebench_reasoning"] = {"value": fb_reason, "origin": "cache"}
         elif raw_aa_math[mid] is not None:
             raw_by_dim["reasoning"][mid] = raw_aa_math[mid]
+            detail["livebench_reasoning"] = {
+                "value": raw_aa_math[mid],
+                "origin": "aa_math_fallback",
+            }
         else:
-            raw_by_dim["reasoning"][mid] = fb_reason
-            if fb_reason is not None:
-                detail["livebench_reasoning"] = {"value": fb_reason, "origin": "cache"}
+            raw_by_dim["reasoning"][mid] = None
 
         # (d) 编程开发: SWE-bench Verified + LiveCodeBench (官方与 AA 合并) + LiveBench/AA Coding
         swe_val, swe_alias = resolve_alias(live_swebench, aliases.get("swebench"))
@@ -1225,9 +1335,20 @@ def main() -> None:
         [(30.0, 25.0), (55.0, 52.0), (72.0, 68.0), (84.0, 80.0), (94.0, 90.0)],
     )
     norm_reasoning: dict[str, float | None] = {}
+    reasoning_origin: dict[str, str] = {}
     for m in meta_list:
         mid = m["id"]
         prior_r = norm_aa_combined.get(mid) or model_prior.get(mid)
+        fb_r = norm_reason_fb.get(mid)
+        if norm_lb_reason.get(mid) is None and fb_r is not None:
+            # LiveBench 缺失：优先用缓存的上次 LiveBench 推理分（与离线模式同口径），
+            # 不用 AA Math 融合值直接充当通用推理分，避免数学单项分拉高通用推理。
+            if prior_r is not None:
+                norm_reasoning[mid] = round(0.45 * fb_r + 0.55 * prior_r, 1)
+            else:
+                norm_reasoning[mid] = fb_r
+            reasoning_origin[mid] = "cache"
+            continue
         live_comp = combine_normalized_sources(
             [
                 (norm_lb_reason.get(mid), 0.45),
@@ -1239,13 +1360,34 @@ def main() -> None:
             adaptive_shrinkage={1: 0.25, 2: 0.15, 3: 0.10, 4: 0.08},
         )
         if live_comp is not None:
+            if norm_lb_reason.get(mid) is None:
+                # 无 LiveBench、无缓存：AA 融合值兜底，数学分量标定值封顶，
+                # 避免 94-99 的数学分直接充当通用推理分。
+                live_comp = combine_normalized_sources(
+                    [
+                        (None, 0.45),
+                        (
+                            min(norm_aa_math.get(mid), AA_MATH_REASONING_CAP)
+                            if norm_aa_math.get(mid) is not None
+                            else None,
+                            0.25,
+                        ),
+                        (norm_aa_gpqa.get(mid), 0.18),
+                        (norm_aa_hle.get(mid), 0.12),
+                    ],
+                    prior_score=prior_r,
+                    adaptive_shrinkage={1: 0.25, 2: 0.15, 3: 0.10, 4: 0.08},
+                )
+                reasoning_origin[mid] = "aa_math_capped"
+            else:
+                reasoning_origin[mid] = "live"
             norm_reasoning[mid] = live_comp
         else:
-            fb_r = norm_reason_fb.get(mid)
             if fb_r is not None and prior_r is not None:
                 norm_reasoning[mid] = round(0.45 * fb_r + 0.55 * prior_r, 1)
             else:
                 norm_reasoning[mid] = fb_r if fb_r is not None else prior_r
+            reasoning_origin[mid] = "cache"
 
     norm_reasoning = align_dimension_spread(norm_reasoning)
 
@@ -1472,7 +1614,7 @@ def main() -> None:
         "performance_index": {"label": "硬核性能指数", "median": (54.0, 66.0), "p90": (74.0, 84.0), "max": (84.0, 92.0), "ge90": (0, 4)},
         "value_score": {"label": "API 性价比", "median": (46.0, 64.0), "p90": (70.0, 84.0), "max": (82.0, 92.0), "ge90": (0, 4)},
         "aa_intelligence": {"label": "AA 智力（标化）", "median": (54.0, 66.0), "p90": (74.0, 84.0), "max": (84.0, 92.0), "ge90": (0, 4)},
-        "reasoning": {"label": "逻辑推理", "median": (56.0, 68.0), "p90": (74.0, 84.0), "max": (84.0, 92.0), "ge90": (0, 6)},
+        "reasoning": {"label": "逻辑推理", "median": (56.0, 68.0), "p90": (74.0, 85.0), "max": (84.0, 92.0), "ge90": (0, 6)},
         "coding": {"label": "编程开发", "median": (56.0, 68.0), "p90": (74.0, 84.0), "max": (84.0, 92.0), "ge90": (0, 6)},
         "chinese": {"label": "中文写作", "median": (54.0, 68.0), "p90": (72.0, 84.0), "max": (80.0, 90.0), "ge90": (0, 4)},
         "multimodal": {"label": "多模态视觉", "median": (54.0, 68.0), "p90": (72.0, 84.0), "max": (82.0, 92.0), "ge90": (0, 6)},
@@ -1884,7 +2026,7 @@ def main() -> None:
         "updated_date": now_dt.strftime("%Y-%m-%d"),
         "model_count": len(output_models),
         "sync_mode": "offline_cache" if args.offline_cache else "live",
-        "scoring_version": "v2.6-office-gdpval",
+        "scoring_version": "v2.6-office-gdpval-b",
         "audit_passed": audit_passed,
         "sources": source_status,
         "live_hits": live_hits,
@@ -1925,6 +2067,34 @@ def main() -> None:
         f.write(radar_md + "\n")
 
     total_n = len(output_models)
+    _aa_conflict_rows: list[str] = []
+    if aa_conflicts:
+        _aa_conflict_rows = [
+            "",
+            "### AA 来源冲突拦截（OpenRouter 值偏离既有值 > 10 分，已保留既有值）",
+            "",
+            "| 模型键 | 既有值 | OpenRouter 值 | 偏离 |",
+            "| --- | --- | --- | --- |",
+        ] + [
+            f"| `{c['key']}` | {c['baseline']} | {c['openrouter']} | {c['delta']:+.1f} |"
+            for c in aa_conflicts
+        ]
+    _reasoning_counts = {
+        origin: sum(1 for v in reasoning_origin.values() if v == origin)
+        for origin in ("live", "cache", "aa_math_capped")
+    }
+    _reasoning_origin_rows = [
+        "",
+        "### 推理回退口径（LiveBench live > 缓存 > AA Math 融合值兜底）",
+        "",
+        f"- LiveBench 实测：`{_reasoning_counts['live']}` 款；缓存上次 LiveBench：`{_reasoning_counts['cache']}` 款；"
+        f"AA Math 融合值兜底（标定值封顶 {AA_MATH_REASONING_CAP:.0f} 分）：`{_reasoning_counts['aa_math_capped']}` 款。",
+    ]
+    if _reasoning_counts["aa_math_capped"]:
+        _capped_ids = [mid for mid, v in reasoning_origin.items() if v == "aa_math_capped"]
+        _reasoning_origin_rows.append(
+            f"- 兜底模型：`{'`、`'.join(_capped_ids)}`。"
+        )
     report_lines = [
         f"- **同步时间**: `{payload['updated_at']}` (`{payload['sync_mode']}` · `{payload['scoring_version']}`)",
         f"- **在榜模型**: `{total_n}` 款（归档 `{sum(1 for x in output_models if x['is_archived'])}` 款，初评 `{sum(1 for x in output_models if x['scores']['is_preliminary'])}` 款）",
@@ -1963,7 +2133,7 @@ def main() -> None:
         "",
         "| 榜 / 维度 | 中位数 | IQR | P90 | 最高 | ≥90 | 判定 |",
         "| --- | --- | --- | --- | --- | --- | --- |",
-    ] + audit_rows + [
+    ] + audit_rows + _aa_conflict_rows + _reasoning_origin_rows + [
         "",
         "### 权重扰动稳健性（各分量权重 ±10%）",
         "",
@@ -1997,6 +2167,13 @@ def main() -> None:
     for row in audit_rows:
         if "⚠️" in row:
             print(f"[AUDIT] {row}")
+    print(
+        "[INFO] 推理回退口径: "
+        f"live={sum(1 for v in reasoning_origin.values() if v == 'live')}, "
+        f"cache={sum(1 for v in reasoning_origin.values() if v == 'cache')}, "
+        f"aa_math_capped={sum(1 for v in reasoning_origin.values() if v == 'aa_math_capped')}。"
+        f"AA 冲突拦截 {len(aa_conflicts)} 款。"
+    )
 
 
 if __name__ == "__main__":

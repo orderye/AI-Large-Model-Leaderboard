@@ -1,1 +1,4 @@
-本次为离线缓存模式或 OpenRouter 不可用，跳过新模型雷达扫描。
+发现 **2** 个近 14 天新上线但尚未加入 `meta_overrides.yaml` 的旗舰厂模型：
+
+- `google/gemini-nano-banana-3` (Google: Nano Banana 3) — 上线日期: 2026-12-08
+- `qwen/qwen4-35b-a3b:tee` (Qwen: Qwen4 35B A3B (TEE)) — 上线日期: 2026-12-04
