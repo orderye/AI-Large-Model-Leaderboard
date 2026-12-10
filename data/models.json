@@ -1,6 +1,6 @@
 {
   "schema_version": "2.6.0",
-  "updated_at": "2026-12-10 03:33 UTC",
+  "updated_at": "2026-12-10 04:42 UTC",
   "updated_date": "2026-12-10",
   "model_count": 107,
   "sync_mode": "offline_cache",
@@ -70,7 +70,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 84.7,
+        "public_overall": 84.8,
         "dev_overall": 82.0,
         "performance_index": 85.0,
         "aa_overall": 60.0,
@@ -83,8 +83,8 @@
           "reasoning": 86.5,
           "coding": 83.5,
           "chinese": 80.6,
-          "multimodal": 83.3,
-          "office": 81.2
+          "multimodal": 85.3,
+          "office": 81.4
         },
         "raw_benchmarks": {
           "arena": 1545.0,
@@ -184,7 +184,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 84.6,
+        "public_overall": 84.8,
         "dev_overall": 82.9,
         "performance_index": 86.4,
         "aa_overall": 56.9,
@@ -197,7 +197,7 @@
           "reasoning": 87.7,
           "coding": 88.7,
           "chinese": 74.1,
-          "multimodal": 82.9,
+          "multimodal": 85.1,
           "office": 74.4
         },
         "raw_benchmarks": {
@@ -298,7 +298,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 84.5,
+        "public_overall": 84.8,
         "dev_overall": 82.4,
         "performance_index": 86.2,
         "aa_overall": 59.1,
@@ -311,7 +311,7 @@
           "reasoning": 87.9,
           "coding": 87.3,
           "chinese": 75.5,
-          "multimodal": 79.8,
+          "multimodal": 83.2,
           "office": 80.9
         },
         "raw_benchmarks": {
@@ -401,7 +401,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 84.1,
+        "public_overall": 84.3,
         "dev_overall": 81.4,
         "performance_index": 85.1,
         "aa_overall": 59.1,
@@ -414,8 +414,8 @@
           "reasoning": 87.9,
           "coding": 82.7,
           "chinese": 76.5,
-          "multimodal": 81.7,
-          "office": 83.3
+          "multimodal": 84.5,
+          "office": 83.5
         },
         "raw_benchmarks": {
           "arena": 1538.0,
@@ -515,7 +515,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 83.3,
+        "public_overall": 83.6,
         "dev_overall": 84.0,
         "performance_index": 86.1,
         "aa_overall": 54.6,
@@ -528,8 +528,8 @@
           "reasoning": 87.1,
           "coding": 88.2,
           "chinese": 70.6,
-          "multimodal": 78.0,
-          "office": 72.9
+          "multimodal": 81.3,
+          "office": 73.1
         },
         "raw_benchmarks": {
           "arena": 1512.0,
@@ -629,7 +629,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 82.3,
+        "public_overall": 82.6,
         "dev_overall": 81.6,
         "performance_index": 84.3,
         "aa_overall": 54.5,
@@ -642,8 +642,8 @@
           "reasoning": 87.0,
           "coding": 81.7,
           "chinese": 72.3,
-          "multimodal": 73.8,
-          "office": 81.8
+          "multimodal": 77.6,
+          "office": 81.9
         },
         "raw_benchmarks": {
           "arena": 1515.0,
@@ -743,7 +743,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 81.7,
+        "public_overall": 81.9,
         "dev_overall": 83.1,
         "performance_index": 84.5,
         "aa_overall": 54.2,
@@ -756,7 +756,7 @@
           "reasoning": 84.3,
           "coding": 86.5,
           "chinese": 68.1,
-          "multimodal": 80.5,
+          "multimodal": 83.6,
           "office": 76.7
         },
         "raw_benchmarks": {
@@ -850,7 +850,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 80.3,
+        "public_overall": 80.7,
         "dev_overall": 78.2,
         "performance_index": 81.2,
         "aa_overall": 51.4,
@@ -863,8 +863,8 @@
           "reasoning": 82.8,
           "coding": 80.6,
           "chinese": 81.6,
-          "multimodal": null,
-          "office": 69.0
+          "multimodal": 71.3,
+          "office": 68.3
         },
         "raw_benchmarks": {
           "arena": 1504.0,
@@ -872,7 +872,7 @@
           "reasoning": 88.56,
           "coding": 77.89,
           "chinese": 96.8,
-          "multimodal": null,
+          "multimodal": 85.2,
           "office": 1459.0
         },
         "benchmark_details": {
@@ -895,6 +895,10 @@
           },
           "chinese_cached": {
             "value": 96.8,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 85.2,
             "origin": "cache"
           },
           "gdpval": {
@@ -960,114 +964,6 @@
       ]
     },
     {
-      "id": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "provider": "Google",
-      "region": "US",
-      "release_date": "2026-11-18",
-      "is_archived": false,
-      "tier_column": "overseas_closed",
-      "scores": {
-        "public_overall": 79.4,
-        "dev_overall": 79.7,
-        "performance_index": 80.3,
-        "aa_overall": 50.4,
-        "aa_official_rank": null,
-        "value_score": 58.4,
-        "speed_score": 59.7,
-        "sub_scores": {
-          "arena": 83.3,
-          "aa_intelligence": 77.7,
-          "reasoning": 80.9,
-          "coding": 83.4,
-          "chinese": 68.4,
-          "multimodal": 80.9,
-          "office": 74.8
-        },
-        "raw_benchmarks": {
-          "arena": 1506.0,
-          "aa_intelligence": 50.4,
-          "reasoning": 87.12,
-          "coding": 88.21,
-          "chinese": 92.0,
-          "multimodal": 90.0,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1506.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 50.4,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 87.12,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 88.21,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 92.0,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 90.0,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "google/gemini-4-neon"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "Google 2026.11 敏捷多模态主力，1M 上下文吞吐飞快，兼顾代码与音视频理解。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "敏捷开发",
-          "音视频理解",
-          "百万长文",
-          "免费可用"
-        ],
-        "not_for": [
-          "国内直接访问"
-        ],
-        "official_url": "https://aistudio.google.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 3.0,
-          "output": 15.0
-        },
-        "speed_tps": 128,
-        "ttft_sec": 0.42,
-        "blended_price_usd_per_1m": 6.0
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "极速多模态",
-        "百万上下文",
-        "免费可用"
-      ]
-    },
-    {
       "id": "qwen4-max",
       "name": "通义 Qwen4 Max",
       "provider": "阿里云",
@@ -1076,7 +972,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 79.4,
+        "public_overall": 79.7,
         "dev_overall": 77.9,
         "performance_index": 80.0,
         "aa_overall": 50.6,
@@ -1089,8 +985,8 @@
           "reasoning": 81.1,
           "coding": 81.1,
           "chinese": 81.4,
-          "multimodal": 71.7,
-          "office": 81.5
+          "multimodal": 75.5,
+          "office": 81.7
         },
         "raw_benchmarks": {
           "arena": 1495.0,
@@ -1182,6 +1078,114 @@
       ]
     },
     {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "Google",
+      "region": "US",
+      "release_date": "2026-11-18",
+      "is_archived": false,
+      "tier_column": "overseas_closed",
+      "scores": {
+        "public_overall": 79.6,
+        "dev_overall": 79.7,
+        "performance_index": 80.3,
+        "aa_overall": 50.4,
+        "aa_official_rank": null,
+        "value_score": 58.4,
+        "speed_score": 59.7,
+        "sub_scores": {
+          "arena": 83.3,
+          "aa_intelligence": 77.7,
+          "reasoning": 80.9,
+          "coding": 83.4,
+          "chinese": 68.4,
+          "multimodal": 83.2,
+          "office": 74.8
+        },
+        "raw_benchmarks": {
+          "arena": 1506.0,
+          "aa_intelligence": 50.4,
+          "reasoning": 87.12,
+          "coding": 88.21,
+          "chinese": 92.0,
+          "multimodal": 90.0,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1506.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 50.4,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 87.12,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 88.21,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 92.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 90.0,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "google/gemini-4-neon"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "Google 2026.11 敏捷多模态主力，1M 上下文吞吐飞快，兼顾代码与音视频理解。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "敏捷开发",
+          "音视频理解",
+          "百万长文",
+          "免费可用"
+        ],
+        "not_for": [
+          "国内直接访问"
+        ],
+        "official_url": "https://aistudio.google.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 3.0,
+          "output": 15.0
+        },
+        "speed_tps": 128,
+        "ttft_sec": 0.42,
+        "blended_price_usd_per_1m": 6.0
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "极速多模态",
+        "百万上下文",
+        "免费可用"
+      ]
+    },
+    {
       "id": "claude-fable-5.2",
       "name": "Claude Fable 5.2",
       "provider": "Anthropic",
@@ -1190,7 +1194,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 78.5,
+        "public_overall": 78.8,
         "dev_overall": 77.3,
         "performance_index": 79.3,
         "aa_overall": 49.2,
@@ -1203,8 +1207,8 @@
           "reasoning": 81.8,
           "coding": 83.3,
           "chinese": 69.8,
-          "multimodal": 70.5,
-          "office": 80.3
+          "multimodal": 74.2,
+          "office": 80.5
         },
         "raw_benchmarks": {
           "arena": 1514.0,
@@ -1304,7 +1308,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 78.4,
+        "public_overall": 78.7,
         "dev_overall": 78.9,
         "performance_index": 80.3,
         "aa_overall": 50.4,
@@ -1317,8 +1321,8 @@
           "reasoning": 80.9,
           "coding": 83.4,
           "chinese": 66.5,
-          "multimodal": 78.4,
-          "office": 74.9
+          "multimodal": 81.7,
+          "office": 75.1
         },
         "raw_benchmarks": {
           "arena": 1496.0,
@@ -1417,7 +1421,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 78.0,
+        "public_overall": 78.6,
         "dev_overall": 76.1,
         "performance_index": 79.0,
         "aa_overall": 50.2,
@@ -1430,7 +1434,7 @@
           "reasoning": 80.4,
           "coding": 80.5,
           "chinese": 80.3,
-          "multimodal": null,
+          "multimodal": 71.9,
           "office": 77.9
         },
         "raw_benchmarks": {
@@ -1439,7 +1443,7 @@
           "reasoning": 86.72,
           "coding": 81.19,
           "chinese": 96.2,
-          "multimodal": null,
+          "multimodal": 85.6,
           "office": null
         },
         "benchmark_details": {
@@ -1462,6 +1466,10 @@
           },
           "chinese_cached": {
             "value": 96.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 85.6,
             "origin": "cache"
           },
           "openrouter": {
@@ -1522,7 +1530,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 77.9,
+        "public_overall": 78.2,
         "dev_overall": 76.3,
         "performance_index": 78.4,
         "aa_overall": 50.0,
@@ -1535,7 +1543,7 @@
           "reasoning": 80.0,
           "coding": 80.1,
           "chinese": 80.7,
-          "multimodal": 69.1,
+          "multimodal": 72.7,
           "office": 77.6
         },
         "raw_benchmarks": {
@@ -1630,7 +1638,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 76.8,
+        "public_overall": 77.1,
         "dev_overall": 77.8,
         "performance_index": 78.6,
         "aa_overall": 51.3,
@@ -1643,8 +1651,8 @@
           "reasoning": 77.1,
           "coding": 79.2,
           "chinese": 65.7,
-          "multimodal": 71.4,
-          "office": 66.7
+          "multimodal": 75.2,
+          "office": 66.9
         },
         "raw_benchmarks": {
           "arena": 1498.0,
@@ -1744,7 +1752,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 76.2,
+        "public_overall": 76.4,
         "dev_overall": 78.7,
         "performance_index": 78.6,
         "aa_overall": 49.4,
@@ -1757,8 +1765,8 @@
           "reasoning": 79.6,
           "coding": 82.2,
           "chinese": 63.6,
-          "multimodal": 73.8,
-          "office": 64.7
+          "multimodal": 77.1,
+          "office": 64.9
         },
         "raw_benchmarks": {
           "arena": 1488.0,
@@ -1857,7 +1865,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 75.7,
+        "public_overall": 76.0,
         "dev_overall": 77.0,
         "performance_index": 78.7,
         "aa_overall": 50.1,
@@ -1870,8 +1878,8 @@
           "reasoning": 80.2,
           "coding": 80.2,
           "chinese": 57.2,
-          "multimodal": 73.1,
-          "office": 77.3
+          "multimodal": 76.6,
+          "office": 77.5
         },
         "raw_benchmarks": {
           "arena": 1494.0,
@@ -1971,7 +1979,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 75.2,
+        "public_overall": 75.4,
         "dev_overall": 73.9,
         "performance_index": 75.1,
         "aa_overall": 48.2,
@@ -1984,7 +1992,7 @@
           "reasoning": 77.9,
           "coding": 74.6,
           "chinese": 78.3,
-          "multimodal": 66.3,
+          "multimodal": 69.6,
           "office": 75.5
         },
         "raw_benchmarks": {
@@ -2079,7 +2087,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 74.2,
+        "public_overall": 74.5,
         "dev_overall": 73.2,
         "performance_index": 74.7,
         "aa_overall": 46.5,
@@ -2092,8 +2100,8 @@
           "reasoning": 75.6,
           "coding": 79.1,
           "chinese": 78.6,
-          "multimodal": 63.1,
-          "office": 80.7
+          "multimodal": 66.6,
+          "office": 80.8
         },
         "raw_benchmarks": {
           "arena": 1478.0,
@@ -2204,7 +2212,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 73.9,
+        "public_overall": 74.2,
         "dev_overall": 76.9,
         "performance_index": 80.6,
         "aa_overall": 51.8,
@@ -2217,7 +2225,7 @@
           "reasoning": 78.8,
           "coding": 81.9,
           "chinese": 58.8,
-          "multimodal": 67.1,
+          "multimodal": 70.5,
           "office": 68.8
         },
         "raw_benchmarks": {
@@ -2311,7 +2319,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 72.7,
+        "public_overall": 72.9,
         "dev_overall": 71.8,
         "performance_index": 72.6,
         "aa_overall": 46.2,
@@ -2324,7 +2332,7 @@
           "reasoning": 74.4,
           "coding": 74.3,
           "chinese": 78.8,
-          "multimodal": 64.8,
+          "multimodal": 68.1,
           "office": 73.2
         },
         "raw_benchmarks": {
@@ -2419,7 +2427,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 72.5,
+        "public_overall": 72.8,
         "dev_overall": 72.1,
         "performance_index": 72.8,
         "aa_overall": 46.8,
@@ -2432,7 +2440,7 @@
           "reasoning": 73.2,
           "coding": 73.9,
           "chinese": 74.9,
-          "multimodal": 63.9,
+          "multimodal": 67.3,
           "office": 72.8
         },
         "raw_benchmarks": {
@@ -2527,7 +2535,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 72.0,
+        "public_overall": 72.3,
         "dev_overall": 74.7,
         "performance_index": 75.1,
         "aa_overall": 48.2,
@@ -2540,7 +2548,7 @@
           "reasoning": 74.7,
           "coding": 78.2,
           "chinese": 56.6,
-          "multimodal": 62.6,
+          "multimodal": 66.1,
           "office": 67.6
         },
         "raw_benchmarks": {
@@ -2634,7 +2642,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 71.3,
+        "public_overall": 71.5,
         "dev_overall": 72.0,
         "performance_index": 71.9,
         "aa_overall": 45.6,
@@ -2647,8 +2655,8 @@
           "reasoning": 74.1,
           "coding": 74.1,
           "chinese": 73.1,
-          "multimodal": 59.0,
-          "office": 75.7
+          "multimodal": 62.3,
+          "office": 75.9
         },
         "raw_benchmarks": {
           "arena": 1474.0,
@@ -2740,6 +2748,127 @@
       ]
     },
     {
+      "id": "glm-5.3-open",
+      "name": "GLM-5.3 (开源版)",
+      "provider": "智谱 AI",
+      "region": "CN",
+      "release_date": "2026-08-18",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 71.0,
+        "dev_overall": 71.5,
+        "performance_index": 71.6,
+        "aa_overall": 44.2,
+        "aa_official_rank": null,
+        "value_score": 84.5,
+        "speed_score": 50.2,
+        "sub_scores": {
+          "arena": 70.2,
+          "aa_intelligence": 65.7,
+          "reasoning": 73.7,
+          "coding": 77.9,
+          "chinese": 74.0,
+          "multimodal": 63.4,
+          "office": 69.6
+        },
+        "raw_benchmarks": {
+          "arena": 1464.0,
+          "aa_intelligence": 44.2,
+          "reasoning": 85.67,
+          "coding": 91.61,
+          "chinese": 94.8,
+          "multimodal": 83.2,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1464.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 44.2,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 85.67,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 91.61,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 94.8,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 83.2,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "z-ai/glm-5.3"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "HF 热榜爆款！月下载 61 万+、2500+ Likes，智谱最新开源 MoE 底座，代码与 Agent 工具调用极强。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "HF热榜开源",
+          "Agent开发",
+          "国内直连"
+        ],
+        "not_for": [
+          "单卡消费级显存"
+        ],
+        "official_url": "https://huggingface.co/zai-org/GLM-5.3"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 355,
+        "params_active_b": 32,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.07,
+          "output": 1.4
+        },
+        "speed_tps": 96,
+        "ttft_sec": 0.48,
+        "blended_price_usd_per_1m": 0.402
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 196,
+        "ollama_cmd": "ollama run glm5.3",
+        "vllm_cmd": "vllm serve zai-org/GLM-5.3 --tensor-parallel-size 4",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "zai-org/GLM-5.3",
+          "url": "https://huggingface.co/zai-org/GLM-5.3",
+          "downloads_30d": 615856,
+          "likes": 2523,
+          "gated": false,
+          "license": "other",
+          "last_modified": "2026-10-14",
+          "download_cmd": "huggingface-cli download zai-org/GLM-5.3",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "HF热榜",
+        "百万上下文",
+        "MIT协议"
+      ]
+    },
+    {
       "id": "meta-muse-spark-open",
       "name": "Meta Muse Spark Open",
       "provider": "Meta",
@@ -2748,7 +2877,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 70.6,
+        "public_overall": 70.9,
         "dev_overall": 72.7,
         "performance_index": 73.2,
         "aa_overall": 46.4,
@@ -2761,8 +2890,8 @@
           "reasoning": 74.8,
           "coding": 75.2,
           "chinese": 55.4,
-          "multimodal": 64.4,
-          "office": 59.8
+          "multimodal": 67.8,
+          "office": 60.0
         },
         "raw_benchmarks": {
           "arena": 1478.0,
@@ -2853,6 +2982,110 @@
         "Meta开源旗舰",
         "百万上下文",
         "多模态强"
+      ]
+    },
+    {
+      "id": "doubao-seed-2.1",
+      "name": "豆包 Seed 2.1 Turbo",
+      "provider": "字节跳动",
+      "region": "CN",
+      "release_date": "2026-08-12",
+      "is_archived": false,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 70.8,
+        "dev_overall": 70.0,
+        "performance_index": 70.1,
+        "aa_overall": 45.2,
+        "aa_official_rank": null,
+        "value_score": 63.9,
+        "speed_score": 62.8,
+        "sub_scores": {
+          "arena": 72.3,
+          "aa_intelligence": 68.1,
+          "reasoning": 72.5,
+          "coding": 70.4,
+          "chinese": 76.3,
+          "multimodal": 64.7,
+          "office": 71.7
+        },
+        "raw_benchmarks": {
+          "arena": 1472.0,
+          "aa_intelligence": 45.2,
+          "reasoning": 80.5,
+          "coding": null,
+          "chinese": 95.6,
+          "multimodal": 83.8,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1472.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 45.2,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 80.5,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 95.6,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 83.8,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "bytedance-seed/seed-2-1-turbo"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "字节跳动 2026 新一代豆包 Seed 旗舰，代码与中文体感双优，吐字极快且价格亲民。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "日常聊天",
+          "中文写作",
+          "代码助手",
+          "性价比 API"
+        ],
+        "not_for": [
+          "开源私有化"
+        ],
+        "official_url": "https://www.doubao.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 262,
+        "api_pricing_usd_per_1m": {
+          "input": 0.5,
+          "output": 2.5
+        },
+        "speed_tps": 135,
+        "ttft_sec": 0.34,
+        "blended_price_usd_per_1m": 1.0
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "国内直连",
+        "性价比之王",
+        "免费可用"
       ]
     },
     {
@@ -2966,227 +3199,6 @@
       ]
     },
     {
-      "id": "doubao-seed-2.1",
-      "name": "豆包 Seed 2.1 Turbo",
-      "provider": "字节跳动",
-      "region": "CN",
-      "release_date": "2026-08-12",
-      "is_archived": false,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 70.5,
-        "dev_overall": 70.0,
-        "performance_index": 70.1,
-        "aa_overall": 45.2,
-        "aa_official_rank": null,
-        "value_score": 63.9,
-        "speed_score": 62.8,
-        "sub_scores": {
-          "arena": 72.3,
-          "aa_intelligence": 68.1,
-          "reasoning": 72.5,
-          "coding": 70.4,
-          "chinese": 76.3,
-          "multimodal": 61.2,
-          "office": 71.7
-        },
-        "raw_benchmarks": {
-          "arena": 1472.0,
-          "aa_intelligence": 45.2,
-          "reasoning": 80.5,
-          "coding": null,
-          "chinese": 95.6,
-          "multimodal": 83.8,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1472.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 45.2,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 80.5,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 95.6,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 83.8,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "bytedance-seed/seed-2-1-turbo"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "字节跳动 2026 新一代豆包 Seed 旗舰，代码与中文体感双优，吐字极快且价格亲民。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "日常聊天",
-          "中文写作",
-          "代码助手",
-          "性价比 API"
-        ],
-        "not_for": [
-          "开源私有化"
-        ],
-        "official_url": "https://www.doubao.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 262,
-        "api_pricing_usd_per_1m": {
-          "input": 0.5,
-          "output": 2.5
-        },
-        "speed_tps": 135,
-        "ttft_sec": 0.34,
-        "blended_price_usd_per_1m": 1.0
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "国内直连",
-        "性价比之王",
-        "免费可用"
-      ]
-    },
-    {
-      "id": "glm-5.3-open",
-      "name": "GLM-5.3 (开源版)",
-      "provider": "智谱 AI",
-      "region": "CN",
-      "release_date": "2026-08-18",
-      "is_archived": false,
-      "tier_column": "open_source",
-      "scores": {
-        "public_overall": 70.4,
-        "dev_overall": 71.5,
-        "performance_index": 71.6,
-        "aa_overall": 44.2,
-        "aa_official_rank": null,
-        "value_score": 84.5,
-        "speed_score": 50.2,
-        "sub_scores": {
-          "arena": 70.2,
-          "aa_intelligence": 65.7,
-          "reasoning": 73.7,
-          "coding": 77.9,
-          "chinese": 74.0,
-          "multimodal": null,
-          "office": 69.6
-        },
-        "raw_benchmarks": {
-          "arena": 1464.0,
-          "aa_intelligence": 44.2,
-          "reasoning": 85.67,
-          "coding": 91.61,
-          "chinese": 94.8,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1464.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 44.2,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 85.67,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 91.61,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 94.8,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "z-ai/glm-5.3"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "HF 热榜爆款！月下载 61 万+、2500+ Likes，智谱最新开源 MoE 底座，代码与 Agent 工具调用极强。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "HF热榜开源",
-          "Agent开发",
-          "国内直连"
-        ],
-        "not_for": [
-          "单卡消费级显存"
-        ],
-        "official_url": "https://huggingface.co/zai-org/GLM-5.3"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 355,
-        "params_active_b": 32,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 0.07,
-          "output": 1.4
-        },
-        "speed_tps": 96,
-        "ttft_sec": 0.48,
-        "blended_price_usd_per_1m": 0.402
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 196,
-        "ollama_cmd": "ollama run glm5.3",
-        "vllm_cmd": "vllm serve zai-org/GLM-5.3 --tensor-parallel-size 4",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "zai-org/GLM-5.3",
-          "url": "https://huggingface.co/zai-org/GLM-5.3",
-          "downloads_30d": 615856,
-          "likes": 2523,
-          "gated": false,
-          "license": "other",
-          "last_modified": "2026-10-14",
-          "download_cmd": "huggingface-cli download zai-org/GLM-5.3",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "HF热榜",
-        "百万上下文",
-        "MIT协议"
-      ]
-    },
-    {
       "id": "step-5",
       "name": "跃问 Step-5",
       "provider": "阶跃星辰",
@@ -3195,7 +3207,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 70.2,
+        "public_overall": 69.9,
         "dev_overall": 68.4,
         "performance_index": 69.0,
         "aa_overall": 44.5,
@@ -3208,7 +3220,7 @@
           "reasoning": 72.0,
           "coding": 69.3,
           "chinese": 75.1,
-          "multimodal": null,
+          "multimodal": 66.6,
           "office": 70.5
         },
         "raw_benchmarks": {
@@ -3217,7 +3229,7 @@
           "reasoning": 81.2,
           "coding": null,
           "chinese": 95.2,
-          "multimodal": null,
+          "multimodal": 84.5,
           "office": null
         },
         "benchmark_details": {
@@ -3238,12 +3250,16 @@
             "value": 95.2,
             "origin": "cache"
           },
+          "multimodal_cached": {
+            "value": 84.5,
+            "origin": "cache"
+          },
           "openrouter": {
             "origin": "cache",
             "matched": "stepfun/step-5"
           }
         },
-        "is_preliminary": true
+        "is_preliminary": false
       },
       "consumer_meta": {
         "one_liner": "阶跃星辰 2026.11 百万上下文多模态新旗舰，中文文学创意与视觉理解俱佳，海外基准补测中。",
@@ -3284,6 +3300,113 @@
         "2026.11上新",
         "国内直连",
         "写作强"
+      ]
+    },
+    {
+      "id": "inclusionai-ling-3.2-air",
+      "name": "蚂蚁百灵 Ling 3.2 Air",
+      "provider": "蚂蚁集团",
+      "region": "CN",
+      "release_date": "2026-11-25",
+      "is_archived": false,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 69.9,
+        "dev_overall": 69.2,
+        "performance_index": 69.7,
+        "aa_overall": 44.6,
+        "aa_official_rank": null,
+        "value_score": 71.9,
+        "speed_score": 57.2,
+        "sub_scores": {
+          "arena": 70.7,
+          "aa_intelligence": 66.9,
+          "reasoning": 71.6,
+          "coding": 71.5,
+          "chinese": 75.0,
+          "multimodal": 61.5,
+          "office": 70.5
+        },
+        "raw_benchmarks": {
+          "arena": 1466.0,
+          "aa_intelligence": 44.6,
+          "reasoning": 79.8,
+          "coding": 74.8,
+          "chinese": 95.2,
+          "multimodal": 82.5,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1466.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 44.6,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 79.8,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 74.8,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 95.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 82.5,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "inclusionai/ling-3.2-air"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "蚂蚁集团 InclusionAI 2026.11 百灵 3.2 新一代主力，金融/医疗合规问答与中文推理扎实。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "金融医疗问答",
+          "中文推理",
+          "国内直连"
+        ],
+        "not_for": [
+          "海外冷门语种"
+        ],
+        "official_url": "https://inclusionai.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 262,
+        "api_pricing_usd_per_1m": {
+          "input": 0.5,
+          "output": 1.0
+        },
+        "speed_tps": 114,
+        "ttft_sec": 0.38,
+        "blended_price_usd_per_1m": 0.625
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "2026.11上新",
+        "国内直连",
+        "金融医疗强"
       ]
     },
     {
@@ -3415,113 +3538,6 @@
       ]
     },
     {
-      "id": "inclusionai-ling-3.2-air",
-      "name": "蚂蚁百灵 Ling 3.2 Air",
-      "provider": "蚂蚁集团",
-      "region": "CN",
-      "release_date": "2026-11-25",
-      "is_archived": false,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 69.6,
-        "dev_overall": 69.2,
-        "performance_index": 69.7,
-        "aa_overall": 44.6,
-        "aa_official_rank": null,
-        "value_score": 71.9,
-        "speed_score": 57.2,
-        "sub_scores": {
-          "arena": 70.7,
-          "aa_intelligence": 66.9,
-          "reasoning": 71.6,
-          "coding": 71.5,
-          "chinese": 75.0,
-          "multimodal": 58.1,
-          "office": 70.5
-        },
-        "raw_benchmarks": {
-          "arena": 1466.0,
-          "aa_intelligence": 44.6,
-          "reasoning": 79.8,
-          "coding": 74.8,
-          "chinese": 95.2,
-          "multimodal": 82.5,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1466.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 44.6,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 79.8,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 74.8,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 95.2,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 82.5,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "inclusionai/ling-3.2-air"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "蚂蚁集团 InclusionAI 2026.11 百灵 3.2 新一代主力，金融/医疗合规问答与中文推理扎实。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "金融医疗问答",
-          "中文推理",
-          "国内直连"
-        ],
-        "not_for": [
-          "海外冷门语种"
-        ],
-        "official_url": "https://inclusionai.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 262,
-        "api_pricing_usd_per_1m": {
-          "input": 0.5,
-          "output": 1.0
-        },
-        "speed_tps": 114,
-        "ttft_sec": 0.38,
-        "blended_price_usd_per_1m": 0.625
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "2026.11上新",
-        "国内直连",
-        "金融医疗强"
-      ]
-    },
-    {
       "id": "glm-5-open",
       "name": "GLM-5 (开源旗舰)",
       "provider": "智谱 AI",
@@ -3530,7 +3546,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 68.9,
+        "public_overall": 69.4,
         "dev_overall": 68.1,
         "performance_index": 69.6,
         "aa_overall": 44.2,
@@ -3543,7 +3559,7 @@
           "reasoning": 73.7,
           "coding": 70.7,
           "chinese": 73.3,
-          "multimodal": null,
+          "multimodal": 61.3,
           "office": 69.3
         },
         "raw_benchmarks": {
@@ -3552,7 +3568,7 @@
           "reasoning": 85.67,
           "coding": 72.8,
           "chinese": 94.6,
-          "multimodal": null,
+          "multimodal": 82.4,
           "office": null
         },
         "benchmark_details": {
@@ -3575,6 +3591,10 @@
           },
           "chinese_cached": {
             "value": 94.6,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 82.4,
             "origin": "cache"
           },
           "openrouter": {
@@ -3664,7 +3684,7 @@
       "is_archived": true,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 68.5,
+        "public_overall": 68.7,
         "dev_overall": 69.0,
         "performance_index": 71.3,
         "aa_overall": 44.5,
@@ -3677,7 +3697,7 @@
           "reasoning": 77.3,
           "coding": 71.3,
           "chinese": 64.3,
-          "multimodal": 63.0,
+          "multimodal": 66.4,
           "office": 65.2
         },
         "raw_benchmarks": {
@@ -3766,7 +3786,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 68.0,
+        "public_overall": 68.2,
         "dev_overall": 72.8,
         "performance_index": 71.2,
         "aa_overall": 44.2,
@@ -3779,7 +3799,7 @@
           "reasoning": 74.6,
           "coding": 75.1,
           "chinese": 58.3,
-          "multimodal": 57.1,
+          "multimodal": 60.3,
           "office": 63.7
         },
         "raw_benchmarks": {
@@ -3873,7 +3893,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 67.0,
+        "public_overall": 67.3,
         "dev_overall": 65.4,
         "performance_index": 66.0,
         "aa_overall": 42.8,
@@ -3886,7 +3906,7 @@
           "reasoning": 68.3,
           "coding": 67.7,
           "chinese": 70.2,
-          "multimodal": 68.9,
+          "multimodal": 72.4,
           "office": 66.8
         },
         "raw_benchmarks": {
@@ -3977,7 +3997,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 66.6,
+        "public_overall": 66.9,
         "dev_overall": 68.1,
         "performance_index": 67.0,
         "aa_overall": 42.8,
@@ -3990,7 +4010,7 @@
           "reasoning": 72.1,
           "coding": 67.0,
           "chinese": 70.0,
-          "multimodal": 56.7,
+          "multimodal": 59.7,
           "office": 66.7
         },
         "raw_benchmarks": {
@@ -4072,107 +4092,6 @@
       ]
     },
     {
-      "id": "openai-o3",
-      "name": "OpenAI o3",
-      "provider": "OpenAI",
-      "region": "US",
-      "release_date": "2025-04-16",
-      "is_archived": true,
-      "tier_column": "overseas_closed",
-      "scores": {
-        "public_overall": 65.9,
-        "dev_overall": 63.3,
-        "performance_index": 66.9,
-        "aa_overall": 42.8,
-        "aa_official_rank": null,
-        "value_score": 47.1,
-        "speed_score": 26.4,
-        "sub_scores": {
-          "arena": 60.1,
-          "aa_intelligence": 62.9,
-          "reasoning": 74.6,
-          "coding": 63.8,
-          "chinese": 69.2,
-          "multimodal": 66.6,
-          "office": 64.8
-        },
-        "raw_benchmarks": {
-          "arena": 1428.0,
-          "aa_intelligence": 42.8,
-          "reasoning": 91.5,
-          "coding": 58.4,
-          "chinese": 1455.9,
-          "multimodal": 1303.4,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1428.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 42.8,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 91.5,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 58.4,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 1455.9,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 1303.4,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "openai/o3"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年初代慢思考深度推理王者，历史参考意义极高。",
-        "access_type": "proxy_needed",
-        "has_free_tier": false,
-        "best_for": [
-          "2025 推理里程碑"
-        ],
-        "official_url": "https://chatgpt.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 200,
-        "api_pricing_usd_per_1m": {
-          "input": 2.0,
-          "output": 8.0
-        },
-        "speed_tps": 55,
-        "ttft_sec": 4.5,
-        "blended_price_usd_per_1m": 3.5
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "推理先驱",
-        "历史归档"
-      ]
-    },
-    {
       "id": "qwen3.5-122b-a10b",
       "name": "Qwen3.5-122B-A10B",
       "provider": "阿里云",
@@ -4181,7 +4100,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 65.8,
+        "public_overall": 66.6,
         "dev_overall": 66.1,
         "performance_index": 66.2,
         "aa_overall": 42.8,
@@ -4194,7 +4113,7 @@
           "reasoning": 70.2,
           "coding": 66.4,
           "chinese": 71.1,
-          "multimodal": null,
+          "multimodal": 61.8,
           "office": 66.9
         },
         "raw_benchmarks": {
@@ -4203,7 +4122,7 @@
           "reasoning": 81.44,
           "coding": null,
           "chinese": 94.2,
-          "multimodal": null,
+          "multimodal": 82.8,
           "office": null
         },
         "benchmark_details": {
@@ -4222,6 +4141,10 @@
           },
           "chinese_cached": {
             "value": 94.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 82.8,
             "origin": "cache"
           },
           "openrouter": {
@@ -4308,6 +4231,107 @@
       ]
     },
     {
+      "id": "openai-o3",
+      "name": "OpenAI o3",
+      "provider": "OpenAI",
+      "region": "US",
+      "release_date": "2025-04-16",
+      "is_archived": true,
+      "tier_column": "overseas_closed",
+      "scores": {
+        "public_overall": 66.0,
+        "dev_overall": 63.3,
+        "performance_index": 66.9,
+        "aa_overall": 42.8,
+        "aa_official_rank": null,
+        "value_score": 47.1,
+        "speed_score": 26.4,
+        "sub_scores": {
+          "arena": 60.1,
+          "aa_intelligence": 62.9,
+          "reasoning": 74.6,
+          "coding": 63.8,
+          "chinese": 69.2,
+          "multimodal": 67.1,
+          "office": 64.8
+        },
+        "raw_benchmarks": {
+          "arena": 1428.0,
+          "aa_intelligence": 42.8,
+          "reasoning": 91.5,
+          "coding": 58.4,
+          "chinese": 1455.9,
+          "multimodal": 1303.4,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1428.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 42.8,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 91.5,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 58.4,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 1455.9,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 1303.4,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "openai/o3"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2025 年初代慢思考深度推理王者，历史参考意义极高。",
+        "access_type": "proxy_needed",
+        "has_free_tier": false,
+        "best_for": [
+          "2025 推理里程碑"
+        ],
+        "official_url": "https://chatgpt.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 200,
+        "api_pricing_usd_per_1m": {
+          "input": 2.0,
+          "output": 8.0
+        },
+        "speed_tps": 55,
+        "ttft_sec": 4.5,
+        "blended_price_usd_per_1m": 3.5
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "推理先驱",
+        "历史归档"
+      ]
+    },
+    {
       "id": "iflytek-spark-x1.5",
       "name": "讯飞星火 X1.5",
       "provider": "科大讯飞",
@@ -4316,7 +4340,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 65.5,
+        "public_overall": 65.7,
         "dev_overall": 64.3,
         "performance_index": 65.3,
         "aa_overall": 42.4,
@@ -4329,7 +4353,7 @@
           "reasoning": 68.2,
           "coding": 67.4,
           "chinese": 72.4,
-          "multimodal": 53.9,
+          "multimodal": 56.8,
           "office": 66.9
         },
         "raw_benchmarks": {
@@ -4420,7 +4444,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 65.1,
+        "public_overall": 65.3,
         "dev_overall": 66.2,
         "performance_index": 65.0,
         "aa_overall": 42.2,
@@ -4433,8 +4457,8 @@
           "reasoning": 67.2,
           "coding": 67.8,
           "chinese": 67.0,
-          "multimodal": 61.4,
-          "office": 69.0
+          "multimodal": 64.7,
+          "office": 69.2
         },
         "raw_benchmarks": {
           "arena": 1448.0,
@@ -4528,6 +4552,122 @@
       ]
     },
     {
+      "id": "meituan-longcat-2.5",
+      "name": "美团 LongCat 2.5",
+      "provider": "美团",
+      "region": "CN",
+      "release_date": "2026-11-15",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 65.3,
+        "dev_overall": 65.3,
+        "performance_index": 64.9,
+        "aa_overall": 42.0,
+        "aa_official_rank": null,
+        "value_score": 73.3,
+        "speed_score": 57.9,
+        "sub_scores": {
+          "arena": 66.3,
+          "aa_intelligence": 60.8,
+          "reasoning": 67.5,
+          "coding": 67.9,
+          "chinese": 70.7,
+          "multimodal": 57.8,
+          "office": 65.9
+        },
+        "raw_benchmarks": {
+          "arena": 1450.0,
+          "aa_intelligence": 42.0,
+          "reasoning": 77.6,
+          "coding": 73.4,
+          "chinese": 94.2,
+          "multimodal": 81.6,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1450.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 42.0,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 77.6,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 73.4,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 94.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 81.6,
+            "origin": "cache"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "魔搭社区热门开源新秀！美团龙猫 LongCat 2.5，中文生活服务、Agent 规划与代码表现均衡。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "魔搭热门",
+          "中文Agent",
+          "国内直连"
+        ],
+        "not_for": [
+          "海外冷门语种"
+        ],
+        "official_url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 180,
+        "params_active_b": 18,
+        "context_window_k": 256,
+        "api_pricing_usd_per_1m": {
+          "input": 0.16,
+          "output": 0.56
+        },
+        "speed_tps": 115,
+        "ttft_sec": 0.36,
+        "blended_price_usd_per_1m": 0.26
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 98,
+        "ollama_cmd": "ollama run longcat:2.5",
+        "vllm_cmd": "vllm serve meituan-longcat/LongCat-2.5",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "modelscope": {
+          "repo_id": "meituan-longcat/LongCat-2.5",
+          "url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5",
+          "downloads": 977,
+          "stars": 167,
+          "license": "mit",
+          "last_modified": "2026-11-10",
+          "download_cmd": "modelscope download --model meituan-longcat/LongCat-2.5",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "魔搭热门",
+        "美团开源",
+        "国内直连"
+      ]
+    },
+    {
       "id": "nvidia-nemotron-3.5-super-vl",
       "name": "Nemotron 3.5 Super VL",
       "provider": "NVIDIA",
@@ -4536,7 +4676,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 65.0,
+        "public_overall": 65.2,
         "dev_overall": 68.7,
         "performance_index": 67.8,
         "aa_overall": 43.6,
@@ -4549,8 +4689,8 @@
           "reasoning": 69.9,
           "coding": 70.1,
           "chinese": 48.5,
-          "multimodal": 63.8,
-          "office": 48.2
+          "multimodal": 67.0,
+          "office": 48.4
         },
         "raw_benchmarks": {
           "arena": 1452.0,
@@ -4663,7 +4803,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 64.9,
+        "public_overall": 65.1,
         "dev_overall": 68.4,
         "performance_index": 68.1,
         "aa_overall": 44.0,
@@ -4676,7 +4816,7 @@
           "reasoning": 70.1,
           "coding": 70.1,
           "chinese": 50.1,
-          "multimodal": 55.3,
+          "multimodal": 58.1,
           "office": 60.6
         },
         "raw_benchmarks": {
@@ -4774,103 +4914,6 @@
       ]
     },
     {
-      "id": "gemini-2.5-pro",
-      "name": "Gemini 2.5 Pro",
-      "provider": "Google",
-      "region": "US",
-      "release_date": "2025-05-06",
-      "is_archived": true,
-      "tier_column": "overseas_closed",
-      "scores": {
-        "public_overall": 64.8,
-        "dev_overall": 61.3,
-        "performance_index": 60.8,
-        "aa_overall": 41.2,
-        "aa_official_rank": null,
-        "value_score": 43.1,
-        "speed_score": 40.6,
-        "sub_scores": {
-          "arena": 73.3,
-          "aa_intelligence": 59.4,
-          "reasoning": 64.7,
-          "coding": 58.3,
-          "chinese": 69.1,
-          "multimodal": 70.7,
-          "office": 66.2
-        },
-        "raw_benchmarks": {
-          "arena": 1474.0,
-          "aa_intelligence": 41.2,
-          "reasoning": 73.26,
-          "coding": 53.6,
-          "chinese": 1446.0,
-          "multimodal": 1375.0,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1474.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 41.2,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 73.26,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 53.6,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 1446.0,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 1375.0,
-            "origin": "cache"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年霸榜 Chatbot Arena 的一代多模态传奇，现由 Gemini 4 系列接替。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "2025 长文多模态经典"
-        ],
-        "official_url": "https://aistudio.google.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 1000,
-        "api_pricing_usd_per_1m": {
-          "input": 1.25,
-          "output": 10.0
-        },
-        "speed_tps": 86,
-        "ttft_sec": 0.9,
-        "blended_price_usd_per_1m": 3.438
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "2025传奇",
-        "历史归档"
-      ]
-    },
-    {
       "id": "qwen3.8-omni-flash",
       "name": "通义 Qwen3.8 Omni",
       "provider": "阿里云",
@@ -4879,7 +4922,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 64.7,
+        "public_overall": 65.0,
         "dev_overall": 65.5,
         "performance_index": 63.4,
         "aa_overall": 41.2,
@@ -4892,7 +4935,7 @@
           "reasoning": 66.0,
           "coding": 66.2,
           "chinese": 68.6,
-          "multimodal": 66.9,
+          "multimodal": 70.3,
           "office": 64.5
         },
         "raw_benchmarks": {
@@ -4979,115 +5022,100 @@
       ]
     },
     {
-      "id": "meituan-longcat-2.5",
-      "name": "美团 LongCat 2.5",
-      "provider": "美团",
-      "region": "CN",
-      "release_date": "2026-11-15",
-      "is_archived": false,
-      "tier_column": "open_source",
+      "id": "gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "provider": "Google",
+      "region": "US",
+      "release_date": "2025-05-06",
+      "is_archived": true,
+      "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 64.7,
-        "dev_overall": 65.3,
-        "performance_index": 64.9,
-        "aa_overall": 42.0,
+        "public_overall": 64.9,
+        "dev_overall": 61.3,
+        "performance_index": 60.8,
+        "aa_overall": 41.2,
         "aa_official_rank": null,
-        "value_score": 73.3,
-        "speed_score": 57.9,
+        "value_score": 43.1,
+        "speed_score": 40.6,
         "sub_scores": {
-          "arena": 66.3,
-          "aa_intelligence": 60.8,
-          "reasoning": 67.5,
-          "coding": 67.9,
-          "chinese": 70.7,
-          "multimodal": null,
-          "office": 65.9
+          "arena": 73.3,
+          "aa_intelligence": 59.4,
+          "reasoning": 64.7,
+          "coding": 58.3,
+          "chinese": 69.1,
+          "multimodal": 71.6,
+          "office": 66.2
         },
         "raw_benchmarks": {
-          "arena": 1450.0,
-          "aa_intelligence": 42.0,
-          "reasoning": 77.6,
-          "coding": 73.4,
-          "chinese": 94.2,
-          "multimodal": null,
+          "arena": 1474.0,
+          "aa_intelligence": 41.2,
+          "reasoning": 73.26,
+          "coding": 53.6,
+          "chinese": 1446.0,
+          "multimodal": 1375.0,
           "office": null
         },
         "benchmark_details": {
           "arena_elo": {
-            "value": 1450.0,
+            "value": 1474.0,
             "origin": "cache"
           },
           "aa_intelligence": {
-            "value": 42.0,
+            "value": 41.2,
             "origin": "cache",
             "matched": null
           },
           "livebench_reasoning": {
-            "value": 77.6,
+            "value": 73.26,
             "origin": "cache"
           },
           "coding_cached": {
-            "value": 73.4,
+            "value": 53.6,
             "origin": "cache"
           },
           "chinese_cached": {
-            "value": 94.2,
+            "value": 1446.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 1375.0,
             "origin": "cache"
           }
         },
         "is_preliminary": false
       },
       "consumer_meta": {
-        "one_liner": "魔搭社区热门开源新秀！美团龙猫 LongCat 2.5，中文生活服务、Agent 规划与代码表现均衡。",
-        "access_type": "direct_cn",
+        "one_liner": "2025 年霸榜 Chatbot Arena 的一代多模态传奇，现由 Gemini 4 系列接替。",
+        "access_type": "proxy_needed",
         "has_free_tier": true,
         "best_for": [
-          "魔搭热门",
-          "中文Agent",
-          "国内直连"
+          "2025 长文多模态经典"
         ],
-        "not_for": [
-          "海外冷门语种"
-        ],
-        "official_url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5"
+        "official_url": "https://aistudio.google.com"
       },
       "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 180,
-        "params_active_b": 18,
-        "context_window_k": 256,
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 1000,
         "api_pricing_usd_per_1m": {
-          "input": 0.16,
-          "output": 0.56
+          "input": 1.25,
+          "output": 10.0
         },
-        "speed_tps": 115,
-        "ttft_sec": 0.36,
-        "blended_price_usd_per_1m": 0.26
+        "speed_tps": 86,
+        "ttft_sec": 0.9,
+        "blended_price_usd_per_1m": 3.438
       },
       "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 98,
-        "ollama_cmd": "ollama run longcat:2.5",
-        "vllm_cmd": "vllm serve meituan-longcat/LongCat-2.5",
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
         "distilled_variants": []
       },
-      "hub_resources": {
-        "modelscope": {
-          "repo_id": "meituan-longcat/LongCat-2.5",
-          "url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5",
-          "downloads": 977,
-          "stars": 167,
-          "license": "mit",
-          "last_modified": "2026-11-10",
-          "download_cmd": "modelscope download --model meituan-longcat/LongCat-2.5",
-          "origin": "cache"
-        }
-      },
+      "hub_resources": {},
       "badges": [
-        "魔搭热门",
-        "美团开源",
-        "国内直连"
+        "2025传奇",
+        "历史归档"
       ]
     },
     {
@@ -5099,7 +5127,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 64.4,
+        "public_overall": 64.6,
         "dev_overall": 67.1,
         "performance_index": 67.3,
         "aa_overall": 43.2,
@@ -5112,7 +5140,7 @@
           "reasoning": 69.5,
           "coding": 69.9,
           "chinese": 51.9,
-          "multimodal": 53.7,
+          "multimodal": 56.6,
           "office": 60.6
         },
         "raw_benchmarks": {
@@ -5219,7 +5247,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 64.3,
+        "public_overall": 64.6,
         "dev_overall": 60.4,
         "performance_index": 61.0,
         "aa_overall": 43.2,
@@ -5232,7 +5260,7 @@
           "reasoning": 63.4,
           "coding": 54.3,
           "chinese": 69.4,
-          "multimodal": 72.6,
+          "multimodal": 75.5,
           "office": 67.0
         },
         "raw_benchmarks": {
@@ -5316,6 +5344,235 @@
         "视觉专精",
         "GUI Agent",
         "国内直连"
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "provider": "阿里云",
+      "region": "CN",
+      "release_date": "2026-12-04",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 64.4,
+        "dev_overall": 67.2,
+        "performance_index": 64.5,
+        "aa_overall": 41.6,
+        "aa_official_rank": null,
+        "value_score": 85.1,
+        "speed_score": 77.5,
+        "sub_scores": {
+          "arena": 63.9,
+          "aa_intelligence": 60.1,
+          "reasoning": 66.5,
+          "coding": 68.6,
+          "chinese": 67.4,
+          "multimodal": 60.2,
+          "office": 64.1
+        },
+        "raw_benchmarks": {
+          "arena": 1442.0,
+          "aa_intelligence": 41.6,
+          "reasoning": 76.42,
+          "coding": 76.03,
+          "chinese": 93.2,
+          "multimodal": 82.5,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1442.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 41.6,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 76.42,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 76.03,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 93.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 82.5,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "qwen/qwen4-35b-a3b"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2026.12 炸场级 24G 显存新卡皇！35B/A3B 稀疏 MoE 支持 1M 上下文，API 仅 $0.02/M。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "24G显卡新卡皇",
+          "百万上下文",
+          "极致性价比",
+          "本地代码"
+        ],
+        "not_for": [
+          "8G 入门显卡满载"
+        ],
+        "official_url": "https://chat.qwen.ai"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "Apache 2.0",
+        "params_total_b": 35,
+        "params_active_b": 3,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.024,
+          "output": 0.144
+        },
+        "speed_tps": 195,
+        "ttft_sec": 0.18,
+        "blended_price_usd_per_1m": 0.054
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 20,
+        "ollama_cmd": "ollama run qwen4:35b-a3b",
+        "vllm_cmd": "vllm serve Qwen/Qwen4-35B-A3B",
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "2026.12卡皇",
+        "24G显存可跑",
+        "性价比之王"
+      ]
+    },
+    {
+      "id": "ernie-5.5-flash",
+      "name": "文心 5.5 Flash",
+      "provider": "百度",
+      "region": "CN",
+      "release_date": "2026-11-10",
+      "is_archived": false,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 64.0,
+        "dev_overall": 65.2,
+        "performance_index": 64.2,
+        "aa_overall": 41.8,
+        "aa_official_rank": null,
+        "value_score": 60.5,
+        "speed_score": 55.7,
+        "sub_scores": {
+          "arena": 64.7,
+          "aa_intelligence": 60.5,
+          "reasoning": 66.9,
+          "coding": 66.6,
+          "chinese": 68.1,
+          "multimodal": 54.6,
+          "office": 64.5
+        },
+        "raw_benchmarks": {
+          "arena": 1445.0,
+          "aa_intelligence": 41.8,
+          "reasoning": 76.8,
+          "coding": 71.0,
+          "chinese": 93.4,
+          "multimodal": 80.5,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1445.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 41.8,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 76.8,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 71.0,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 93.4,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.5,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "baidu/ernie-5.5-flash-preview"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "百度 2026.11 百万上下文轻量高速主力，百科问答与内容生产性价比极高。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "中文写作",
+          "百科问答",
+          "高性价比 API",
+          "国内直连"
+        ],
+        "not_for": [
+          "超硬核英文底层竞赛"
+        ],
+        "official_url": "https://yiyan.baidu.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 1024,
+        "api_pricing_usd_per_1m": {
+          "input": 0.28,
+          "output": 1.13
+        },
+        "speed_tps": 112,
+        "ttft_sec": 0.42,
+        "blended_price_usd_per_1m": 0.492
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "modelscope": {
+          "repo_id": "baidu/ERNIE-5.5-Flash-Preview",
+          "url": "https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview",
+          "downloads": 1532,
+          "stars": 166,
+          "license": "apache-2.0",
+          "last_modified": "2026-12-07",
+          "download_cmd": "modelscope download --model baidu/ERNIE-5.5-Flash-Preview",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "国内直连",
+        "百万上下文",
+        "免费可用"
       ]
     },
     {
@@ -5448,231 +5705,6 @@
       ]
     },
     {
-      "id": "ernie-5.5-flash",
-      "name": "文心 5.5 Flash",
-      "provider": "百度",
-      "region": "CN",
-      "release_date": "2026-11-10",
-      "is_archived": false,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 63.8,
-        "dev_overall": 65.2,
-        "performance_index": 64.2,
-        "aa_overall": 41.8,
-        "aa_official_rank": null,
-        "value_score": 60.5,
-        "speed_score": 55.7,
-        "sub_scores": {
-          "arena": 64.7,
-          "aa_intelligence": 60.5,
-          "reasoning": 66.9,
-          "coding": 66.6,
-          "chinese": 68.1,
-          "multimodal": 51.8,
-          "office": 64.5
-        },
-        "raw_benchmarks": {
-          "arena": 1445.0,
-          "aa_intelligence": 41.8,
-          "reasoning": 76.8,
-          "coding": 71.0,
-          "chinese": 93.4,
-          "multimodal": 80.5,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1445.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 41.8,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 76.8,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 71.0,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 93.4,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 80.5,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "baidu/ernie-5.5-flash-preview"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "百度 2026.11 百万上下文轻量高速主力，百科问答与内容生产性价比极高。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "中文写作",
-          "百科问答",
-          "高性价比 API",
-          "国内直连"
-        ],
-        "not_for": [
-          "超硬核英文底层竞赛"
-        ],
-        "official_url": "https://yiyan.baidu.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 1024,
-        "api_pricing_usd_per_1m": {
-          "input": 0.28,
-          "output": 1.13
-        },
-        "speed_tps": 112,
-        "ttft_sec": 0.42,
-        "blended_price_usd_per_1m": 0.492
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "modelscope": {
-          "repo_id": "baidu/ERNIE-5.5-Flash-Preview",
-          "url": "https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview",
-          "downloads": 1532,
-          "stars": 166,
-          "license": "apache-2.0",
-          "last_modified": "2026-12-07",
-          "download_cmd": "modelscope download --model baidu/ERNIE-5.5-Flash-Preview",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "国内直连",
-        "百万上下文",
-        "免费可用"
-      ]
-    },
-    {
-      "id": "qwen4-35b-a3b",
-      "name": "Qwen4-35B-A3B",
-      "provider": "阿里云",
-      "region": "CN",
-      "release_date": "2026-12-04",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 63.6,
-        "dev_overall": 67.2,
-        "performance_index": 64.5,
-        "aa_overall": 41.6,
-        "aa_official_rank": null,
-        "value_score": 85.1,
-        "speed_score": 77.5,
-        "sub_scores": {
-          "arena": 63.9,
-          "aa_intelligence": 60.1,
-          "reasoning": 66.5,
-          "coding": 68.6,
-          "chinese": 67.4,
-          "multimodal": null,
-          "office": 64.1
-        },
-        "raw_benchmarks": {
-          "arena": 1442.0,
-          "aa_intelligence": 41.6,
-          "reasoning": 76.42,
-          "coding": 76.03,
-          "chinese": 93.2,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1442.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 41.6,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 76.42,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 76.03,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 93.2,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "qwen/qwen4-35b-a3b"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2026.12 炸场级 24G 显存新卡皇！35B/A3B 稀疏 MoE 支持 1M 上下文，API 仅 $0.02/M。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "24G显卡新卡皇",
-          "百万上下文",
-          "极致性价比",
-          "本地代码"
-        ],
-        "not_for": [
-          "8G 入门显卡满载"
-        ],
-        "official_url": "https://chat.qwen.ai"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "Apache 2.0",
-        "params_total_b": 35,
-        "params_active_b": 3,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 0.024,
-          "output": 0.144
-        },
-        "speed_tps": 195,
-        "ttft_sec": 0.18,
-        "blended_price_usd_per_1m": 0.054
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 20,
-        "ollama_cmd": "ollama run qwen4:35b-a3b",
-        "vllm_cmd": "vllm serve Qwen/Qwen4-35B-A3B",
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "2026.12卡皇",
-        "24G显存可跑",
-        "性价比之王"
-      ]
-    },
-    {
       "id": "kimi-k2.5-open",
       "name": "Kimi K2.5 (开源)",
       "provider": "月之暗面",
@@ -5681,7 +5713,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 62.9,
+        "public_overall": 63.1,
         "dev_overall": 64.0,
         "performance_index": 67.4,
         "aa_overall": 43.6,
@@ -5694,7 +5726,7 @@
           "reasoning": 72.2,
           "coding": 66.0,
           "chinese": 67.9,
-          "multimodal": 55.5,
+          "multimodal": 58.3,
           "office": 62.6
         },
         "raw_benchmarks": {
@@ -5805,6 +5837,143 @@
       ]
     },
     {
+      "id": "qwen3.8-27b",
+      "name": "Qwen3.8-27B",
+      "provider": "阿里云",
+      "region": "CN",
+      "release_date": "2026-08-14",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 63.1,
+        "dev_overall": 65.0,
+        "performance_index": 63.3,
+        "aa_overall": 40.8,
+        "aa_official_rank": null,
+        "value_score": 57.3,
+        "speed_score": 62.2,
+        "sub_scores": {
+          "arena": 62.8,
+          "aa_intelligence": 58.4,
+          "reasoning": 65.6,
+          "coding": 67.8,
+          "chinese": 65.6,
+          "multimodal": 57.9,
+          "office": 61.1
+        },
+        "raw_benchmarks": {
+          "arena": 1438.0,
+          "aa_intelligence": 40.8,
+          "reasoning": 76.42,
+          "coding": 76.03,
+          "chinese": 92.6,
+          "multimodal": 81.8,
+          "office": 1430.0
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1438.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 40.8,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 76.42,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 76.03,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 92.6,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 81.8,
+            "origin": "cache"
+          },
+          "gdpval": {
+            "value": 1430.0,
+            "origin": "cache",
+            "rank": null,
+            "scored": null
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "qwen/qwen3.8-27b"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "Hugging Face 月下载超 540 万的 24G 显存稠密神U，原生支持 1M 上下文与深度推理。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "24G显卡本地跑",
+          "百万上下文",
+          "中文深度推理"
+        ],
+        "not_for": [
+          "8G 入门笔记本"
+        ],
+        "official_url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "Apache 2.0",
+        "params_total_b": 27,
+        "params_active_b": 27,
+        "context_window_k": 1024,
+        "api_pricing_usd_per_1m": {
+          "input": 0.06,
+          "output": 1.96
+        },
+        "speed_tps": 122,
+        "ttft_sec": 0.25,
+        "blended_price_usd_per_1m": 0.535
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 17,
+        "ollama_cmd": "ollama run qwen3.8:27b",
+        "vllm_cmd": "vllm serve Qwen/Qwen3.8-27B-FP8",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "Qwen/Qwen3.8-27B-FP8",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
+          "downloads_30d": 5494242,
+          "likes": 981,
+          "gated": false,
+          "license": "apache-2.0",
+          "last_modified": "2026-11-07",
+          "download_cmd": "huggingface-cli download Qwen/Qwen3.8-27B-FP8",
+          "origin": "cache"
+        },
+        "modelscope": {
+          "repo_id": "Qwen/Qwen3.8-27B",
+          "url": "https://modelscope.cn/models/Qwen/Qwen3.8-27B",
+          "downloads": 1147844,
+          "stars": 1955,
+          "license": "apache-2.0",
+          "last_modified": "2026-11-07",
+          "download_cmd": "modelscope download --model Qwen/Qwen3.8-27B",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "24G显存可跑",
+        "HF超500万下载",
+        "百万上下文"
+      ]
+    },
+    {
       "id": "inclusionai-ling-3.1-vl",
       "name": "百灵 Ling 3.1 Air VL",
       "provider": "蚂蚁集团",
@@ -5813,7 +5982,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 62.5,
+        "public_overall": 62.8,
         "dev_overall": 62.6,
         "performance_index": 61.7,
         "aa_overall": 40.4,
@@ -5826,7 +5995,7 @@
           "reasoning": 64.5,
           "coding": 64.8,
           "chinese": 66.9,
-          "multimodal": 64.3,
+          "multimodal": 67.4,
           "office": 62.4
         },
         "raw_benchmarks": {
@@ -5914,139 +6083,6 @@
       ]
     },
     {
-      "id": "qwen3.8-27b",
-      "name": "Qwen3.8-27B",
-      "provider": "阿里云",
-      "region": "CN",
-      "release_date": "2026-08-14",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 62.3,
-        "dev_overall": 65.0,
-        "performance_index": 63.3,
-        "aa_overall": 40.8,
-        "aa_official_rank": null,
-        "value_score": 57.3,
-        "speed_score": 62.2,
-        "sub_scores": {
-          "arena": 62.8,
-          "aa_intelligence": 58.4,
-          "reasoning": 65.6,
-          "coding": 67.8,
-          "chinese": 65.6,
-          "multimodal": null,
-          "office": 61.3
-        },
-        "raw_benchmarks": {
-          "arena": 1438.0,
-          "aa_intelligence": 40.8,
-          "reasoning": 76.42,
-          "coding": 76.03,
-          "chinese": 92.6,
-          "multimodal": null,
-          "office": 1430.0
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1438.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 40.8,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 76.42,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 76.03,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 92.6,
-            "origin": "cache"
-          },
-          "gdpval": {
-            "value": 1430.0,
-            "origin": "cache",
-            "rank": null,
-            "scored": null
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "qwen/qwen3.8-27b"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "Hugging Face 月下载超 540 万的 24G 显存稠密神U，原生支持 1M 上下文与深度推理。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "24G显卡本地跑",
-          "百万上下文",
-          "中文深度推理"
-        ],
-        "not_for": [
-          "8G 入门笔记本"
-        ],
-        "official_url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "Apache 2.0",
-        "params_total_b": 27,
-        "params_active_b": 27,
-        "context_window_k": 1024,
-        "api_pricing_usd_per_1m": {
-          "input": 0.06,
-          "output": 1.96
-        },
-        "speed_tps": 122,
-        "ttft_sec": 0.25,
-        "blended_price_usd_per_1m": 0.535
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 17,
-        "ollama_cmd": "ollama run qwen3.8:27b",
-        "vllm_cmd": "vllm serve Qwen/Qwen3.8-27B-FP8",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "Qwen/Qwen3.8-27B-FP8",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
-          "downloads_30d": 5494242,
-          "likes": 981,
-          "gated": false,
-          "license": "apache-2.0",
-          "last_modified": "2026-11-07",
-          "download_cmd": "huggingface-cli download Qwen/Qwen3.8-27B-FP8",
-          "origin": "cache"
-        },
-        "modelscope": {
-          "repo_id": "Qwen/Qwen3.8-27B",
-          "url": "https://modelscope.cn/models/Qwen/Qwen3.8-27B",
-          "downloads": 1147844,
-          "stars": 1955,
-          "license": "apache-2.0",
-          "last_modified": "2026-11-07",
-          "download_cmd": "modelscope download --model Qwen/Qwen3.8-27B",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "24G显存可跑",
-        "HF超500万下载",
-        "百万上下文"
-      ]
-    },
-    {
       "id": "claude-haiku-5.5",
       "name": "Claude Haiku 5.5",
       "provider": "Anthropic",
@@ -6055,7 +6091,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 62.2,
+        "public_overall": 62.4,
         "dev_overall": 65.8,
         "performance_index": 63.8,
         "aa_overall": 42.5,
@@ -6068,8 +6104,8 @@
           "reasoning": 65.3,
           "coding": 64.9,
           "chinese": 55.7,
-          "multimodal": 53.1,
-          "office": 69.7
+          "multimodal": 55.9,
+          "office": 69.9
         },
         "raw_benchmarks": {
           "arena": 1446.0,
@@ -6158,6 +6194,258 @@
         "极速低价",
         "百万上下文",
         "性价比之王"
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek-V4.1 Flash",
+      "provider": "DeepSeek",
+      "region": "CN",
+      "release_date": "2026-10-17",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 61.8,
+        "dev_overall": 65.2,
+        "performance_index": 61.9,
+        "aa_overall": 40.2,
+        "aa_official_rank": null,
+        "value_score": 81.0,
+        "speed_score": 80.9,
+        "sub_scores": {
+          "arena": 62.1,
+          "aa_intelligence": 56.8,
+          "reasoning": 64.9,
+          "coding": 65.7,
+          "chinese": 65.9,
+          "multimodal": 54.8,
+          "office": 61.9
+        },
+        "raw_benchmarks": {
+          "arena": 1436.0,
+          "aa_intelligence": 40.2,
+          "reasoning": 76.52,
+          "coding": 73.09,
+          "chinese": 92.8,
+          "multimodal": 80.8,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1436.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 40.2,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 76.52,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 73.09,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 92.8,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.8,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "deepseek/deepseek-v4.1-flash-1017"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2026.10 极速轻量推理爆款！1M 上下文 + $0.02/M 逆天低价，高并发 Agent 必选。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "高并发 Agent",
+          "极致性价比",
+          "百万上下文",
+          "国内直连"
+        ],
+        "not_for": [
+          "看图多模态"
+        ],
+        "official_url": "https://chat.deepseek.com"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 32,
+        "params_active_b": 4,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.02,
+          "output": 0.2
+        },
+        "speed_tps": 210,
+        "ttft_sec": 0.16,
+        "blended_price_usd_per_1m": 0.065
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 18,
+        "ollama_cmd": "ollama run deepseek-v4:flash",
+        "vllm_cmd": "vllm serve deepseek-ai/DeepSeek-V4-Flash",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "modelscope": {
+          "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "downloads": 55607,
+          "stars": 1457,
+          "license": "mit",
+          "last_modified": "2026-11-10",
+          "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "性价比之王",
+        "百万上下文",
+        "24G显存可跑"
+      ]
+    },
+    {
+      "id": "minimax-m2.5-open",
+      "name": "MiniMax M2.5 (开源)",
+      "provider": "MiniMax",
+      "region": "CN",
+      "release_date": "2026-02-12",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 61.7,
+        "dev_overall": 61.6,
+        "performance_index": 61.7,
+        "aa_overall": 40.5,
+        "aa_official_rank": null,
+        "value_score": 53.3,
+        "speed_score": 54.0,
+        "sub_scores": {
+          "arena": 62.8,
+          "aa_intelligence": 57.8,
+          "reasoning": 62.4,
+          "coding": 66.7,
+          "chinese": 64.9,
+          "multimodal": 54.0,
+          "office": 62.1
+        },
+        "raw_benchmarks": {
+          "arena": 1438.0,
+          "aa_intelligence": 40.5,
+          "reasoning": 69.83,
+          "coding": 75.8,
+          "chinese": 92.5,
+          "multimodal": 80.6,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1438.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 40.5,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 69.83,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 75.8,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 92.5,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.6,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "minimax/minimax-m2.5"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "MiniMax 2026 开源长上下文主力，HF 与魔搭双库开放权重，适合私有化知识库与 Agent。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "开源私有化",
+          "中文长文",
+          "性价比 API"
+        ],
+        "not_for": [
+          "消费级单卡满血运行"
+        ],
+        "official_url": "https://www.minimaxi.com"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 230,
+        "params_active_b": 10,
+        "context_window_k": 65,
+        "api_pricing_usd_per_1m": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "speed_tps": 108,
+        "ttft_sec": 0.46,
+        "blended_price_usd_per_1m": 0.525
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 124,
+        "ollama_cmd": "ollama run minimax-m2.5",
+        "vllm_cmd": "vllm serve MiniMaxAI/MiniMax-M2.5 --tensor-parallel-size 4",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "MiniMaxAI/MiniMax-M2.5",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
+          "downloads_30d": 158201,
+          "likes": 1394,
+          "gated": false,
+          "license": "other",
+          "last_modified": "2026-11-19",
+          "download_cmd": "huggingface-cli download MiniMaxAI/MiniMax-M2.5",
+          "origin": "cache"
+        },
+        "modelscope": {
+          "repo_id": "MiniMax/MiniMax-M2.5",
+          "url": "https://modelscope.cn/models/MiniMax/MiniMax-M2.5",
+          "downloads": 376105,
+          "stars": 241,
+          "license": "other",
+          "last_modified": "2026-11-25",
+          "download_cmd": "modelscope download --model MiniMax/MiniMax-M2.5",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "开源可本地",
+        "国内直连",
+        "高吞吐"
       ]
     },
     {
@@ -6308,7 +6596,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 61.3,
+        "public_overall": 61.5,
         "dev_overall": 63.8,
         "performance_index": 61.6,
         "aa_overall": 40.4,
@@ -6321,8 +6609,8 @@
           "reasoning": 64.4,
           "coding": 64.7,
           "chinese": 64.7,
-          "multimodal": 50.1,
-          "office": 62.7
+          "multimodal": 52.9,
+          "office": 62.9
         },
         "raw_benchmarks": {
           "arena": 1438.0,
@@ -6425,250 +6713,6 @@
       ]
     },
     {
-      "id": "deepseek-v4.1-flash",
-      "name": "DeepSeek-V4.1 Flash",
-      "provider": "DeepSeek",
-      "region": "CN",
-      "release_date": "2026-10-17",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 61.3,
-        "dev_overall": 65.2,
-        "performance_index": 61.9,
-        "aa_overall": 40.2,
-        "aa_official_rank": null,
-        "value_score": 81.0,
-        "speed_score": 80.9,
-        "sub_scores": {
-          "arena": 62.1,
-          "aa_intelligence": 56.8,
-          "reasoning": 64.9,
-          "coding": 65.7,
-          "chinese": 65.9,
-          "multimodal": null,
-          "office": 61.9
-        },
-        "raw_benchmarks": {
-          "arena": 1436.0,
-          "aa_intelligence": 40.2,
-          "reasoning": 76.52,
-          "coding": 73.09,
-          "chinese": 92.8,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1436.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 40.2,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 76.52,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 73.09,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 92.8,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "deepseek/deepseek-v4.1-flash-1017"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2026.10 极速轻量推理爆款！1M 上下文 + $0.02/M 逆天低价，高并发 Agent 必选。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "高并发 Agent",
-          "极致性价比",
-          "百万上下文",
-          "国内直连"
-        ],
-        "not_for": [
-          "看图多模态"
-        ],
-        "official_url": "https://chat.deepseek.com"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 32,
-        "params_active_b": 4,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 0.02,
-          "output": 0.2
-        },
-        "speed_tps": 210,
-        "ttft_sec": 0.16,
-        "blended_price_usd_per_1m": 0.065
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 18,
-        "ollama_cmd": "ollama run deepseek-v4:flash",
-        "vllm_cmd": "vllm serve deepseek-ai/DeepSeek-V4-Flash",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "modelscope": {
-          "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "downloads": 55607,
-          "stars": 1457,
-          "license": "mit",
-          "last_modified": "2026-11-10",
-          "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "性价比之王",
-        "百万上下文",
-        "24G显存可跑"
-      ]
-    },
-    {
-      "id": "minimax-m2.5-open",
-      "name": "MiniMax M2.5 (开源)",
-      "provider": "MiniMax",
-      "region": "CN",
-      "release_date": "2026-02-12",
-      "is_archived": false,
-      "tier_column": "open_source",
-      "scores": {
-        "public_overall": 61.1,
-        "dev_overall": 61.6,
-        "performance_index": 61.7,
-        "aa_overall": 40.5,
-        "aa_official_rank": null,
-        "value_score": 53.3,
-        "speed_score": 54.0,
-        "sub_scores": {
-          "arena": 62.8,
-          "aa_intelligence": 57.8,
-          "reasoning": 62.4,
-          "coding": 66.7,
-          "chinese": 64.9,
-          "multimodal": null,
-          "office": 62.1
-        },
-        "raw_benchmarks": {
-          "arena": 1438.0,
-          "aa_intelligence": 40.5,
-          "reasoning": 69.83,
-          "coding": 75.8,
-          "chinese": 92.5,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1438.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 40.5,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 69.83,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 75.8,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 92.5,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "minimax/minimax-m2.5"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "MiniMax 2026 开源长上下文主力，HF 与魔搭双库开放权重，适合私有化知识库与 Agent。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "开源私有化",
-          "中文长文",
-          "性价比 API"
-        ],
-        "not_for": [
-          "消费级单卡满血运行"
-        ],
-        "official_url": "https://www.minimaxi.com"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 230,
-        "params_active_b": 10,
-        "context_window_k": 65,
-        "api_pricing_usd_per_1m": {
-          "input": 0.3,
-          "output": 1.2
-        },
-        "speed_tps": 108,
-        "ttft_sec": 0.46,
-        "blended_price_usd_per_1m": 0.525
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 124,
-        "ollama_cmd": "ollama run minimax-m2.5",
-        "vllm_cmd": "vllm serve MiniMaxAI/MiniMax-M2.5 --tensor-parallel-size 4",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "MiniMaxAI/MiniMax-M2.5",
-          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
-          "downloads_30d": 158201,
-          "likes": 1394,
-          "gated": false,
-          "license": "other",
-          "last_modified": "2026-11-19",
-          "download_cmd": "huggingface-cli download MiniMaxAI/MiniMax-M2.5",
-          "origin": "cache"
-        },
-        "modelscope": {
-          "repo_id": "MiniMax/MiniMax-M2.5",
-          "url": "https://modelscope.cn/models/MiniMax/MiniMax-M2.5",
-          "downloads": 376105,
-          "stars": 241,
-          "license": "other",
-          "last_modified": "2026-11-25",
-          "download_cmd": "modelscope download --model MiniMax/MiniMax-M2.5",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "开源可本地",
-        "国内直连",
-        "高吞吐"
-      ]
-    },
-    {
       "id": "xingchen-xing-4.1",
       "name": "星辰 Xing 4.1 Preview",
       "provider": "星辰 AGI",
@@ -6677,7 +6721,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 59.3,
+        "public_overall": 59.6,
         "dev_overall": 60.1,
         "performance_index": 59.8,
         "aa_overall": 39.2,
@@ -6690,7 +6734,7 @@
           "reasoning": 63.0,
           "coding": 63.3,
           "chinese": 65.8,
-          "multimodal": null,
+          "multimodal": 49.9,
           "office": 60.6
         },
         "raw_benchmarks": {
@@ -6699,7 +6743,7 @@
           "reasoning": 74.8,
           "coding": 70.2,
           "chinese": 93.0,
-          "multimodal": null,
+          "multimodal": 79.2,
           "office": null
         },
         "benchmark_details": {
@@ -6722,6 +6766,10 @@
           },
           "chinese_cached": {
             "value": 93.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 79.2,
             "origin": "cache"
           }
         },
@@ -6894,7 +6942,7 @@
       "is_archived": true,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 58.4,
+        "public_overall": 58.5,
         "dev_overall": 59.2,
         "performance_index": 59.1,
         "aa_overall": 37.2,
@@ -6907,7 +6955,7 @@
           "reasoning": 63.7,
           "coding": 65.5,
           "chinese": 65.7,
-          "multimodal": 41.8,
+          "multimodal": 43.5,
           "office": 59.1
         },
         "raw_benchmarks": {
@@ -6990,7 +7038,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 58.2,
+        "public_overall": 58.5,
         "dev_overall": 59.5,
         "performance_index": 60.2,
         "aa_overall": 39.6,
@@ -7003,7 +7051,7 @@
           "reasoning": 63.1,
           "coding": 63.4,
           "chinese": 44.4,
-          "multimodal": 59.6,
+          "multimodal": 62.9,
           "office": 53.6
         },
         "raw_benchmarks": {
@@ -7091,6 +7139,133 @@
       ]
     },
     {
+      "id": "xiaomi-mimo-v2.6-flash",
+      "name": "小米 MiMo v2.6 Flash",
+      "provider": "小米",
+      "region": "CN",
+      "release_date": "2026-09-21",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 58.4,
+        "dev_overall": 62.7,
+        "performance_index": 59.4,
+        "aa_overall": 38.6,
+        "aa_official_rank": null,
+        "value_score": 59.1,
+        "speed_score": 77.9,
+        "sub_scores": {
+          "arena": 57.2,
+          "aa_intelligence": 54.0,
+          "reasoning": 62.8,
+          "coding": 63.4,
+          "chinese": 60.3,
+          "multimodal": 50.9,
+          "office": 58.0
+        },
+        "raw_benchmarks": {
+          "arena": 1418.0,
+          "aa_intelligence": 38.6,
+          "reasoning": 75.4,
+          "coding": 71.2,
+          "chinese": 90.8,
+          "multimodal": 79.6,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1418.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 38.6,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 75.4,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 71.2,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 90.8,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 79.6,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "xiaomi/mimo-v2.6-flash"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "小米开源强化学习轻量推理模型，1M 上下文 + 极速响应，附带 9B 蒸馏版供 8G 显存本地跑。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "高性价比推理",
+          "8G/16G本地跑",
+          "国内直连"
+        ],
+        "not_for": [
+          "看图多模态"
+        ],
+        "official_url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "Apache 2.0",
+        "params_total_b": 16,
+        "params_active_b": 4,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.14,
+          "output": 0.28
+        },
+        "speed_tps": 192,
+        "ttft_sec": 0.16,
+        "blended_price_usd_per_1m": 0.175
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 11,
+        "ollama_cmd": "ollama run mimo-v2.6:flash",
+        "vllm_cmd": "vllm serve XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "distilled_variants": [
+          {
+            "name": "MiMo-V2.6-Distill-9B",
+            "min_vram_gb_q4": 6,
+            "ollama_cmd": "ollama run mimo-v2.6:9b"
+          }
+        ]
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "downloads_30d": 46931,
+          "likes": 599,
+          "gated": false,
+          "license": "mit",
+          "last_modified": "2026-11-27",
+          "download_cmd": "huggingface-cli download XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "16G显存可跑",
+        "8G蒸馏版",
+        "开源可本地"
+      ]
+    },
+    {
       "id": "meta-muse-glimmer-30b",
       "name": "Meta Muse Glimmer 30B",
       "provider": "Meta",
@@ -7099,7 +7274,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 58.2,
+        "public_overall": 58.4,
         "dev_overall": 61.5,
         "performance_index": 60.3,
         "aa_overall": 39.4,
@@ -7112,7 +7287,7 @@
           "reasoning": 63.4,
           "coding": 63.9,
           "chinese": 48.7,
-          "multimodal": 54.0,
+          "multimodal": 56.7,
           "office": 54.8
         },
         "raw_benchmarks": {
@@ -7200,129 +7375,6 @@
       ]
     },
     {
-      "id": "xiaomi-mimo-v2.6-flash",
-      "name": "小米 MiMo v2.6 Flash",
-      "provider": "小米",
-      "region": "CN",
-      "release_date": "2026-09-21",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 57.9,
-        "dev_overall": 62.7,
-        "performance_index": 59.4,
-        "aa_overall": 38.6,
-        "aa_official_rank": null,
-        "value_score": 59.1,
-        "speed_score": 77.9,
-        "sub_scores": {
-          "arena": 57.2,
-          "aa_intelligence": 54.0,
-          "reasoning": 62.8,
-          "coding": 63.4,
-          "chinese": 60.3,
-          "multimodal": null,
-          "office": 58.0
-        },
-        "raw_benchmarks": {
-          "arena": 1418.0,
-          "aa_intelligence": 38.6,
-          "reasoning": 75.4,
-          "coding": 71.2,
-          "chinese": 90.8,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1418.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 38.6,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 75.4,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 71.2,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 90.8,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "xiaomi/mimo-v2.6-flash"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "小米开源强化学习轻量推理模型，1M 上下文 + 极速响应，附带 9B 蒸馏版供 8G 显存本地跑。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "高性价比推理",
-          "8G/16G本地跑",
-          "国内直连"
-        ],
-        "not_for": [
-          "看图多模态"
-        ],
-        "official_url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "Apache 2.0",
-        "params_total_b": 16,
-        "params_active_b": 4,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 0.14,
-          "output": 0.28
-        },
-        "speed_tps": 192,
-        "ttft_sec": 0.16,
-        "blended_price_usd_per_1m": 0.175
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 11,
-        "ollama_cmd": "ollama run mimo-v2.6:flash",
-        "vllm_cmd": "vllm serve XiaomiMiMo/MiMo-V2.6-Flash-RL",
-        "distilled_variants": [
-          {
-            "name": "MiMo-V2.6-Distill-9B",
-            "min_vram_gb_q4": 6,
-            "ollama_cmd": "ollama run mimo-v2.6:9b"
-          }
-        ]
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-          "downloads_30d": 46931,
-          "likes": 599,
-          "gated": false,
-          "license": "mit",
-          "last_modified": "2026-11-27",
-          "download_cmd": "huggingface-cli download XiaomiMiMo/MiMo-V2.6-Flash-RL",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "16G显存可跑",
-        "8G蒸馏版",
-        "开源可本地"
-      ]
-    },
-    {
       "id": "qwen3.6-35b-a3b",
       "name": "Qwen3.6-35B-A3B",
       "provider": "阿里云",
@@ -7331,7 +7383,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 57.5,
+        "public_overall": 58.3,
         "dev_overall": 60.2,
         "performance_index": 57.9,
         "aa_overall": 39.2,
@@ -7344,7 +7396,7 @@
           "reasoning": 63.8,
           "coding": 55.8,
           "chinese": 62.3,
-          "multimodal": null,
+          "multimodal": 53.2,
           "office": 59.4
         },
         "raw_benchmarks": {
@@ -7353,7 +7405,7 @@
           "reasoning": 76.42,
           "coding": 52.2,
           "chinese": 91.5,
-          "multimodal": null,
+          "multimodal": 80.4,
           "office": null
         },
         "benchmark_details": {
@@ -7376,6 +7428,10 @@
           },
           "chinese_cached": {
             "value": 91.5,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.4,
             "origin": "cache"
           },
           "openrouter": {
@@ -7458,7 +7514,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 57.5,
+        "public_overall": 58.1,
         "dev_overall": 60.5,
         "performance_index": 59.0,
         "aa_overall": 37.8,
@@ -7471,7 +7527,7 @@
           "reasoning": 62.3,
           "coding": 64.8,
           "chinese": 60.6,
-          "multimodal": null,
+          "multimodal": 51.6,
           "office": 57.3
         },
         "raw_benchmarks": {
@@ -7480,7 +7536,7 @@
           "reasoning": 76.42,
           "coding": 76.03,
           "chinese": 91.0,
-          "multimodal": null,
+          "multimodal": 80.0,
           "office": null
         },
         "benchmark_details": {
@@ -7503,6 +7559,10 @@
           },
           "chinese_cached": {
             "value": 91.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.0,
             "origin": "cache"
           },
           "openrouter": {
@@ -7574,6 +7634,216 @@
         "24G显存可跑",
         "开源可本地",
         "中文强"
+      ]
+    },
+    {
+      "id": "claude-4-sonnet",
+      "name": "Claude 4 Sonnet",
+      "provider": "Anthropic",
+      "region": "US",
+      "release_date": "2025-05-14",
+      "is_archived": true,
+      "tier_column": "overseas_closed",
+      "scores": {
+        "public_overall": 57.3,
+        "dev_overall": 59.4,
+        "performance_index": 62.2,
+        "aa_overall": 40.5,
+        "aa_official_rank": null,
+        "value_score": 42.5,
+        "speed_score": 35.6,
+        "sub_scores": {
+          "arena": 43.4,
+          "aa_intelligence": 57.8,
+          "reasoning": 63.8,
+          "coding": 66.6,
+          "chinese": 57.4,
+          "multimodal": 51.0,
+          "office": 55.6
+        },
+        "raw_benchmarks": {
+          "arena": 1351.0,
+          "aa_intelligence": 40.5,
+          "reasoning": 73.04,
+          "coding": 74.8,
+          "chinese": 90.2,
+          "multimodal": 79.5,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1351.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 40.5,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 73.04,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 74.8,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 90.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 79.5,
+            "origin": "cache"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2025 年一代编程神机，现已迭代至 Claude Sonnet 5.5，归入历史经典。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "2025 工程编程标杆"
+        ],
+        "official_url": "https://claude.ai"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 200,
+        "api_pricing_usd_per_1m": {
+          "input": 3.0,
+          "output": 15.0
+        },
+        "speed_tps": 68,
+        "ttft_sec": 0.8,
+        "blended_price_usd_per_1m": 6.0
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "2025编程标杆",
+        "历史归档"
+      ]
+    },
+    {
+      "id": "step-3.7-flash",
+      "name": "跃问 Step-3.7 Flash",
+      "provider": "阶跃星辰",
+      "region": "CN",
+      "release_date": "2026-05-28",
+      "is_archived": false,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 57.3,
+        "dev_overall": 59.5,
+        "performance_index": 57.1,
+        "aa_overall": 37.6,
+        "aa_official_rank": null,
+        "value_score": 46.3,
+        "speed_score": 70.8,
+        "sub_scores": {
+          "arena": 56.5,
+          "aa_intelligence": 51.9,
+          "reasoning": 60.5,
+          "coding": 60.7,
+          "chinese": 62.4,
+          "multimodal": 52.5,
+          "office": 36.4
+        },
+        "raw_benchmarks": {
+          "arena": 1416.0,
+          "aa_intelligence": 37.6,
+          "reasoning": 72.8,
+          "coding": 67.8,
+          "chinese": 91.8,
+          "multimodal": 80.4,
+          "office": 867.0
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1416.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 37.6,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 72.8,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 67.8,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 91.8,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.4,
+            "origin": "cache"
+          },
+          "gdpval": {
+            "value": 867.0,
+            "origin": "cache",
+            "rank": null,
+            "scored": null
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "stepfun/step-3.7-flash"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "阶跃星辰高速多模态轻量版，256K 上下文，中文摘要与图文理解响应迅速。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "图文理解",
+          "中文摘要",
+          "国内直连"
+        ],
+        "not_for": [
+          "复杂科研推理"
+        ],
+        "official_url": "https://yuewen.cn"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 256,
+        "api_pricing_usd_per_1m": {
+          "input": 0.2,
+          "output": 1.15
+        },
+        "speed_tps": 164,
+        "ttft_sec": 0.22,
+        "blended_price_usd_per_1m": 0.438
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "国内直连",
+        "高速多模态",
+        "免费可用"
       ]
     },
     {
@@ -7688,216 +7958,6 @@
       ]
     },
     {
-      "id": "claude-4-sonnet",
-      "name": "Claude 4 Sonnet",
-      "provider": "Anthropic",
-      "region": "US",
-      "release_date": "2025-05-14",
-      "is_archived": true,
-      "tier_column": "overseas_closed",
-      "scores": {
-        "public_overall": 57.1,
-        "dev_overall": 59.4,
-        "performance_index": 62.2,
-        "aa_overall": 40.5,
-        "aa_official_rank": null,
-        "value_score": 42.5,
-        "speed_score": 35.6,
-        "sub_scores": {
-          "arena": 43.4,
-          "aa_intelligence": 57.8,
-          "reasoning": 63.8,
-          "coding": 66.6,
-          "chinese": 57.4,
-          "multimodal": 48.5,
-          "office": 55.6
-        },
-        "raw_benchmarks": {
-          "arena": 1351.0,
-          "aa_intelligence": 40.5,
-          "reasoning": 73.04,
-          "coding": 74.8,
-          "chinese": 90.2,
-          "multimodal": 79.5,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1351.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 40.5,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 73.04,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 74.8,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 90.2,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 79.5,
-            "origin": "cache"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年一代编程神机，现已迭代至 Claude Sonnet 5.5，归入历史经典。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "2025 工程编程标杆"
-        ],
-        "official_url": "https://claude.ai"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 200,
-        "api_pricing_usd_per_1m": {
-          "input": 3.0,
-          "output": 15.0
-        },
-        "speed_tps": 68,
-        "ttft_sec": 0.8,
-        "blended_price_usd_per_1m": 6.0
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "2025编程标杆",
-        "历史归档"
-      ]
-    },
-    {
-      "id": "step-3.7-flash",
-      "name": "跃问 Step-3.7 Flash",
-      "provider": "阶跃星辰",
-      "region": "CN",
-      "release_date": "2026-05-28",
-      "is_archived": false,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 57.0,
-        "dev_overall": 59.5,
-        "performance_index": 57.1,
-        "aa_overall": 37.6,
-        "aa_official_rank": null,
-        "value_score": 46.3,
-        "speed_score": 70.8,
-        "sub_scores": {
-          "arena": 56.5,
-          "aa_intelligence": 51.9,
-          "reasoning": 60.5,
-          "coding": 60.7,
-          "chinese": 62.4,
-          "multimodal": 49.8,
-          "office": 36.3
-        },
-        "raw_benchmarks": {
-          "arena": 1416.0,
-          "aa_intelligence": 37.6,
-          "reasoning": 72.8,
-          "coding": 67.8,
-          "chinese": 91.8,
-          "multimodal": 80.4,
-          "office": 867.0
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1416.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 37.6,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 72.8,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 67.8,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 91.8,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 80.4,
-            "origin": "cache"
-          },
-          "gdpval": {
-            "value": 867.0,
-            "origin": "cache",
-            "rank": null,
-            "scored": null
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "stepfun/step-3.7-flash"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "阶跃星辰高速多模态轻量版，256K 上下文，中文摘要与图文理解响应迅速。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "图文理解",
-          "中文摘要",
-          "国内直连"
-        ],
-        "not_for": [
-          "复杂科研推理"
-        ],
-        "official_url": "https://yuewen.cn"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 256,
-        "api_pricing_usd_per_1m": {
-          "input": 0.2,
-          "output": 1.15
-        },
-        "speed_tps": 164,
-        "ttft_sec": 0.22,
-        "blended_price_usd_per_1m": 0.438
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "国内直连",
-        "高速多模态",
-        "免费可用"
-      ]
-    },
-    {
       "id": "bytedance-seed-2.0-mini",
       "name": "豆包 Seed 2.0 Mini",
       "provider": "字节跳动",
@@ -7906,7 +7966,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 56.2,
+        "public_overall": 56.4,
         "dev_overall": 59.6,
         "performance_index": 56.5,
         "aa_overall": 37.2,
@@ -7919,7 +7979,7 @@
           "reasoning": 59.9,
           "coding": 60.5,
           "chinese": 61.8,
-          "multimodal": 46.7,
+          "multimodal": 49.1,
           "office": 57.0
         },
         "raw_benchmarks": {
@@ -8122,6 +8182,241 @@
       ]
     },
     {
+      "id": "gemma-4-31b",
+      "name": "Gemma 4 31B",
+      "provider": "Google",
+      "region": "US",
+      "release_date": "2026-04-02",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 56.1,
+        "dev_overall": 58.4,
+        "performance_index": 57.0,
+        "aa_overall": 38.4,
+        "aa_official_rank": null,
+        "value_score": 48.9,
+        "speed_score": 60.1,
+        "sub_scores": {
+          "arena": 57.8,
+          "aa_intelligence": 53.4,
+          "reasoning": 59.5,
+          "coding": 59.3,
+          "chinese": 51.6,
+          "multimodal": 51.9,
+          "office": 54.8
+        },
+        "raw_benchmarks": {
+          "arena": 1420.0,
+          "aa_intelligence": 38.4,
+          "reasoning": 68.45,
+          "coding": 63.88,
+          "chinese": 86.0,
+          "multimodal": 80.2,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1420.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 38.4,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 68.45,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 63.88,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 86.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 80.2,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "google/gemma-4-31b-it"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "Google 2026 新一代单卡多模态小钢炮，24G 显存即可离线看图识字与流畅多语种对话。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "24G本地多模态",
+          "看图识字",
+          "多语种翻译"
+        ],
+        "not_for": [
+          "8G 显存独立运行"
+        ],
+        "official_url": "https://ai.google.dev/gemma"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "Gemma License",
+        "params_total_b": 31,
+        "params_active_b": 31,
+        "context_window_k": 262,
+        "api_pricing_usd_per_1m": {
+          "input": 0.2,
+          "output": 0.4
+        },
+        "speed_tps": 116,
+        "ttft_sec": 0.28,
+        "blended_price_usd_per_1m": 0.25
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 20,
+        "ollama_cmd": "ollama run gemma4:31b",
+        "vllm_cmd": "vllm serve google/gemma-4-31B-it",
+        "distilled_variants": [
+          {
+            "name": "Gemma 4 26B-A4B (MoE)",
+            "min_vram_gb_q4": 16,
+            "ollama_cmd": "ollama run gemma4:26b-a4b"
+          }
+        ]
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "google/gemma-4-31B-it",
+          "url": "https://huggingface.co/google/gemma-4-31B-it",
+          "downloads_30d": 5215186,
+          "likes": 4451,
+          "gated": false,
+          "license": "apache-2.0",
+          "last_modified": "2026-07-20",
+          "download_cmd": "huggingface-cli download google/gemma-4-31B-it",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "24G显存可跑",
+        "本地多模态",
+        "开源可本地"
+      ]
+    },
+    {
+      "id": "tencent-hy4-flash",
+      "name": "混元 HY4 Flash",
+      "provider": "腾讯",
+      "region": "CN",
+      "release_date": "2026-11-16",
+      "is_archived": false,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 56.0,
+        "dev_overall": 60.1,
+        "performance_index": 56.7,
+        "aa_overall": 37.4,
+        "aa_official_rank": null,
+        "value_score": 52.5,
+        "speed_score": 76.0,
+        "sub_scores": {
+          "arena": 54.8,
+          "aa_intelligence": 51.6,
+          "reasoning": 60.0,
+          "coding": 60.4,
+          "chinese": 60.6,
+          "multimodal": 47.0,
+          "office": 56.7
+        },
+        "raw_benchmarks": {
+          "arena": 1408.0,
+          "aa_intelligence": 37.4,
+          "reasoning": 72.2,
+          "coding": 67.8,
+          "chinese": 91.2,
+          "multimodal": 78.4,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1408.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 37.4,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 72.2,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 67.8,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 91.2,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 78.4,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "cache",
+            "matched": "tencent/hy4-flash"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "腾讯混元 4.0 极速轻量版，百万上下文 + $0.07/M 极致低价，适合国内高并发业务接入。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "高并发业务",
+          "中文摘要",
+          "性价比 API",
+          "国内直连"
+        ],
+        "not_for": [
+          "纯离线本地部署"
+        ],
+        "official_url": "https://yuanbao.tencent.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.07,
+          "output": 0.281
+        },
+        "speed_tps": 185,
+        "ttft_sec": 0.18,
+        "blended_price_usd_per_1m": 0.123
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "国内直连",
+        "极致低价",
+        "百万上下文"
+      ]
+    },
+    {
       "id": "openai-gpt-oss-120b",
       "name": "OpenAI gpt-oss-120B",
       "provider": "OpenAI",
@@ -8255,238 +8550,120 @@
       ]
     },
     {
-      "id": "gemma-4-31b",
-      "name": "Gemma 4 31B",
-      "provider": "Google",
-      "region": "US",
-      "release_date": "2026-04-02",
+      "id": "openbmb-minicpm5-15b",
+      "name": "面壁 MiniCPM5-15B-A2.5B",
+      "provider": "面壁智能",
+      "region": "CN",
+      "release_date": "2026-12-01",
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 55.9,
-        "dev_overall": 58.4,
-        "performance_index": 57.0,
-        "aa_overall": 38.4,
+        "public_overall": 56.0,
+        "dev_overall": 59.0,
+        "performance_index": 55.7,
+        "aa_overall": 36.4,
         "aa_official_rank": null,
-        "value_score": 48.9,
-        "speed_score": 60.1,
+        "value_score": 53.7,
+        "speed_score": 85.5,
         "sub_scores": {
-          "arena": 57.8,
-          "aa_intelligence": 53.4,
-          "reasoning": 59.5,
-          "coding": 59.3,
-          "chinese": 51.6,
-          "multimodal": 49.3,
-          "office": 54.8
+          "arena": 53.3,
+          "aa_intelligence": 49.8,
+          "reasoning": 59.3,
+          "coding": 60.1,
+          "chinese": 61.1,
+          "multimodal": 57.4,
+          "office": 55.8
         },
         "raw_benchmarks": {
-          "arena": 1420.0,
-          "aa_intelligence": 38.4,
-          "reasoning": 68.45,
-          "coding": 63.88,
-          "chinese": 86.0,
-          "multimodal": 80.2,
+          "arena": 1402.0,
+          "aa_intelligence": 36.4,
+          "reasoning": 72.8,
+          "coding": 69.2,
+          "chinese": 91.5,
+          "multimodal": 82.2,
           "office": null
         },
         "benchmark_details": {
           "arena_elo": {
-            "value": 1420.0,
+            "value": 1402.0,
             "origin": "cache"
           },
           "aa_intelligence": {
-            "value": 38.4,
+            "value": 36.4,
             "origin": "cache",
             "matched": null
           },
           "livebench_reasoning": {
-            "value": 68.45,
+            "value": 72.8,
             "origin": "cache"
           },
           "coding_cached": {
-            "value": 63.88,
+            "value": 69.2,
             "origin": "cache"
           },
           "chinese_cached": {
-            "value": 86.0,
+            "value": 91.5,
             "origin": "cache"
           },
           "multimodal_cached": {
-            "value": 80.2,
+            "value": 82.2,
             "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "google/gemma-4-31b-it"
           }
         },
         "is_preliminary": false
       },
       "consumer_meta": {
-        "one_liner": "Google 2026 新一代单卡多模态小钢炮，24G 显存即可离线看图识字与流畅多语种对话。",
-        "access_type": "proxy_needed",
+        "one_liner": "HF 趋势榜第 2 名！2026.12 面壁最新 15B/A2.5B 稀疏端侧钢炮，16G 显存极速跑出越级推理能力。",
+        "access_type": "direct_cn",
         "has_free_tier": true,
         "best_for": [
-          "24G本地多模态",
-          "看图识字",
-          "多语种翻译"
+          "HF趋势#2",
+          "16G显存极速",
+          "国产端侧"
         ],
         "not_for": [
-          "8G 显存独立运行"
+          "看图多模态"
         ],
-        "official_url": "https://ai.google.dev/gemma"
+        "official_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
       },
       "dev_meta": {
         "is_open_weights": true,
-        "license": "Gemma License",
-        "params_total_b": 31,
-        "params_active_b": 31,
-        "context_window_k": 262,
+        "license": "Apache 2.0",
+        "params_total_b": 15,
+        "params_active_b": 2.5,
+        "context_window_k": 128,
         "api_pricing_usd_per_1m": {
-          "input": 0.2,
-          "output": 0.4
+          "input": 0.03,
+          "output": 0.1
         },
-        "speed_tps": 116,
-        "ttft_sec": 0.28,
-        "blended_price_usd_per_1m": 0.25
+        "speed_tps": 235,
+        "ttft_sec": 0.12,
+        "blended_price_usd_per_1m": 0.048
       },
       "local_deploy": {
         "can_run_local": true,
-        "min_vram_gb_q4": 20,
-        "ollama_cmd": "ollama run gemma4:31b",
-        "vllm_cmd": "vllm serve google/gemma-4-31B-it",
-        "distilled_variants": [
-          {
-            "name": "Gemma 4 26B-A4B (MoE)",
-            "min_vram_gb_q4": 16,
-            "ollama_cmd": "ollama run gemma4:26b-a4b"
-          }
-        ]
+        "min_vram_gb_q4": 10,
+        "ollama_cmd": "ollama run minicpm5:15b",
+        "vllm_cmd": "vllm serve openbmb/MiniCPM5-15B-A2.5B",
+        "distilled_variants": []
       },
       "hub_resources": {
         "huggingface": {
-          "repo_id": "google/gemma-4-31B-it",
-          "url": "https://huggingface.co/google/gemma-4-31B-it",
-          "downloads_30d": 5215186,
-          "likes": 4451,
+          "repo_id": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "downloads_30d": 28078,
+          "likes": 1108,
           "gated": false,
           "license": "apache-2.0",
-          "last_modified": "2026-07-20",
-          "download_cmd": "huggingface-cli download google/gemma-4-31B-it",
+          "last_modified": "2026-12-03",
+          "download_cmd": "huggingface-cli download openbmb/MiniCPM5-15B-A2.5B",
           "origin": "cache"
         }
       },
       "badges": [
-        "24G显存可跑",
-        "本地多模态",
-        "开源可本地"
-      ]
-    },
-    {
-      "id": "tencent-hy4-flash",
-      "name": "混元 HY4 Flash",
-      "provider": "腾讯",
-      "region": "CN",
-      "release_date": "2026-11-16",
-      "is_archived": false,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 55.8,
-        "dev_overall": 60.1,
-        "performance_index": 56.7,
-        "aa_overall": 37.4,
-        "aa_official_rank": null,
-        "value_score": 52.5,
-        "speed_score": 76.0,
-        "sub_scores": {
-          "arena": 54.8,
-          "aa_intelligence": 51.6,
-          "reasoning": 60.0,
-          "coding": 60.4,
-          "chinese": 60.6,
-          "multimodal": 44.5,
-          "office": 56.7
-        },
-        "raw_benchmarks": {
-          "arena": 1408.0,
-          "aa_intelligence": 37.4,
-          "reasoning": 72.2,
-          "coding": 67.8,
-          "chinese": 91.2,
-          "multimodal": 78.4,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1408.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 37.4,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 72.2,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 67.8,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 91.2,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 78.4,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "cache",
-            "matched": "tencent/hy4-flash"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "腾讯混元 4.0 极速轻量版，百万上下文 + $0.07/M 极致低价，适合国内高并发业务接入。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "高并发业务",
-          "中文摘要",
-          "性价比 API",
-          "国内直连"
-        ],
-        "not_for": [
-          "纯离线本地部署"
-        ],
-        "official_url": "https://yuanbao.tencent.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 1048,
-        "api_pricing_usd_per_1m": {
-          "input": 0.07,
-          "output": 0.281
-        },
-        "speed_tps": 185,
-        "ttft_sec": 0.18,
-        "blended_price_usd_per_1m": 0.123
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "国内直连",
-        "极致低价",
-        "百万上下文"
+        "HF趋势#2",
+        "16G显存可跑",
+        "2.5B极速激活"
       ]
     },
     {
@@ -8617,119 +8794,6 @@
       ]
     },
     {
-      "id": "openbmb-minicpm5-15b",
-      "name": "面壁 MiniCPM5-15B-A2.5B",
-      "provider": "面壁智能",
-      "region": "CN",
-      "release_date": "2026-12-01",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 54.7,
-        "dev_overall": 59.0,
-        "performance_index": 55.7,
-        "aa_overall": 36.4,
-        "aa_official_rank": null,
-        "value_score": 53.7,
-        "speed_score": 85.5,
-        "sub_scores": {
-          "arena": 53.3,
-          "aa_intelligence": 49.8,
-          "reasoning": 59.3,
-          "coding": 60.1,
-          "chinese": 61.1,
-          "multimodal": null,
-          "office": 55.8
-        },
-        "raw_benchmarks": {
-          "arena": 1402.0,
-          "aa_intelligence": 36.4,
-          "reasoning": 72.8,
-          "coding": 69.2,
-          "chinese": 91.5,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1402.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 36.4,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 72.8,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 69.2,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 91.5,
-            "origin": "cache"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "HF 趋势榜第 2 名！2026.12 面壁最新 15B/A2.5B 稀疏端侧钢炮，16G 显存极速跑出越级推理能力。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "HF趋势#2",
-          "16G显存极速",
-          "国产端侧"
-        ],
-        "not_for": [
-          "看图多模态"
-        ],
-        "official_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "Apache 2.0",
-        "params_total_b": 15,
-        "params_active_b": 2.5,
-        "context_window_k": 128,
-        "api_pricing_usd_per_1m": {
-          "input": 0.03,
-          "output": 0.1
-        },
-        "speed_tps": 235,
-        "ttft_sec": 0.12,
-        "blended_price_usd_per_1m": 0.048
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 10,
-        "ollama_cmd": "ollama run minicpm5:15b",
-        "vllm_cmd": "vllm serve openbmb/MiniCPM5-15B-A2.5B",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "openbmb/MiniCPM5-15B-A2.5B",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "downloads_30d": 28078,
-          "likes": 1108,
-          "gated": false,
-          "license": "apache-2.0",
-          "last_modified": "2026-12-03",
-          "download_cmd": "huggingface-cli download openbmb/MiniCPM5-15B-A2.5B",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "HF趋势#2",
-        "16G显存可跑",
-        "2.5B极速激活"
-      ]
-    },
-    {
       "id": "doubao-1.5-pro",
       "name": "豆包 1.5 Pro",
       "provider": "字节跳动",
@@ -8738,7 +8802,7 @@
       "is_archived": true,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 54.1,
+        "public_overall": 54.3,
         "dev_overall": 56.5,
         "performance_index": 54.6,
         "aa_overall": 33.4,
@@ -8751,7 +8815,7 @@
           "reasoning": 58.5,
           "coding": 62.5,
           "chinese": 65.7,
-          "multimodal": 42.3,
+          "multimodal": 44.7,
           "office": 55.2
         },
         "raw_benchmarks": {
@@ -8835,7 +8899,7 @@
       "is_archived": false,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 53.3,
+        "public_overall": 53.5,
         "dev_overall": 59.7,
         "performance_index": 55.8,
         "aa_overall": 36.8,
@@ -8848,7 +8912,7 @@
           "reasoning": 59.1,
           "coding": 59.8,
           "chinese": 44.7,
-          "multimodal": 46.5,
+          "multimodal": 49.0,
           "office": 50.5
         },
         "raw_benchmarks": {
@@ -8942,7 +9006,7 @@
       "is_archived": false,
       "tier_column": "domestic_closed",
       "scores": {
-        "public_overall": 53.2,
+        "public_overall": 53.4,
         "dev_overall": 58.1,
         "performance_index": 54.2,
         "aa_overall": 35.8,
@@ -8955,8 +9019,8 @@
           "reasoning": 57.6,
           "coding": 58.3,
           "chinese": 57.6,
-          "multimodal": 42.0,
-          "office": 68.7
+          "multimodal": 44.5,
+          "office": 68.8
         },
         "raw_benchmarks": {
           "arena": 1396.0,
@@ -9045,6 +9109,103 @@
         "国内直连",
         "免费可用",
         "性价比之王"
+      ]
+    },
+    {
+      "id": "kimi-k1.5",
+      "name": "Kimi k1.5",
+      "provider": "月之暗面",
+      "region": "CN",
+      "release_date": "2025-01-20",
+      "is_archived": true,
+      "tier_column": "domestic_closed",
+      "scores": {
+        "public_overall": 53.2,
+        "dev_overall": 53.8,
+        "performance_index": 54.6,
+        "aa_overall": 34.0,
+        "aa_official_rank": null,
+        "value_score": 40.9,
+        "speed_score": 33.4,
+        "sub_scores": {
+          "arena": 47.8,
+          "aa_intelligence": 46.9,
+          "reasoning": 62.4,
+          "coding": 56.9,
+          "chinese": 62.9,
+          "multimodal": 40.5,
+          "office": 54.1
+        },
+        "raw_benchmarks": {
+          "arena": 1374.0,
+          "aa_intelligence": 34.0,
+          "reasoning": 83.87,
+          "coding": 63.4,
+          "chinese": 92.5,
+          "multimodal": 75.2,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1374.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 34.0,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 83.87,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 63.4,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 92.5,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 75.2,
+            "origin": "cache"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2025 年初国产首批强化学习多模态推理模型，现已升级至 Kimi K3.1 Pro。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "历史对比"
+        ],
+        "official_url": "https://kimi.moonshot.cn"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 200,
+        "api_pricing_usd_per_1m": {
+          "input": 0.8,
+          "output": 2.4
+        },
+        "speed_tps": 64,
+        "ttft_sec": 0.85,
+        "blended_price_usd_per_1m": 1.2
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "国内直连",
+        "历史归档"
       ]
     },
     {
@@ -9162,103 +9323,6 @@
         "HF超560万下载",
         "16G显存可跑",
         "OpenAI开源"
-      ]
-    },
-    {
-      "id": "kimi-k1.5",
-      "name": "Kimi k1.5",
-      "provider": "月之暗面",
-      "region": "CN",
-      "release_date": "2025-01-20",
-      "is_archived": true,
-      "tier_column": "domestic_closed",
-      "scores": {
-        "public_overall": 53.1,
-        "dev_overall": 53.8,
-        "performance_index": 54.6,
-        "aa_overall": 34.0,
-        "aa_official_rank": null,
-        "value_score": 40.9,
-        "speed_score": 33.4,
-        "sub_scores": {
-          "arena": 47.8,
-          "aa_intelligence": 46.9,
-          "reasoning": 62.4,
-          "coding": 56.9,
-          "chinese": 62.9,
-          "multimodal": 39.1,
-          "office": 54.1
-        },
-        "raw_benchmarks": {
-          "arena": 1374.0,
-          "aa_intelligence": 34.0,
-          "reasoning": 83.87,
-          "coding": 63.4,
-          "chinese": 92.5,
-          "multimodal": 75.2,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1374.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 34.0,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 83.87,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 63.4,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 92.5,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 75.2,
-            "origin": "cache"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年初国产首批强化学习多模态推理模型，现已升级至 Kimi K3.1 Pro。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "历史对比"
-        ],
-        "official_url": "https://kimi.moonshot.cn"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 200,
-        "api_pricing_usd_per_1m": {
-          "input": 0.8,
-          "output": 2.4
-        },
-        "speed_tps": 64,
-        "ttft_sec": 0.85,
-        "blended_price_usd_per_1m": 1.2
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "国内直连",
-        "历史归档"
       ]
     },
     {
@@ -9387,7 +9451,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 52.7,
+        "public_overall": 52.9,
         "dev_overall": 57.5,
         "performance_index": 54.6,
         "aa_overall": 36.0,
@@ -9400,7 +9464,7 @@
           "reasoning": 58.4,
           "coding": 58.4,
           "chinese": 47.4,
-          "multimodal": 44.5,
+          "multimodal": 46.9,
           "office": 50.7
         },
         "raw_benchmarks": {
@@ -9625,7 +9689,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 49.8,
+        "public_overall": 50.0,
         "dev_overall": 53.7,
         "performance_index": 50.3,
         "aa_overall": 32.4,
@@ -9638,7 +9702,7 @@
           "reasoning": 53.8,
           "coding": 53.7,
           "chinese": 53.3,
-          "multimodal": 49.5,
+          "multimodal": 52.3,
           "office": 49.4
         },
         "raw_benchmarks": {
@@ -9730,7 +9794,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 49.6,
+        "public_overall": 49.8,
         "dev_overall": 56.4,
         "performance_index": 54.9,
         "aa_overall": 36.2,
@@ -9743,7 +9807,7 @@
           "reasoning": 58.2,
           "coding": 59.0,
           "chinese": 39.3,
-          "multimodal": 44.9,
+          "multimodal": 47.2,
           "office": 45.5
         },
         "raw_benchmarks": {
@@ -9961,7 +10025,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 47.4,
+        "public_overall": 48.1,
         "dev_overall": 53.0,
         "performance_index": 49.5,
         "aa_overall": 31.8,
@@ -9974,7 +10038,7 @@
           "reasoning": 52.9,
           "coding": 52.9,
           "chinese": 50.2,
-          "multimodal": null,
+          "multimodal": 42.2,
           "office": 47.8
         },
         "raw_benchmarks": {
@@ -9983,7 +10047,7 @@
           "reasoning": 66.4,
           "coding": 61.5,
           "chinese": 86.5,
-          "multimodal": null,
+          "multimodal": 76.8,
           "office": null
         },
         "benchmark_details": {
@@ -10006,6 +10070,10 @@
           },
           "chinese_cached": {
             "value": 86.5,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 76.8,
             "origin": "cache"
           },
           "openrouter": {
@@ -10101,7 +10169,7 @@
           "reasoning": 55.8,
           "coding": 52.9,
           "chinese": 46.7,
-          "multimodal": 51.9,
+          "multimodal": 51.3,
           "office": 44.0
         },
         "raw_benchmarks": {
@@ -10213,7 +10281,7 @@
       "is_archived": true,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 45.8,
+        "public_overall": 45.6,
         "dev_overall": 47.8,
         "performance_index": 45.5,
         "aa_overall": 28.4,
@@ -10226,7 +10294,7 @@
           "reasoning": 50.8,
           "coding": 46.5,
           "chinese": 55.7,
-          "multimodal": 35.1,
+          "multimodal": 32.8,
           "office": 48.1
         },
         "raw_benchmarks": {
@@ -10687,7 +10755,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 43.1,
+        "public_overall": 43.3,
         "dev_overall": 45.8,
         "performance_index": 43.1,
         "aa_overall": 30.7,
@@ -10700,8 +10768,8 @@
           "reasoning": 43.2,
           "coding": 43.2,
           "chinese": null,
-          "multimodal": null,
-          "office": 67.4
+          "multimodal": 45.3,
+          "office": 66.9
         },
         "raw_benchmarks": {
           "arena": null,
@@ -10709,7 +10777,7 @@
           "reasoning": null,
           "coding": null,
           "chinese": null,
-          "multimodal": null,
+          "multimodal": 78.8,
           "office": 1630.0
         },
         "benchmark_details": {
@@ -10717,6 +10785,10 @@
             "value": 30.7,
             "origin": "cache",
             "matched": null
+          },
+          "multimodal_cached": {
+            "value": 78.8,
+            "origin": "cache"
           },
           "gdpval": {
             "value": 1630.0,
@@ -10920,6 +10992,133 @@
       ]
     },
     {
+      "id": "google-cellgemma-e4b",
+      "name": "Google CellGemma E4B",
+      "provider": "Google",
+      "region": "US",
+      "release_date": "2026-12-01",
+      "is_archived": false,
+      "tier_column": "edge_local",
+      "scores": {
+        "public_overall": 41.7,
+        "dev_overall": 48.6,
+        "performance_index": 44.5,
+        "aa_overall": 27.4,
+        "aa_official_rank": null,
+        "value_score": 38.5,
+        "speed_score": 86.3,
+        "sub_scores": {
+          "arena": 37.7,
+          "aa_intelligence": 39.4,
+          "reasoning": 48.0,
+          "coding": 47.8,
+          "chinese": 35.4,
+          "multimodal": 38.6,
+          "office": 39.0
+        },
+        "raw_benchmarks": {
+          "arena": 1318.0,
+          "aa_intelligence": 27.4,
+          "reasoning": 62.8,
+          "coding": 57.5,
+          "chinese": 76.0,
+          "multimodal": 75.5,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1318.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 27.4,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 62.8,
+            "origin": "cache"
+          },
+          "coding_cached": {
+            "value": 57.5,
+            "origin": "cache"
+          },
+          "chinese_cached": {
+            "value": 76.0,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 75.5,
+            "origin": "cache"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "同时登上 HF 与魔搭社区热门榜的 Google 4B 轻量化科学/端侧新模型，3G 显存极速运行。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "HF·魔搭双热榜",
+          "科研端侧",
+          "8G显存可跑"
+        ],
+        "not_for": [
+          "中文网文"
+        ],
+        "official_url": "https://huggingface.co/google/cellgemma-e4b"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "Gemma License",
+        "params_total_b": 4,
+        "params_active_b": 4,
+        "context_window_k": 128,
+        "api_pricing_usd_per_1m": {
+          "input": 0.01,
+          "output": 0.04
+        },
+        "speed_tps": 265,
+        "ttft_sec": 0.09,
+        "blended_price_usd_per_1m": 0.018
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 3,
+        "ollama_cmd": "ollama run cellgemma:e4b",
+        "vllm_cmd": "vllm serve google/cellgemma-e4b",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "downloads_30d": 20024,
+          "likes": 775,
+          "gated": false,
+          "license": "apache-2.0",
+          "last_modified": "2026-12-01",
+          "download_cmd": "huggingface-cli download google/cellgemma-e4b",
+          "origin": "cache"
+        },
+        "modelscope": {
+          "repo_id": "google/cellgemma-e4b",
+          "url": "https://modelscope.cn/models/google/cellgemma-e4b",
+          "downloads": 3535,
+          "stars": 100,
+          "license": "apache-2.0",
+          "last_modified": "2026-12-01",
+          "download_cmd": "modelscope download --model google/cellgemma-e4b",
+          "origin": "cache"
+        }
+      },
+      "badges": [
+        "HF·魔搭双热榜",
+        "Google开源",
+        "8G显存可跑"
+      ]
+    },
+    {
       "id": "gpt-4o-2024",
       "name": "GPT-4o (经典版)",
       "provider": "OpenAI",
@@ -10928,7 +11127,7 @@
       "is_archived": true,
       "tier_column": "overseas_closed",
       "scores": {
-        "public_overall": 41.7,
+        "public_overall": 41.6,
         "dev_overall": 43.7,
         "performance_index": 42.8,
         "aa_overall": 26.8,
@@ -10941,7 +11140,7 @@
           "reasoning": 47.9,
           "coding": 42.5,
           "chinese": 45.2,
-          "multimodal": 46.2,
+          "multimodal": 45.1,
           "office": 41.3
         },
         "raw_benchmarks": {
@@ -11139,129 +11338,6 @@
       "badges": [
         "16G显存可跑",
         "历史归档"
-      ]
-    },
-    {
-      "id": "google-cellgemma-e4b",
-      "name": "Google CellGemma E4B",
-      "provider": "Google",
-      "region": "US",
-      "release_date": "2026-12-01",
-      "is_archived": false,
-      "tier_column": "edge_local",
-      "scores": {
-        "public_overall": 40.8,
-        "dev_overall": 48.6,
-        "performance_index": 44.5,
-        "aa_overall": 27.4,
-        "aa_official_rank": null,
-        "value_score": 38.5,
-        "speed_score": 86.3,
-        "sub_scores": {
-          "arena": 37.7,
-          "aa_intelligence": 39.4,
-          "reasoning": 48.0,
-          "coding": 47.8,
-          "chinese": 35.4,
-          "multimodal": null,
-          "office": 39.0
-        },
-        "raw_benchmarks": {
-          "arena": 1318.0,
-          "aa_intelligence": 27.4,
-          "reasoning": 62.8,
-          "coding": 57.5,
-          "chinese": 76.0,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1318.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 27.4,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 62.8,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 57.5,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 76.0,
-            "origin": "cache"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "同时登上 HF 与魔搭社区热门榜的 Google 4B 轻量化科学/端侧新模型，3G 显存极速运行。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "HF·魔搭双热榜",
-          "科研端侧",
-          "8G显存可跑"
-        ],
-        "not_for": [
-          "中文网文"
-        ],
-        "official_url": "https://huggingface.co/google/cellgemma-e4b"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "Gemma License",
-        "params_total_b": 4,
-        "params_active_b": 4,
-        "context_window_k": 128,
-        "api_pricing_usd_per_1m": {
-          "input": 0.01,
-          "output": 0.04
-        },
-        "speed_tps": 265,
-        "ttft_sec": 0.09,
-        "blended_price_usd_per_1m": 0.018
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 3,
-        "ollama_cmd": "ollama run cellgemma:e4b",
-        "vllm_cmd": "vllm serve google/cellgemma-e4b",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "google/cellgemma-e4b",
-          "url": "https://huggingface.co/google/cellgemma-e4b",
-          "downloads_30d": 20024,
-          "likes": 775,
-          "gated": false,
-          "license": "apache-2.0",
-          "last_modified": "2026-12-01",
-          "download_cmd": "huggingface-cli download google/cellgemma-e4b",
-          "origin": "cache"
-        },
-        "modelscope": {
-          "repo_id": "google/cellgemma-e4b",
-          "url": "https://modelscope.cn/models/google/cellgemma-e4b",
-          "downloads": 3535,
-          "stars": 100,
-          "license": "apache-2.0",
-          "last_modified": "2026-12-01",
-          "download_cmd": "modelscope download --model google/cellgemma-e4b",
-          "origin": "cache"
-        }
-      },
-      "badges": [
-        "HF·魔搭双热榜",
-        "Google开源",
-        "8G显存可跑"
       ]
     },
     {
@@ -11862,7 +11938,7 @@
       "is_archived": false,
       "tier_column": "edge_local",
       "scores": {
-        "public_overall": 31.7,
+        "public_overall": 32.0,
         "dev_overall": 37.2,
         "performance_index": 31.7,
         "aa_overall": 20.1,
@@ -11875,8 +11951,8 @@
           "reasoning": 30.7,
           "coding": 30.7,
           "chinese": null,
-          "multimodal": null,
-          "office": 46.1
+          "multimodal": 34.4,
+          "office": 45.9
         },
         "raw_benchmarks": {
           "arena": null,
@@ -11884,7 +11960,7 @@
           "reasoning": null,
           "coding": null,
           "chinese": null,
-          "multimodal": null,
+          "multimodal": 74.5,
           "office": 1319.0
         },
         "benchmark_details": {
@@ -11892,6 +11968,10 @@
             "value": 20.1,
             "origin": "cache",
             "matched": null
+          },
+          "multimodal_cached": {
+            "value": 74.5,
+            "origin": "cache"
           },
           "gdpval": {
             "value": 1319.0,
@@ -12089,7 +12169,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 28.7,
+        "public_overall": 28.9,
         "dev_overall": 31.9,
         "performance_index": 28.7,
         "aa_overall": 12.9,
@@ -12102,8 +12182,8 @@
           "reasoning": 27.6,
           "coding": 27.6,
           "chinese": null,
-          "multimodal": null,
-          "office": 37.9
+          "multimodal": 30.5,
+          "office": 37.8
         },
         "raw_benchmarks": {
           "arena": null,
@@ -12111,7 +12191,7 @@
           "reasoning": null,
           "coding": null,
           "chinese": null,
-          "multimodal": null,
+          "multimodal": 72.0,
           "office": 1136.0
         },
         "benchmark_details": {
@@ -12119,6 +12199,10 @@
             "value": 12.9,
             "origin": "cache",
             "matched": null
+          },
+          "multimodal_cached": {
+            "value": 72.0,
+            "origin": "cache"
           },
           "gdpval": {
             "value": 1136.0,
@@ -12195,7 +12279,7 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 27.2,
+        "public_overall": 27.7,
         "dev_overall": 29.9,
         "performance_index": 27.2,
         "aa_overall": 12.5,
@@ -12208,8 +12292,8 @@
           "reasoning": 26.1,
           "coding": 26.1,
           "chinese": null,
-          "multimodal": null,
-          "office": 35.1
+          "multimodal": 31.8,
+          "office": 35.3
         },
         "raw_benchmarks": {
           "arena": null,
@@ -12217,7 +12301,7 @@
           "reasoning": null,
           "coding": null,
           "chinese": null,
-          "multimodal": null,
+          "multimodal": 73.2,
           "office": 1084.0
         },
         "benchmark_details": {
@@ -12225,6 +12309,10 @@
             "value": 12.5,
             "origin": "cache",
             "matched": null
+          },
+          "multimodal_cached": {
+            "value": 73.2,
+            "origin": "cache"
           },
           "gdpval": {
             "value": 1084.0,

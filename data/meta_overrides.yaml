@@ -1955,7 +1955,7 @@ models:
   provider: DeepSeek
   release_date: '2026-08-12'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     commandcode:
     - deepseek-v4-pro
@@ -1974,7 +1974,9 @@ models:
     - deepseek-v4-pro
     chinese:
     - deepseek-v4-pro
-    multimodal: []
+    multimodal:
+    - deepseek-v4-pro
+    - deepseek-v4
   consumer_meta:
     one_liner: DeepSeek 2026 新一代开源推理与全能旗舰，AA GPQA 与 LiveBench 2026 稳居世界第一梯队。
     access_type: direct_cn
@@ -2079,7 +2081,7 @@ models:
   provider: 智谱 AI
   release_date: '2026-02-15'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - z-ai/glm-5
@@ -2098,7 +2100,9 @@ models:
     - glm-4.5
     chinese:
     - glm-5
-    multimodal: []
+    multimodal:
+    - glm-5
+    - glm-5-open
   consumer_meta:
     one_liner: 智谱 2026 开源 MoE 大底座，HF 与魔搭双库开源，Agent 工具调用与中文工程能力出众。
     access_type: direct_cn
@@ -2206,7 +2210,7 @@ models:
   provider: 阿里云
   release_date: '2026-02-25'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen3.5-122b-a10b
@@ -2223,7 +2227,8 @@ models:
     - Qwen3.5-122B-A10B
     chinese:
     - qwen3.5-122b-a10b
-    multimodal: []
+    multimodal:
+    - qwen3.5-122b-a10b
   consumer_meta:
     one_liner: 仅 10B 激活参数的 122B 开源 MoE 怪兽，Mac Studio 128G / 双卡服务器即可满速跑。
     access_type: direct_cn
@@ -2271,7 +2276,7 @@ models:
   provider: MiniMax
   release_date: '2026-02-12'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - minimax/minimax-m2.5
@@ -2288,7 +2293,8 @@ models:
     - minimax-m2.5
     chinese:
     - minimax-m2.5
-    multimodal: []
+    multimodal:
+    - minimax-m2.5
   consumer_meta:
     one_liner: MiniMax 2026 开源长上下文主力，HF 与魔搭双库开放权重，适合私有化知识库与 Agent。
     access_type: direct_cn
@@ -3077,7 +3083,7 @@ models:
   provider: 阿里云
   release_date: '2026-12-04'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen4-35b-a3b
@@ -3095,7 +3101,8 @@ models:
     - qwen4-35b-a3b
     chinese:
     - qwen4-35b-a3b
-    multimodal: []
+    multimodal:
+    - qwen4-35b-a3b
   consumer_meta:
     one_liner: 2026.12 炸场级 24G 显存新卡皇！35B/A3B 稀疏 MoE 支持 1M 上下文，API 仅 $0.02/M。
     access_type: direct_cn
@@ -3134,7 +3141,7 @@ models:
   provider: 阿里云
   release_date: '2026-04-27'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen3.6-35b-a3b
@@ -3151,7 +3158,8 @@ models:
     - qwen3.6-35b-a3b
     chinese:
     - qwen3.6-35b-a3b
-    multimodal: []
+    multimodal:
+    - qwen3.6-35b-a3b
   consumer_meta:
     one_liner: 仅 3B 激活的 35B 本地 MoE 神U，RTX 4090 / Mac 32G 跑出百 token/s 丝滑速度。
     access_type: direct_cn
@@ -3253,7 +3261,7 @@ models:
   provider: 阿里云
   release_date: '2026-02-25'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen3.5-27b
@@ -3271,7 +3279,8 @@ models:
     - qwen3.5-27b
     chinese:
     - qwen3.5-27b
-    multimodal: []
+    multimodal:
+    - qwen3.5-27b
   consumer_meta:
     one_liner: 稠密 27B 参数黄金甜点，24G 显存留出充足长上下文 KV 缓存，逻辑与中文写作极稳。
     access_type: direct_cn
@@ -3312,7 +3321,7 @@ models:
   provider: DeepSeek
   release_date: '2026-10-17'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     commandcode:
     - deepseek-v4-1-flash
@@ -3331,7 +3340,9 @@ models:
     - deepseek-v4-flash
     chinese:
     - deepseek-v4-flash
-    multimodal: []
+    multimodal:
+    - deepseek-v4.1-flash
+    - deepseek-v4-flash
   consumer_meta:
     one_liner: 2026.10 极速轻量推理爆款！1M 上下文 + $0.02/M 逆天低价，高并发 Agent 必选。
     access_type: direct_cn
@@ -3429,7 +3440,7 @@ models:
   provider: 阿里云
   release_date: '2026-03-10'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen3.5-9b
@@ -3445,7 +3456,8 @@ models:
     - qwen3.5-9b
     chinese:
     - qwen3.5-9b
-    multimodal: []
+    multimodal:
+    - qwen3.5-9b
   consumer_meta:
     one_liner: RTX 4060 8G 与 16G 笔记本的 2026 离线神器！仅需 6G 显存即可流畅跑深度思考。
     access_type: direct_cn
@@ -3486,7 +3498,7 @@ models:
   provider: 阿里云
   release_date: '2026-08-14'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     commandcode:
     - qwen3-8-27b
@@ -3504,7 +3516,8 @@ models:
     - qwen3.8-27b
     chinese:
     - qwen3.8-27b
-    multimodal: []
+    multimodal:
+    - qwen3.8-27b
   consumer_meta:
     one_liner: Hugging Face 月下载超 540 万的 24G 显存稠密神U，原生支持 1M 上下文与深度推理。
     access_type: direct_cn
@@ -3545,7 +3558,7 @@ models:
   provider: 小米
   release_date: '2026-09-21'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - xiaomi/mimo-v2.6-flash
@@ -3562,7 +3575,8 @@ models:
     - mimo-v2.6-flash
     chinese:
     - mimo-v2.6-flash
-    multimodal: []
+    multimodal:
+    - mimo-v2.6-flash
   consumer_meta:
     one_liner: 小米开源强化学习轻量推理模型，1M 上下文 + 极速响应，附带 9B 蒸馏版供 8G 显存本地跑。
     access_type: direct_cn
@@ -4693,7 +4707,7 @@ models:
   provider: 阿里云
   release_date: '2026-08-12'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - qwen/qwen3.8-2.4t-a95b
@@ -4709,7 +4723,8 @@ models:
     - qwen3.8-2.4t-a95b
     chinese:
     - qwen3.8-2.4t-a95b
-    multimodal: []
+    multimodal:
+    - qwen3.8-2.4t-a95b
   consumer_meta:
     one_liner: 2.4 万亿总参 / 95B 激活参数的开源 MoE 巨无霸，AA GPQA 上榜，集群级科研推理天花板。
     access_type: direct_cn
@@ -5306,7 +5321,7 @@ models:
   provider: 智谱 AI
   release_date: '2026-08-18'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - z-ai/glm-5.3
@@ -5322,7 +5337,9 @@ models:
     - glm-5.3
     chinese:
     - glm-5.3
-    multimodal: []
+    multimodal:
+    - glm-5.3
+    - glm-5.3-open
   consumer_meta:
     one_liner: HF 热榜爆款！月下载 61 万+、2500+ Likes，智谱最新开源 MoE 底座，代码与 Agent 工具调用极强。
     access_type: direct_cn
@@ -5419,7 +5436,7 @@ models:
   provider: 美团
   release_date: '2026-11-15'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - meituan/longcat-2.5
@@ -5435,7 +5452,8 @@ models:
     - longcat-2.5
     chinese:
     - longcat-2.5
-    multimodal: []
+    multimodal:
+    - longcat-2.5
   consumer_meta:
     one_liner: 魔搭社区热门开源新秀！美团龙猫 LongCat 2.5，中文生活服务、Agent 规划与代码表现均衡。
     access_type: direct_cn
@@ -5476,7 +5494,7 @@ models:
   provider: 星辰 AGI
   release_date: '2026-11-28'
   tier_column: open_source
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - xingchen/xing-4.1
@@ -5492,7 +5510,8 @@ models:
     - xing-4.1
     chinese:
     - xing-4.1
-    multimodal: []
+    multimodal:
+    - xing-4.1
   consumer_meta:
     one_liner: 魔搭社区 4.8 万+ 下载黑马开源模型，中文长文推理与结构化生成社区热度极高。
     access_type: direct_cn
@@ -5588,7 +5607,7 @@ models:
   provider: 面壁智能
   release_date: '2026-12-01'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - openbmb/minicpm5-15b-a2.5b
@@ -5604,7 +5623,9 @@ models:
     - minicpm5-15b
     chinese:
     - minicpm5-15b
-    multimodal: []
+    multimodal:
+    - minicpm5-15b
+    - minicpm-5-15b
   consumer_meta:
     one_liner: HF 趋势榜第 2 名！2026.12 面壁最新 15B/A2.5B 稀疏端侧钢炮，16G 显存极速跑出越级推理能力。
     access_type: direct_cn
@@ -5758,7 +5779,7 @@ models:
   provider: Google
   release_date: '2026-12-01'
   tier_column: edge_local
-  supports_multimodal: false
+  supports_multimodal: true
   aliases:
     openrouter:
     - google/cellgemma-e4b
@@ -5774,7 +5795,8 @@ models:
     - cellgemma-e4b
     chinese:
     - cellgemma-e4b
-    multimodal: []
+    multimodal:
+    - cellgemma-e4b
   consumer_meta:
     one_liner: 同时登上 HF 与魔搭社区热门榜的 Google 4B 轻量化科学/端侧新模型，3G 显存极速运行。
     access_type: proxy_needed
@@ -5877,6 +5899,9 @@ models:
     - thinkingmachines/inkling
     commandcode:
     - inkling
+    multimodal:
+    - inkling
+    - thinkingmachines-inkling
   consumer_meta:
     one_liner: Thinking Machines 首款开放权重旗舰，975B/41B MoE，文本/图像/音频原生混合推理，可调思考强度。
     access_type: proxy_needed
@@ -5923,6 +5948,9 @@ models:
     - thinkingmachines/inkling-small
     commandcode:
     - inkling-small
+    multimodal:
+    - inkling-small
+    - thinkingmachines-inkling-small
   consumer_meta:
     one_liner: Inkling 家族的高性价比尺寸，保留文本/图像/音频三模态与可调思考强度，定价只有旗舰的三分之一。
     access_type: proxy_needed
@@ -5969,6 +5997,9 @@ models:
     - thinkingmachines/inkling-2-small
     commandcode:
     - inkling-2-small
+    multimodal:
+    - inkling-2-small
+    - thinkingmachines-inkling-2-small
   consumer_meta:
     one_liner: Inkling 第二代最强者，594B/17B MoE，办公文档与知识工作接近人类专家水位，百万上下文 + 视觉推理。
     access_type: proxy_needed
@@ -6018,6 +6049,9 @@ models:
     - thinkingmachines/inkling-2-mini
     commandcode:
     - inkling-2-mini
+    multimodal:
+    - inkling-2-mini
+    - thinkingmachines-inkling-2-mini
   consumer_meta:
     one_liner: 26B 级开源循环 Transformer，笔记本可跑的 agentic coding 与知识工作小钢炮，$0.075/M 极低价。
     access_type: proxy_needed
