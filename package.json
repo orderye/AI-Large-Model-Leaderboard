@@ -1,0 +1,29 @@
+{
+  "name": "llm-ladder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI 大模型天梯榜 (LLM Ladder 2026) — 兼顾大众选型与极客开发的交互式天梯图与 GitOps 数据管线",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "sync:data": "python3 scripts/fetch_and_build.py --offline-cache",
+    "sync:live": "python3 scripts/fetch_and_build.py"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.1.11",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}

@@ -1,0 +1,77 @@
+name: Daily Sync LLM Ladder Data
+
+on:
+  schedule:
+    # 每天 UTC 02:00 运行（即北京时间每天上午 10:00）
+    - cron: '0 2 * * *'
+  # 支持随时在 GitHub 网页端手动点击 "Run workflow" 立即更新
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run live benchmark sync & scoring pipeline
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+        run: python scripts/fetch_and_build.py
+
+      - name: Collect sync report & new-model radar
+        id: summary
+        run: |
+          if [ -f data/sync_report.md ]; then
+            echo "sync_report<<EOF" >> $GITHUB_OUTPUT
+            cat data/sync_report.md >> $GITHUB_OUTPUT
+            echo "EOF" >> $GITHUB_OUTPUT
+          fi
+          if [ -f data/new_models_radar.md ]; then
+            echo "radar_report<<EOF" >> $GITHUB_OUTPUT
+            cat data/new_models_radar.md >> $GITHUB_OUTPUT
+            echo "EOF" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Block merge when algorithm audit fails
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          payload = json.load(open("data/models.json", encoding="utf-8"))
+          if payload.get("audit_passed", True):
+              print("算法基线审核通过")
+          else:
+              print("::error::算法基线审核未通过，越界项见 data/sync_report.md")
+              sys.exit(1)
+          PY
+
+      - name: Create Pull Request if data changed
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore(data): 自动同步最新公开基准榜单与 API 价格"
+          title: "🤖 [自动更新] 大模型天梯榜数据同步"
+          body: |
+            ### 📊 本次公开榜单同步概览
+            ${{ steps.summary.outputs.sync_report }}
+
+            ### 🛰️ 新模型雷达（近 14 天旗舰厂未收录模型）
+            ${{ steps.summary.outputs.radar_report }}
+
+            请检查下方 `data/models.json` 的 Diff，确认无异常后点击 **Merge** 即可自动触发线上部署。
+          branch: bot/daily-data-sync
+          delete-branch: true
+          labels: auto-sync

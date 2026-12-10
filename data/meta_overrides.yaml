@@ -1,0 +1,6055 @@
+# AI 大模型天梯榜 (2026.12) — 覆盖中美全主流厂商 + Hugging Face / 魔搭社区热门开源模型
+# 共收录 107 款模型：87 款 2026 现行在榜主力 + 20 款 2024–2025 历史归档经典
+
+models:
+- id: gemini-4-carbon
+  name: Gemini 4 Carbon
+  provider: Google
+  release_date: '2026-11-10'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gemini-4-carbon
+    openrouter:
+    - google/gemini-4-carbon
+    aa:
+    - gemini-4-carbon
+    - gemini-4-carbon-medium
+    - gemini-4-carbon-low
+    arena:
+    - gemini-4-carbon
+    - gemini-3.1-pro-preview-high
+    livebench:
+    - gemini-3.1-pro-preview-high
+    - gemini-4-carbon
+    swebench:
+    - gemini-4-carbon
+    - gemini-3-pro-preview
+    livecodebench:
+    - gemini-4-carbon
+    - gemini-3-pro
+    chinese:
+    - gemini-4-carbon
+    multimodal:
+    - gemini-4-carbon
+  consumer_meta:
+    one_liner: Google 2026 年底终极多模态旗舰，AA 综合智力榜登顶，原生百万上下文与视频推理无短板。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 全能旗舰
+    - 百万长文
+    - 看图识字
+    - 深度推理
+    not_for:
+    - 国内免代理直连
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 4.0
+      output: 20.0
+    speed_tps: 92
+    ttft_sec: 0.72
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA智力榜#1
+  - 百万上下文
+  - 多模态之王
+- id: claude-opus-5.5
+  name: Claude Opus 5.5
+  provider: Anthropic
+  release_date: '2026-09-22'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - claude-opus-5-5
+    openrouter:
+    - anthropic/claude-opus-5.5
+    - anthropic/claude-opus-5
+    aa:
+    - claude-opus-5-5
+    - claude-opus-5-5-xhigh
+    - claude-opus-5-5-high
+    arena:
+    - claude-opus-5-5
+    - claude-opus-4-6
+    livebench:
+    - claude-opus-4-8-xhigh-effort
+    - claude-opus-4-7-xhigh-effort
+    - claude-opus-4-6-thinking-auto-high-effort
+    swebench:
+    - claude-opus-5-5
+    - claude-opus-4-6
+    - claude-opus-4-5
+    livecodebench:
+    - claude-opus-5-5
+    - claude-opus-4-5
+    chinese:
+    - claude-opus-5-5
+    multimodal:
+    - claude-opus-5-5
+  consumer_meta:
+    one_liner: Anthropic 2026 巅峰工程与科研旗舰，HLE/SciCode 领跑，复杂架构重构与长文写作质感极佳。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 工程编程
+    - 科研推理
+    - 自然写作
+    - Agent 长任务
+    not_for:
+    - 低预算高频批量调用
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 4.0
+      output: 20.0
+    speed_tps: 76
+    ttft_sec: 0.85
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 编程天花板
+  - 科研王者
+  - 百万上下文
+- id: gpt-6.2-astra
+  name: GPT-6.2 Astra
+  provider: OpenAI
+  release_date: '2026-11-17'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gpt-6-2-astra
+    openrouter:
+    - openai/gpt-6.2-astra
+    - openai/gpt-6.2-astra-pro
+    aa:
+    - gpt-6-astra
+    - gpt-6-astra-xhigh
+    - gpt-6-astra-high
+    arena:
+    - gpt-6.2-astra
+    - gpt-5.5
+    livebench:
+    - gpt-5.5-xhigh
+    - gpt-5.5-high
+    - gpt-5.4-xhigh
+    swebench:
+    - gpt-6.2-astra
+    - gpt-5.2-codex
+    livecodebench:
+    - gpt-6-astra
+    - gpt-5-2
+    - gpt-5
+    chinese:
+    - gpt-6.2-astra
+    multimodal:
+    - gpt-6.2-astra
+  consumer_meta:
+    one_liner: OpenAI 2026.11 旗舰级推理与全能标杆，GPQA 科学推理登顶，复杂多步骤规划稳如磐石。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 科研数学
+    - 深度推理
+    - 复杂规划
+    - 看图识字
+    not_for:
+    - 极致低成本批量 API
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1050
+    api_pricing_usd_per_1m:
+      input: 8.0
+      output: 40.0
+    speed_tps: 82
+    ttft_sec: 0.9
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - GPQA#1
+  - 全能旗舰
+  - 百万上下文
+- id: claude-sonnet-5.5
+  name: Claude Sonnet 5.5
+  provider: Anthropic
+  release_date: '2026-09-28'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - claude-sonnet-5-5
+    openrouter:
+    - anthropic/claude-sonnet-5.5
+    - anthropic/claude-sonnet-5
+    aa:
+    - claude-sonnet-5-5
+    - claude-sonnet-5-5-xhigh
+    arena:
+    - claude-sonnet-5-5
+    livebench:
+    - claude-sonnet-5-xhigh-effort
+    - claude-sonnet-4-6-thinking-auto-medium-effort
+    swebench:
+    - claude-sonnet-5-5
+    - claude-sonnet-4-5
+    livecodebench:
+    - claude-sonnet-5-5
+    chinese:
+    - claude-sonnet-5-5
+    multimodal:
+    - claude-sonnet-5-5
+  consumer_meta:
+    one_liner: 开发者日常写代码与 Agent 编排的黄金主力，兼顾旗舰智力与高速低延迟响应。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 日常编程
+    - Agent 编排
+    - 自然写作
+    - 长文档分析
+    not_for:
+    - 国内免代理直连
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 10.0
+    speed_tps: 96
+    ttft_sec: 0.62
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 编程主力
+  - 写作强
+  - 免费可用
+- id: gpt-6.2-sol
+  name: GPT-6.2 Sol
+  provider: OpenAI
+  release_date: '2026-11-17'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gpt-6-2-sol
+    openrouter:
+    - openai/gpt-6.2-sol
+    - openai/gpt-6.1-sol
+    aa:
+    - gpt-6-1-sol
+    - gpt-6-1-sol-xhigh
+    - gpt-6-sol
+    - gpt-5-6-sol
+    arena:
+    - gpt-6.2-sol
+    livebench:
+    - gpt-5.4-xhigh
+    - gpt-5.5
+    swebench:
+    - gpt-6.2-sol
+    - gpt-5.2-codex
+    livecodebench:
+    - gpt-6-1-sol
+    - gpt-5-2
+    chinese:
+    - gpt-6.2-sol
+    multimodal:
+    - gpt-6.2-sol
+  consumer_meta:
+    one_liner: OpenAI 2026 高速均衡主力，价格仅为 Astra 四分之一，日常对话、编程与多模态全面在线。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 日常主力
+    - 全栈开发
+    - 看图识字
+    - 高性价比闭源
+    not_for:
+    - 离线本地部署
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1050
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 10.0
+    speed_tps: 118
+    ttft_sec: 0.45
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 高速旗舰
+  - 均衡主力
+  - 免费可用
+- id: gemini-4-neon
+  name: Gemini 4 Neon
+  provider: Google
+  release_date: '2026-11-18'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gemini-4-neon
+    openrouter:
+    - google/gemini-4-neon
+    aa:
+    - gemini-4-argon
+    - gemini-4-carbon-low
+    arena:
+    - gemini-4-neon
+    livebench:
+    - gemini-3.5-flash-high
+    swebench:
+    - gemini-4-neon
+    livecodebench:
+    - gemini-3-flash-reasoning
+    chinese:
+    - gemini-4-neon
+    multimodal:
+    - gemini-4-neon
+  consumer_meta:
+    one_liner: Google 2026.11 敏捷多模态主力，1M 上下文吞吐飞快，兼顾代码与音视频理解。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 敏捷开发
+    - 音视频理解
+    - 百万长文
+    - 免费可用
+    not_for:
+    - 国内直接访问
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 3.0
+      output: 15.0
+    speed_tps: 128
+    ttft_sec: 0.42
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 极速多模态
+  - 百万上下文
+  - 免费可用
+- id: grok-4.7
+  name: Grok 4.7
+  provider: xAI
+  release_date: '2026-09-21'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - grok-4-7
+    openrouter:
+    - x-ai/grok-4.7
+    - x-ai/grok-4.6
+    - x-ai/grok-4.5
+    aa:
+    - grok-4
+    - grok-4.7
+    arena:
+    - Grok-4-0709
+    - grok-4.7
+    livebench:
+    - grok-4.7
+    swebench:
+    - grok-4.7
+    livecodebench:
+    - grok-4.7
+    chinese:
+    - grok-4.7
+    multimodal:
+    - grok-4.7
+  consumer_meta:
+    one_liner: xAI 2026 实时联网与深度推理旗舰，热点检索极快、逻辑锋利直率。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 实时热点
+    - 联网搜索
+    - 深度推理
+    not_for:
+    - 中文公文写作
+    official_url: https://grok.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 500
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 6.0
+    speed_tps: 104
+    ttft_sec: 0.58
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 实时联网
+  - 推理强
+  - 高速响应
+- id: claude-fable-5.2
+  name: Claude Fable 5.2
+  provider: Anthropic
+  release_date: '2026-11-09'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - claude-fable-5-2
+    openrouter:
+    - anthropic/claude-fable-5.2
+    aa:
+    - claude-fable-5-1
+    - claude-fable-5-1-xhigh
+    - claude-fable-5-1-high
+    arena:
+    - claude-fable-5.2
+    livebench:
+    - claude-fable-5-xhigh-effort
+    swebench:
+    - claude-fable-5.2
+    livecodebench:
+    - claude-fable-5.2
+    chinese:
+    - claude-fable-5.2
+    multimodal:
+    - claude-fable-5.2
+  consumer_meta:
+    one_liner: Anthropic 2026.11 顶级深度推理与叙事创作旗舰，HLE 与 SciCode 稳居全球前三。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 科研推理
+    - 深度写作
+    - 复杂架构
+    - 百万长文
+    not_for:
+    - 高并发低价批量调用
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 8.0
+      output: 40.0
+    speed_tps: 72
+    ttft_sec: 0.92
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - HLE前3
+  - 创作旗舰
+  - 百万上下文
+- id: gpt-6.1-terra
+  name: GPT-6.1 Terra
+  provider: OpenAI
+  release_date: '2026-10-26'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gpt-6-1-terra
+    openrouter:
+    - openai/gpt-6.1-terra
+    - openai/gpt-6.1-terra-pro
+    aa:
+    - gpt-6-1-terra
+    - gpt-6-1-terra-xhigh
+    - gpt-6-1-terra-high
+    arena:
+    - gpt-6.1-terra
+    livebench:
+    - gpt-5.4-mini-xhigh
+    swebench:
+    - gpt-6.1-terra
+    livecodebench:
+    - gpt-6-1-terra
+    chinese:
+    - gpt-6.1-terra
+    multimodal:
+    - gpt-6.1-terra
+  consumer_meta:
+    one_liner: OpenAI 2026.10 高性价比百万上下文甜点旗舰，AA 智力榜前 15 且价格极具竞争力。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 高性价比闭源
+    - 百万长文
+    - 日常主力
+    - 看图识字
+    not_for:
+    - 离线本地部署
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1050
+    api_pricing_usd_per_1m:
+      input: 1.0
+      output: 5.0
+    speed_tps: 132
+    ttft_sec: 0.4
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA全球前15
+  - 百万上下文
+  - 免费可用
+- id: meta-muse-wonder
+  name: Meta Muse Wonder
+  provider: Meta
+  release_date: '2026-10-12'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - muse-wonder-1-0
+    openrouter:
+    - meta/muse-wonder
+    aa:
+    - muse-wonder-full
+    - muse-wonder
+    arena:
+    - muse-wonder
+    livebench:
+    - muse-wonder
+    swebench:
+    - muse-wonder
+    livecodebench:
+    - muse-wonder
+    chinese:
+    - muse-wonder
+    multimodal:
+    - muse-wonder
+  consumer_meta:
+    one_liner: Meta 2026.10 全新 Muse 系列闭源旗舰，强势杀入 AA 全球前 20 与 SciCode 前 4。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 科学编程
+    - 英文旗舰
+    - 多模态理解
+    - 百万长文
+    not_for:
+    - 国内免代理直连
+    official_url: https://meta.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 4.0
+      output: 20.0
+    speed_tps: 95
+    ttft_sec: 0.58
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA全球前20
+  - SciCode#4
+  - 百万上下文
+- id: gemini-4-argon
+  name: Gemini 4 Argon
+  provider: Google
+  release_date: '2026-10-13'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gemini-4-argon
+    openrouter:
+    - google/gemini-4-argon
+    aa:
+    - gemini-4-argon
+    arena:
+    - gemini-4-argon
+    livebench:
+    - gemini-3.5-flash-high
+    swebench:
+    - gemini-4-argon
+    livecodebench:
+    - gemini-4-argon
+    chinese:
+    - gemini-4-argon
+    multimodal:
+    - gemini-4-argon
+  consumer_meta:
+    one_liner: Google 2026.10 多模态均衡旗舰，稳居 AA 智力榜前 15，长文档与视觉解析稳健。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 多模态分析
+    - 百万长文
+    - 全栈开发
+    not_for:
+    - 国内直接访问
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 4.0
+      output: 20.0
+    speed_tps: 108
+    ttft_sec: 0.52
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA全球前15
+  - 多模态强
+  - 百万上下文
+- id: claude-haiku-5.5
+  name: Claude Haiku 5.5
+  provider: Anthropic
+  release_date: '2026-10-07'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - claude-haiku-5-5
+    openrouter:
+    - anthropic/claude-haiku-5.5
+    aa:
+    - claude-haiku-5-5
+    arena:
+    - claude-haiku-5.5
+    livebench:
+    - claude-haiku-4-5-20251001-thinking-64k
+    swebench:
+    - claude-haiku-5-5
+    - claude-haiku-4-5-20251001
+    livecodebench:
+    - claude-haiku-5.5
+    chinese:
+    - claude-haiku-5.5
+    multimodal:
+    - claude-haiku-5.5
+  consumer_meta:
+    one_liner: Anthropic 2026 极速轻量主力，百万上下文低至 $0.10/M，高频 Agent 与实时客服首选。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 极速响应
+    - 高频 Agent
+    - 高性价比 API
+    - 看图识字
+    not_for:
+    - 极端困难科研竞赛
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 0.1
+      output: 0.5
+    speed_tps: 168
+    ttft_sec: 0.24
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 极速低价
+  - 百万上下文
+  - 性价比之王
+- id: amazon-ergo-1.0
+  name: Amazon Ergo 1.0
+  provider: Amazon
+  release_date: '2026-12-01'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - ergo-1-0
+    openrouter:
+    - amazon/ergo-1.0
+    aa:
+    - amazon-ergo-1.0
+    arena:
+    - amazon-ergo-1.0
+    livebench:
+    - amazon-ergo-1.0
+    swebench:
+    - amazon-ergo-1.0
+    livecodebench:
+    - amazon-ergo-1.0
+    chinese:
+    - amazon-ergo-1.0
+    multimodal:
+    - amazon-ergo-1.0
+  consumer_meta:
+    one_liner: AWS 2026.12 全新企业级旗舰，百万上下文与工具调用稳定，适合云原生工作流集成。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 企业云原生
+    - Agent 工作流
+    - 百万长文
+    not_for:
+    - 中文网文创意
+    official_url: https://aws.amazon.com/bedrock
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 1.0
+      output: 3.0
+    speed_tps: 112
+    ttft_sec: 0.44
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.12上新
+  - 企业云原生
+  - 百万上下文
+  hub_repos:
+    huggingface: Amazon-FMR/Ergo
+- id: gpt-5-2025
+  name: GPT-5 (2025)
+  provider: OpenAI
+  release_date: '2025-08-07'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - openai/gpt-5
+    - openai/gpt-5-chat
+    aa:
+    - gpt-5
+    - gpt-5-medium
+    - gpt-5-low
+    arena:
+    - gpt-5
+    - gpt-5-high
+    livebench:
+    - gpt-5-high
+    - gpt-5
+    swebench:
+    - gpt-5
+    - gpt-5-2025-08-07
+    livecodebench:
+    - gpt-5
+    chinese:
+    - gpt-5
+    multimodal:
+    - gpt-5
+  consumer_meta:
+    one_liner: 2025 年里程碑旗舰，已被 GPT-6.2 系列接棒，保留作历史跨代参考。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 历史跨代对比
+    - 通用对话
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 400
+    api_pricing_usd_per_1m:
+      input: 1.25
+      output: 10.0
+    speed_tps: 78
+    ttft_sec: 0.65
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2025旗舰
+  - 历史归档
+- id: claude-4-sonnet
+  name: Claude 4 Sonnet
+  provider: Anthropic
+  release_date: '2025-05-14'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - anthropic/claude-sonnet-4
+    aa:
+    - claude-4-sonnet-thinking
+    - claude-4-sonnet
+    arena:
+    - Claude Sonnet 4 (thinking-32k)
+    - Claude Sonnet 4 (20250514)
+    - claude-sonnet-4-20250514
+    livebench:
+    - claude-4-sonnet-20250514-thinking-64k
+    - claude-4-sonnet-20250514-base
+    swebench:
+    - claude-sonnet-4-20250514
+    - claude-4-sonnet-20250514
+    - claude-4-sonnet
+    livecodebench:
+    - claude-sonnet-4-20250514
+    - Claude-Sonnet-4 (Thinking)
+    chinese:
+    - claude-sonnet-4-20250514
+    - claude-4-sonnet
+    multimodal:
+    - claude-sonnet-4-20250514
+    - claude-4-sonnet
+  consumer_meta:
+    one_liner: 2025 年一代编程神机，现已迭代至 Claude Sonnet 5.5，归入历史经典。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 2025 工程编程标杆
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 200
+    api_pricing_usd_per_1m:
+      input: 3.0
+      output: 15.0
+    speed_tps: 68
+    ttft_sec: 0.8
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2025编程标杆
+  - 历史归档
+- id: gemini-2.5-pro
+  name: Gemini 2.5 Pro
+  provider: Google
+  release_date: '2025-05-06'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - google/gemini-2.5-pro
+    aa:
+    - gemini-2-5-pro
+    - gemini-2-5-pro-05-06
+    arena:
+    - Gemini-2.5-Pro
+    - Gemini-2.5-Pro-Preview-05-06
+    - gemini-2.5-pro-preview-05-06
+    livebench:
+    - gemini-2.5-pro-06-05-highthinking
+    - gemini-2.5-pro-preview-05-06
+    swebench:
+    - gemini-2.5-pro
+    - gemini-2.5-pro-preview-05-06
+    livecodebench:
+    - gemini-2.5-pro-preview-05-06
+    - Gemini-2.5-Pro-05-06
+    chinese:
+    - gemini-2.5-pro-preview-05-06
+    - gemini-2.5-pro
+    multimodal:
+    - gemini-2.5-pro-preview-05-06
+    - gemini-2.5-pro
+  consumer_meta:
+    one_liner: 2025 年霸榜 Chatbot Arena 的一代多模态传奇，现由 Gemini 4 系列接替。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 2025 长文多模态经典
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 1.25
+      output: 10.0
+    speed_tps: 86
+    ttft_sec: 0.9
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2025传奇
+  - 历史归档
+- id: openai-o3
+  name: OpenAI o3
+  provider: OpenAI
+  release_date: '2025-04-16'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - openai/o3
+    aa:
+    - o3
+    - o3-high
+    arena:
+    - o3-2025-04-16
+    - openai-o3
+    livebench:
+    - o3-high
+    - o3-2025-04-16-high
+    - o3-2025-04-16
+    swebench:
+    - o3
+    - o3-2025-04-16
+    livecodebench:
+    - o3__high
+    - O3 (High)
+    chinese:
+    - o3-2025-04-16
+    - openai-o3
+    multimodal:
+    - o3-2025-04-16
+    - openai-o3
+  consumer_meta:
+    one_liner: 2025 年初代慢思考深度推理王者，历史参考意义极高。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 2025 推理里程碑
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 200
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 8.0
+    speed_tps: 55
+    ttft_sec: 4.5
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 推理先驱
+  - 历史归档
+- id: grok-3
+  name: Grok 3
+  provider: xAI
+  release_date: '2025-02-17'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - x-ai/grok-3
+    aa:
+    - grok-3
+    - grok-3-mini-reasoning
+    arena:
+    - Grok-3-Preview-02-24
+    - grok-3-preview-02-24
+    livebench:
+    - grok-3-beta
+    - grok-3-mini-beta-high
+    swebench:
+    - grok-3
+    livecodebench:
+    - grok-3-mini-beta_high
+    - Grok-3-Mini (High)
+    chinese:
+    - grok-3-preview-02-24
+    multimodal:
+    - grok-3-preview-02-24
+  consumer_meta:
+    one_liner: 2025 年初 xAI 首代主力旗舰，现已迭代至 Grok 4.7。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://grok.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 3.0
+      output: 15.0
+    speed_tps: 92
+    ttft_sec: 0.7
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 历史归档
+- id: gpt-4o-2024
+  name: GPT-4o (经典版)
+  provider: OpenAI
+  release_date: '2024-08-06'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - openai/gpt-4o
+    - openai/gpt-4o-2024-08-06
+    aa:
+    - gpt-4o
+    - gpt-4o-2024-08-06
+    arena:
+    - gpt-4o-2024-08-06
+    - ChatGPT-4o-latest (2025-03-26)
+    livebench:
+    - gpt-4o-2024-08-06
+    swebench:
+    - gpt-4o-2024-08-06
+    - gpt-4o
+    livecodebench:
+    - gpt-4o-2024-08-06
+    - GPT-4O-2024-08-06
+    chinese:
+    - gpt-4o-2024-08-06
+    - chatgpt-4o-latest-20250326
+    multimodal:
+    - gpt-4o-2024-08-06
+    - chatgpt-4o-latest-20250326
+  consumer_meta:
+    one_liner: 2024 年国民级原生多模态参考锚点，最适合设为 100% 历史基准线观察两年进化幅度。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 设为100%历史基准线
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 2.5
+      output: 10.0
+    speed_tps: 95
+    ttft_sec: 0.5
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 经典锚点
+  - 历史归档
+- id: qwen4-max
+  name: 通义 Qwen4 Max
+  provider: 阿里云
+  release_date: '2026-11-16'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - qwen4-max
+    openrouter:
+    - qwen/qwen4-max
+    - qwen/qwen3.6-plus
+    aa:
+    - qwen3-8-max
+    - qwen4-max
+    arena:
+    - qwen4-max
+    livebench:
+    - qwen3.7-max
+    - qwen3.6-plus
+    swebench:
+    - qwen4-max
+    - qwen3-max
+    livecodebench:
+    - qwen4-max
+    chinese:
+    - qwen4-max
+    multimodal:
+    - qwen4-max
+  consumer_meta:
+    one_liner: 阿里云 2026.11 最新一代商业旗舰，百万上下文 + 中文商业洞察与代码推理全面拉满。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 中文旗舰
+    - 百万长文
+    - 商业分析
+    - 国内直连
+    not_for:
+    - 纯离线本地部署
+    official_url: https://tongyi.aliyun.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 1.42
+      output: 4.27
+    speed_tps: 88
+    ttft_sec: 0.52
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 百万上下文
+  - 免费可用
+- id: tencent-hy4
+  name: 腾讯混元 HY4
+  provider: 腾讯
+  release_date: '2026-11-04'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - hy4
+    openrouter:
+    - tencent/hy4
+    aa:
+    - tencent-hy4
+    arena:
+    - tencent-hy4
+    livebench:
+    - tencent-hy4
+    swebench:
+    - tencent-hy4
+    livecodebench:
+    - tencent-hy4
+    chinese:
+    - tencent-hy4
+    multimodal:
+    - tencent-hy4
+  consumer_meta:
+    one_liner: 腾讯 2026.11 混元 4.0 旗舰，百万上下文深度融合微信生态检索与中文长文写作。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 中文写作
+    - 微信生态检索
+    - 百万长文
+    - 国内直连
+    not_for:
+    - 离线本地部署
+    official_url: https://yuanbao.tencent.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.83
+      output: 2.5
+    speed_tps: 96
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 中文强
+  - 百万上下文
+- id: xiaomi-mimo-v2.6-pro
+  name: 小米 MiMo v2.6 Pro
+  provider: 小米
+  release_date: '2026-09-21'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - mimo-v2-6-pro
+    openrouter:
+    - xiaomi/mimo-v2.6-pro
+    - xiaomi/mimo-v2.6-pro-ultraspeed
+    aa:
+    - mimo-v2.6-pro
+    arena:
+    - mimo-v2.6-pro
+    livebench:
+    - mimo-v2.6-pro
+    swebench:
+    - mimo-v2.6-pro
+    livecodebench:
+    - mimo-v2.6-pro
+    chinese:
+    - mimo-v2.6-pro
+    multimodal:
+    - mimo-v2.6-pro
+  consumer_meta:
+    one_liner: 小米 2026.09 推理与代码黑马旗舰，百万上下文 + 高性价比 API，理科逻辑表现亮眼。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 理科推理
+    - 代码开发
+    - 性价比 API
+    - 国内直连
+    not_for:
+    - 离线单卡运行
+    official_url: https://xiaomimimo.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.43
+      output: 0.87
+    speed_tps: 115
+    ttft_sec: 0.42
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 性价比之王
+  - 推理黑马
+- id: kimi-k2.7-code
+  name: Kimi K2.7 Code
+  provider: 月之暗面
+  release_date: '2026-06-12'
+  tier_column: domestic_closed
+  supports_multimodal: false
+  aliases:
+    commandcode:
+    - kimi-k2-7-code
+    openrouter:
+    - moonshotai/kimi-k2.7-code
+    aa:
+    - kimi-k2.7-code
+    - kimi-k2-thinking
+    arena:
+    - kimi-k2.7-code
+    livebench:
+    - kimi-k2.7-code
+    swebench:
+    - kimi-k2.7-code
+    livecodebench:
+    - kimi-k2.7-code
+    chinese:
+    - kimi-k2.7-code
+    multimodal: []
+  consumer_meta:
+    one_liner: 月之暗面编程专精版，LiveBench 2026 代码表现优异，适合 IDE 编程助手与大型仓库重构。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 工程编程
+    - 代码重构
+    - IDE 补全
+    - 国内直连
+    not_for:
+    - 看图多模态任务
+    official_url: https://kimi.moonshot.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.63
+      output: 3.5
+    speed_tps: 90
+    ttft_sec: 0.55
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 代码专精
+  - 国内直连
+  - Agent强
+- id: qwen3.8-omni-flash
+  name: 通义 Qwen3.8 Omni
+  provider: 阿里云
+  release_date: '2026-09-21'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - qwen3-8-omni-flash
+    openrouter:
+    - qwen/qwen3.8-omni-flash
+    - qwen/qwen3.8-flash
+    aa:
+    - qwen3.8-omni-flash
+    arena:
+    - qwen3.8-omni-flash
+    livebench:
+    - qwen3.8-omni-flash
+    swebench:
+    - qwen3.8-omni-flash
+    livecodebench:
+    - qwen3.8-omni-flash
+    chinese:
+    - qwen3.8-omni-flash
+    multimodal:
+    - qwen3.8-omni-flash
+  consumer_meta:
+    one_liner: 原生图文音视全模态高速模型，百万上下文 + $0.15/M 亲民价，看图听音实时互动极顺滑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 看图识字
+    - 音视频理解
+    - 实时交互
+    - 国内直连
+    not_for:
+    - 超难数学竞赛
+    official_url: https://tongyi.aliyun.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 0.15
+      output: 0.47
+    speed_tps: 148
+    ttft_sec: 0.28
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 全模态
+  - 国内直连
+  - 性价比之王
+- id: minimax-m3.1-flash
+  name: MiniMax M3.1 Flash
+  provider: MiniMax
+  release_date: '2026-10-19'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - minimax-m3-1-flash
+    openrouter:
+    - minimax/minimax-m3.1-flash
+    aa:
+    - minimax-m3.1-flash
+    arena:
+    - minimax-m3.1-flash
+    livebench:
+    - minimax-m3.1-flash
+    swebench:
+    - minimax-m3.1-flash
+    livecodebench:
+    - minimax-m3.1-flash
+    chinese:
+    - minimax-m3.1-flash
+    multimodal:
+    - minimax-m3.1-flash
+  consumer_meta:
+    one_liner: MiniMax 百万上下文高速低价版，长对话与批量内容生成流畅稳定。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 批量生成
+    - 长对话
+    - 性价比 API
+    - 国内直连
+    not_for:
+    - 超复杂算法证明
+    official_url: https://www.minimaxi.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 0.3
+    speed_tps: 142
+    ttft_sec: 0.3
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 高速低价
+  - 百万上下文
+  hub_repos:
+    modelscope: MiniMax/MiniMax-M3.1-Flash
+- id: glm-5.3-flashx
+  name: GLM-5.3 FlashX
+  provider: 智谱 AI
+  release_date: '2026-09-18'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - glm-5-3-flashx
+    openrouter:
+    - z-ai/glm-5.3-flashx
+    aa:
+    - glm-5.3-flashx
+    arena:
+    - glm-5.3-flashx
+    livebench:
+    - glm-5.3-flashx
+    swebench:
+    - glm-5.3-flashx
+    livecodebench:
+    - glm-5.3-flashx
+    chinese:
+    - glm-5.3-flashx
+    multimodal:
+    - glm-5.3-flashx
+  consumer_meta:
+    one_liner: 智谱高并发高速主力，百万上下文 + 稳定函数调用，适合企业生产级 Agent 编排。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 高并发 Agent
+    - 企业办公
+    - 国内直连
+    not_for:
+    - 离线本地运行
+    official_url: https://chatglm.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.37
+      output: 1.25
+    speed_tps: 136
+    ttft_sec: 0.32
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - Agent强
+  - 高速响应
+- id: kimi-k3.1-pro
+  name: Kimi K3.1 Pro
+  provider: 月之暗面
+  release_date: '2026-10-23'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - kimi-k3-1-pro
+    openrouter:
+    - moonshotai/kimi-k3.1-pro
+    - moonshotai/kimi-k3
+    aa:
+    - kimi-k3-1-pro
+    - kimi-k3
+    arena:
+    - kimi-k3.1-pro
+    livebench:
+    - kimi-k3.1-pro
+    - kimi-k2.6-thinking
+    swebench:
+    - kimi-k3.1-pro
+    livecodebench:
+    - kimi-k3.1-pro
+    chinese:
+    - kimi-k3.1-pro
+    multimodal:
+    - kimi-k3.1-pro
+  consumer_meta:
+    one_liner: 国产打入 AA 全球智力 Top 25 的超强推理旗舰，百万长文研读与深度研究口碑极佳。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 论文研读
+    - 深度推理
+    - 百万长文
+    - 国内直连
+    not_for:
+    - 极速短句低成本批量
+    official_url: https://kimi.moonshot.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.25
+      output: 8.1
+    speed_tps: 78
+    ttft_sec: 0.68
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA全球前25
+  - 国内直连
+  - 长文神器
+  hub_repos:
+    modelscope: moonshotai/Kimi-K3.1-Pro
+- id: glm-5.4
+  name: GLM-5.4
+  provider: 智谱 AI
+  release_date: '2026-12-02'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - glm-5-4
+    openrouter:
+    - z-ai/glm-5.4
+    aa:
+    - glm-5.4
+    - glm-4-7
+    arena:
+    - glm-5.4
+    livebench:
+    - glm-5.4
+    - glm-5.2
+    swebench:
+    - glm-5.4
+    - GLM-5
+    livecodebench:
+    - glm-5.4
+    - glm-4-7
+    chinese:
+    - glm-5.4
+    multimodal:
+    - glm-5.4
+  consumer_meta:
+    one_liner: 智谱 2026.12 最新发布旗舰，Agent 工具调用、代码执行与百万上下文多模态全线进化。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - Agent 任务
+    - 中文办公
+    - 工程编程
+    - 国内直连
+    not_for:
+    - 离线本地部署
+    official_url: https://chatglm.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 1.4
+      output: 4.4
+    speed_tps: 92
+    ttft_sec: 0.5
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.12上新
+  - 国内直连
+  - Agent强
+- id: minimax-m4
+  name: MiniMax M4
+  provider: MiniMax
+  release_date: '2026-12-03'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - minimax-m4
+    openrouter:
+    - minimax/minimax-m4
+    - minimax/minimax-m3
+    aa:
+    - minimax-m4
+    - minimax-m3
+    arena:
+    - minimax-m4
+    livebench:
+    - minimax-m3
+    swebench:
+    - minimax-m4
+    livecodebench:
+    - minimax-m4
+    chinese:
+    - minimax-m4
+    multimodal:
+    - minimax-m4
+  consumer_meta:
+    one_liner: 2026.12 全新发布的百万上下文旗舰，角色扮演、创意写作、音视频多模态与 Agent 表现均衡。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 创意写作
+    - Agent 编排
+    - 百万长文
+    - 国内直连
+    not_for:
+    - 离线本地运行
+    official_url: https://www.minimaxi.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 0.8
+      output: 3.1
+    speed_tps: 102
+    ttft_sec: 0.45
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.12上新
+  - 国内直连
+  - 写作强
+- id: doubao-seed-2.1
+  name: 豆包 Seed 2.1 Turbo
+  provider: 字节跳动
+  release_date: '2026-08-12'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - bytedance-seed/seed-2-1-turbo
+    aa:
+    - doubao-seed-2.1
+    - doubao-seed-2-1-turbo
+    arena:
+    - doubao-seed-2.1
+    - doubao-1.5-pro-32k-250115
+    livebench:
+    - doubao-seed-2.1
+    swebench:
+    - doubao-seed-2.1
+    livecodebench:
+    - doubao-seed-2.1
+    chinese:
+    - doubao-seed-2.1
+    multimodal:
+    - doubao-seed-2.1
+  consumer_meta:
+    one_liner: 字节跳动 2026 新一代豆包 Seed 旗舰，代码与中文体感双优，吐字极快且价格亲民。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 日常聊天
+    - 中文写作
+    - 代码助手
+    - 性价比 API
+    not_for:
+    - 开源私有化
+    official_url: https://www.doubao.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.5
+      output: 2.5
+    speed_tps: 135
+    ttft_sec: 0.34
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 性价比之王
+  - 免费可用
+- id: step-5
+  name: 跃问 Step-5
+  provider: 阶跃星辰
+  release_date: '2026-11-30'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - step-5
+    openrouter:
+    - stepfun/step-5
+    aa:
+    - step-5
+    arena:
+    - step-5
+    livebench:
+    - step-5
+    swebench:
+    - step-5
+    livecodebench:
+    - step-5
+    chinese:
+    - step-5
+    multimodal:
+    - step-5
+  consumer_meta:
+    one_liner: 阶跃星辰 2026.11 百万上下文多模态新旗舰，中文文学创意与视觉理解俱佳，海外基准补测中。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 中文网文
+    - 多模态理解
+    - 百万长文
+    - 国内直连
+    not_for:
+    - 部分海外基准待补测
+    official_url: https://yuewen.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 1.0
+      output: 2.7
+    speed_tps: 86
+    ttft_sec: 0.56
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.11上新
+  - 国内直连
+  - 写作强
+- id: ernie-5.5-flash
+  name: 文心 5.5 Flash
+  provider: 百度
+  release_date: '2026-11-10'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - baidu/ernie-5.5-flash-preview
+    - baidu/ernie-light-dt-1.0-intl
+    aa:
+    - ernie-5.5-flash
+    arena:
+    - ernie-5.5-flash
+    livebench:
+    - ernie-5.5-flash
+    swebench:
+    - ernie-5.5-flash
+    livecodebench:
+    - ernie-5.5-flash
+    chinese:
+    - ernie-5.5-flash
+    multimodal:
+    - ernie-5.5-flash
+  consumer_meta:
+    one_liner: 百度 2026.11 百万上下文轻量高速主力，百科问答与内容生产性价比极高。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 中文写作
+    - 百科问答
+    - 高性价比 API
+    - 国内直连
+    not_for:
+    - 超硬核英文底层竞赛
+    official_url: https://yiyan.baidu.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1024
+    api_pricing_usd_per_1m:
+      input: 0.28
+      output: 1.13
+    speed_tps: 112
+    ttft_sec: 0.42
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 百万上下文
+  - 免费可用
+  hub_repos:
+    modelscope: baidu/ERNIE-5.5-Flash-Preview
+- id: doubao-1.5-pro
+  name: 豆包 1.5 Pro
+  provider: 字节跳动
+  release_date: '2025-01-22'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - bytedance/doubao-1.5-pro
+    aa:
+    - doubao-1-5-pro
+    arena:
+    - doubao-1.5-pro-32k-250115
+    - doubao-1.5-pro
+    livebench:
+    - doubao-1.5-pro
+    swebench:
+    - doubao-1.5-pro
+    livecodebench:
+    - doubao-1.5-pro
+    chinese:
+    - doubao-1.5-pro-32k-250115
+    multimodal:
+    - doubao-1.5-pro
+  consumer_meta:
+    one_liner: 2025 年初爆款国民级低价主力，现已迭代至豆包 Seed 2.1 系列。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://www.doubao.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 256
+    api_pricing_usd_per_1m:
+      input: 0.11
+      output: 0.28
+    speed_tps: 118
+    ttft_sec: 0.38
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 历史归档
+- id: kimi-k1.5
+  name: Kimi k1.5
+  provider: 月之暗面
+  release_date: '2025-01-20'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - moonshotai/kimi-k1.5
+    aa:
+    - kimi-k1-5
+    arena:
+    - kimi-k1.5
+    livebench:
+    - kimi-k1.5
+    swebench:
+    - kimi-k1.5
+    livecodebench:
+    - kimi-k1.5
+    chinese:
+    - kimi-k1.5
+    multimodal:
+    - kimi-k1.5
+  consumer_meta:
+    one_liner: 2025 年初国产首批强化学习多模态推理模型，现已升级至 Kimi K3.1 Pro。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://kimi.moonshot.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 200
+    api_pricing_usd_per_1m:
+      input: 0.8
+      output: 2.4
+    speed_tps: 64
+    ttft_sec: 0.85
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 历史归档
+- id: deepseek-v4-pro
+  name: DeepSeek-V4 Pro
+  provider: DeepSeek
+  release_date: '2026-08-12'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    commandcode:
+    - deepseek-v4-pro
+    openrouter:
+    - deepseek/deepseek-v4-pro-0813
+    - deepseek/deepseek-v4-pro
+    aa:
+    - deepseek-v4-pro
+    arena:
+    - deepseek-v4-pro
+    livebench:
+    - deepseek-v4-pro
+    swebench:
+    - deepseek-v4-pro
+    livecodebench:
+    - deepseek-v4-pro
+    chinese:
+    - deepseek-v4-pro
+    multimodal: []
+  consumer_meta:
+    one_liner: DeepSeek 2026 新一代开源推理与全能旗舰，AA GPQA 与 LiveBench 2026 稳居世界第一梯队。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 深度推理
+    - 工程编程
+    - 中文长文
+    - 国内直连
+    not_for:
+    - 消费级单卡跑满血
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 685
+    params_active_b: 40
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.13
+      output: 4.4
+    speed_tps: 74
+    ttft_sec: 0.78
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 380
+    ollama_cmd: ollama run deepseek-v4:pro
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-V4-Pro --tensor-parallel-size 8
+    distilled_variants:
+    - name: DeepSeek-V4-Flash
+      min_vram_gb_q4: 20
+      ollama_cmd: ollama run deepseek-v4:flash
+  badges:
+  - 开源皇冠
+  - 国内直连
+  - 性价比之王
+- id: deepseek-v3.2
+  name: DeepSeek-V3.2
+  provider: DeepSeek
+  release_date: '2025-12-15'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - deepseek/deepseek-v3.2
+    aa:
+    - deepseek-v3-2-speciale
+    - deepseek-v3-2-reasoning
+    arena:
+    - deepseek-v3.2
+    livebench:
+    - deepseek-v3.2-speciale
+    - deepseek-v3.2-thinking
+    - deepseek-v3.2
+    swebench:
+    - deepseek-v3.2-reasoner
+    - deepseek-v3.2
+    livecodebench:
+    - deepseek-v3-2-speciale
+    - deepseek-v3-2-reasoning
+    chinese:
+    - deepseek-v3.2
+    multimodal: []
+  consumer_meta:
+    one_liner: 兼具稀疏注意力与超低价 API 的开源全能常青树，SWE-bench 与 LiveCodeBench 双强。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 全栈开发
+    - 性价比 API
+    - 开源私有化
+    - 国内直连
+    not_for:
+    - 原生看图多模态
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 685
+    params_active_b: 37
+    context_window_k: 163
+    api_pricing_usd_per_1m:
+      input: 0.28
+      output: 0.42
+    speed_tps: 84
+    ttft_sec: 0.58
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 380
+    ollama_cmd: ollama run deepseek-v3.2
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-V3.2 --tensor-parallel-size 8
+    distilled_variants: []
+  hub_repos:
+    huggingface: deepseek-ai/DeepSeek-V3.2
+    modelscope: deepseek-ai/DeepSeek-V3.2
+  badges:
+  - 性价比之王
+  - 开源可本地
+  - 国内直连
+- id: glm-5-open
+  name: GLM-5 (开源旗舰)
+  provider: 智谱 AI
+  release_date: '2026-02-15'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - z-ai/glm-5
+    aa:
+    - glm-5
+    arena:
+    - glm-5
+    - glm-4.5
+    livebench:
+    - glm-4.5
+    - glm-5
+    swebench:
+    - GLM-5
+    livecodebench:
+    - glm-4-7
+    - glm-4.5
+    chinese:
+    - glm-5
+    multimodal: []
+  consumer_meta:
+    one_liner: 智谱 2026 开源 MoE 大底座，HF 与魔搭双库开源，Agent 工具调用与中文工程能力出众。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 开源 Agent
+    - 企业私有化
+    - 中文编程
+    - 国内直连
+    not_for:
+    - 单卡消费级显存跑满血
+    official_url: https://chatglm.cn
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 355
+    params_active_b: 32
+    context_window_k: 205
+    api_pricing_usd_per_1m:
+      input: 1.0
+      output: 3.2
+    speed_tps: 86
+    ttft_sec: 0.55
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 196
+    ollama_cmd: ollama run glm5
+    vllm_cmd: vllm serve zai-org/GLM-5 --tensor-parallel-size 4
+    distilled_variants:
+    - name: GLM-4.5-Air (106B MoE)
+      min_vram_gb_q4: 58
+      ollama_cmd: ollama run glm4.5:air
+  hub_repos:
+    huggingface: zai-org/GLM-5
+    modelscope: ZhipuAI/GLM-5
+  badges:
+  - 开源可本地
+  - Agent强
+  - 国内直连
+- id: kimi-k2.5-open
+  name: Kimi K2.5 (开源)
+  provider: 月之暗面
+  release_date: '2026-01-27'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - moonshotai/kimi-k2.5
+    - moonshotai/kimi-k2.6
+    aa:
+    - kimi-k2-thinking
+    - kimi-k2
+    arena:
+    - kimi-k2-0711-preview
+    livebench:
+    - kimi-k2.6-thinking
+    - kimi-k2.7-code
+    swebench:
+    - Kimi-K2-Thinking
+    - Kimi-K2-Instruct
+    livecodebench:
+    - kimi-k2-thinking
+    chinese:
+    - kimi-k2.5
+    multimodal:
+    - kimi-k2.5
+  consumer_meta:
+    one_liner: 月之暗面万亿级开源 MoE 旗舰，兼顾代码修复、长文总结与开源商用自由度。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 开源编程
+    - 长文处理
+    - 多模态推理
+    - 国内直连
+    not_for:
+    - 家用单卡部署
+    official_url: https://kimi.moonshot.cn
+  dev_meta:
+    is_open_weights: true
+    license: Modified MIT
+    params_total_b: 1000
+    params_active_b: 32
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.5
+      output: 2.5
+    speed_tps: 78
+    ttft_sec: 0.65
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 520
+    ollama_cmd: ollama run kimi-k2.5
+    vllm_cmd: vllm serve moonshotai/Kimi-K2.5 --tensor-parallel-size 8
+    distilled_variants: []
+  hub_repos:
+    huggingface: moonshotai/Kimi-K2.5
+    modelscope: moonshotai/Kimi-K2.5
+  badges:
+  - 万亿开源MoE
+  - 代码强
+  - 国内直连
+- id: qwen3.5-122b-a10b
+  name: Qwen3.5-122B-A10B
+  provider: 阿里云
+  release_date: '2026-02-25'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3.5-122b-a10b
+    aa:
+    - qwen3.5-122b-a10b
+    - qwen3-235b-a22b-instruct-2507-reasoning
+    arena:
+    - qwen3.5-122b-a10b
+    livebench:
+    - qwen3.5-122b-a10b
+    swebench:
+    - Qwen3.5-122B-A10B
+    livecodebench:
+    - Qwen3.5-122B-A10B
+    chinese:
+    - qwen3.5-122b-a10b
+    multimodal: []
+  consumer_meta:
+    one_liner: 仅 10B 激活参数的 122B 开源 MoE 怪兽，Mac Studio 128G / 双卡服务器即可满速跑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 64G/128G本地旗舰
+    - 企业私有化
+    - 中文编程
+    - 高吞吐
+    not_for:
+    - 单张 24G 显卡跑满血
+    official_url: https://chat.qwen.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 122
+    params_active_b: 10
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.26
+      output: 2.08
+    speed_tps: 118
+    ttft_sec: 0.42
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 68
+    ollama_cmd: ollama run qwen3.5:122b-a10b
+    vllm_cmd: vllm serve Qwen/Qwen3.5-122B-A10B --tensor-parallel-size 2
+    distilled_variants:
+    - name: Qwen3.6-35B-A3B (MoE)
+      min_vram_gb_q4: 20
+      ollama_cmd: ollama run qwen3.6:35b-a3b
+    - name: Qwen3.5-9B
+      min_vram_gb_q4: 6
+      ollama_cmd: ollama run qwen3.5:9b
+  hub_repos:
+    huggingface: Qwen/Qwen3.5-122B-A10B
+    modelscope: Qwen/Qwen3.5-122B-A10B
+  badges:
+  - Apache2.0
+  - 128G本地卡皇
+  - 开源可本地
+- id: minimax-m2.5-open
+  name: MiniMax M2.5 (开源)
+  provider: MiniMax
+  release_date: '2026-02-12'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - minimax/minimax-m2.5
+    - minimax/minimax-m2.7
+    aa:
+    - minimax-m2.5
+    arena:
+    - minimax-m2.5
+    livebench:
+    - minimax-m2.5
+    swebench:
+    - minimax-m2.5
+    livecodebench:
+    - minimax-m2.5
+    chinese:
+    - minimax-m2.5
+    multimodal: []
+  consumer_meta:
+    one_liner: MiniMax 2026 开源长上下文主力，HF 与魔搭双库开放权重，适合私有化知识库与 Agent。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 开源私有化
+    - 中文长文
+    - 性价比 API
+    not_for:
+    - 消费级单卡满血运行
+    official_url: https://www.minimaxi.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 230
+    params_active_b: 10
+    context_window_k: 65
+    api_pricing_usd_per_1m:
+      input: 0.3
+      output: 1.2
+    speed_tps: 108
+    ttft_sec: 0.46
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 124
+    ollama_cmd: ollama run minimax-m2.5
+    vllm_cmd: vllm serve MiniMaxAI/MiniMax-M2.5 --tensor-parallel-size 4
+    distilled_variants: []
+  hub_repos:
+    huggingface: MiniMaxAI/MiniMax-M2.5
+    modelscope: MiniMax/MiniMax-M2.5
+  badges:
+  - 开源可本地
+  - 国内直连
+  - 高吞吐
+- id: mistral-large-4
+  name: Mistral Large 4
+  provider: Mistral
+  release_date: '2026-10-06'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - mistral-large-4
+    openrouter:
+    - mistralai/mistral-large-4-0
+    aa:
+    - mistral-large-4
+    arena:
+    - mistral-large-4
+    livebench:
+    - mistral-large-4
+    swebench:
+    - mistral-large-4
+    livecodebench:
+    - mistral-large-4
+    chinese:
+    - mistral-large-4
+    multimodal:
+    - mistral-large-4
+  consumer_meta:
+    one_liner: 欧洲 2026.10 新一代百万上下文多模态旗舰，多语种与欧洲合规私有化首选。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 欧洲多语种
+    - 百万上下文
+    - 企业私有化
+    not_for:
+    - 地道中文网文梗
+    official_url: https://chat.mistral.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 240
+    params_active_b: 24
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.7
+      output: 2.1
+    speed_tps: 92
+    ttft_sec: 0.55
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 132
+    ollama_cmd: ollama run mistral-large:4
+    vllm_cmd: vllm serve mistralai/Mistral-Large-4
+    distilled_variants: []
+  badges:
+  - 百万上下文
+  - 欧洲旗舰
+  - 开源可本地
+  hub_repos:
+    modelscope: mistralai/Mistral-Large-4-1T-A52B
+- id: meta-muse-spark-open
+  name: Meta Muse Spark Open
+  provider: Meta
+  release_date: '2026-10-15'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - muse-spark-open
+    openrouter:
+    - meta/muse-spark-open
+    aa:
+    - muse-spark-open
+    arena:
+    - muse-spark-open
+    livebench:
+    - muse-spark-open
+    swebench:
+    - muse-spark-open
+    livecodebench:
+    - muse-spark-open
+    chinese:
+    - muse-spark-open
+    multimodal:
+    - muse-spark-open
+  consumer_meta:
+    one_liner: Meta 2026.10 全新开放权重多模态旗舰，百万上下文 + 英文推理与视觉理解全面升级。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 英文旗舰
+    - 开源私有化
+    - 看图识字
+    - 百万上下文
+    not_for:
+    - 家用单卡部署
+    official_url: https://meta.ai
+  dev_meta:
+    is_open_weights: true
+    license: Muse Open License
+    params_total_b: 400
+    params_active_b: 32
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 1.25
+      output: 4.25
+    speed_tps: 104
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 220
+    ollama_cmd: ollama run muse-spark
+    vllm_cmd: vllm serve meta/muse-spark-open --tensor-parallel-size 4
+    distilled_variants: []
+  badges:
+  - Meta开源旗舰
+  - 百万上下文
+  - 多模态强
+- id: nvidia-nemotron-3-ultra
+  name: Nemotron 3 Ultra 550B
+  provider: NVIDIA
+  release_date: '2026-06-04'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    commandcode:
+    - nemotron-3-ultra-550b-a55b
+    openrouter:
+    - nvidia/nemotron-3-ultra-550b-a55b
+    aa:
+    - nemotron-3-ultra-550b-a55b
+    arena:
+    - nemotron-3-ultra-550b-a55b
+    livebench:
+    - nemotron-3-ultra-550b-a55b
+    swebench:
+    - nemotron-3-ultra-550b-a55b
+    livecodebench:
+    - nemotron-3-ultra-550b-a55b
+    chinese:
+    - nemotron-3-ultra-550b-a55b
+    multimodal: []
+  consumer_meta:
+    one_liner: NVIDIA 550B/A55B 超大规模开放权重推理巨兽，科学计算、代码与 NVFP4 集群部署标杆。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 科研推理
+    - 企业集群私有化
+    - 开源代码
+    not_for:
+    - 消费级单卡运行
+    official_url: https://build.nvidia.com
+  dev_meta:
+    is_open_weights: true
+    license: NVIDIA Open Model
+    params_total_b: 550
+    params_active_b: 55
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.6
+      output: 2.4
+    speed_tps: 88
+    ttft_sec: 0.56
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 300
+    ollama_cmd: ollama run nemotron-3-ultra
+    vllm_cmd: vllm serve nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 --tensor-parallel-size 8
+    distilled_variants:
+    - name: Nemotron-3-Super-120B-A12B
+      min_vram_gb_q4: 66
+      ollama_cmd: ollama run nemotron-3-super
+  hub_repos:
+    huggingface: nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+  badges:
+  - NVIDIA旗舰
+  - 开源可本地
+  - 科研强
+- id: nvidia-nemotron-3-super
+  name: Nemotron 3 Super 120B
+  provider: NVIDIA
+  release_date: '2026-03-11'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - nvidia/nemotron-3-super-120b-a12b
+    aa:
+    - nemotron-3-super-120b-a12b
+    arena:
+    - nemotron-3-super-120b-a12b
+    livebench:
+    - nemotron-3-super-120b-a12b
+    swebench:
+    - nemotron-3-super-120b-a12b
+    livecodebench:
+    - nemotron-3-super-120b-a12b
+    chinese:
+    - nemotron-3-super-120b-a12b
+    multimodal: []
+  consumer_meta:
+    one_liner: NVIDIA 120B/A12B 高能效稀疏 MoE，HF 70万+月下载，API 低至 $0.07/M，64G/128G 工作站利器。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 工作站本地部署
+    - 性价比 API
+    - 英文推理
+    not_for:
+    - 地道中文网文
+    official_url: https://build.nvidia.com
+  dev_meta:
+    is_open_weights: true
+    license: NVIDIA Open Model
+    params_total_b: 120
+    params_active_b: 12
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 0.4
+    speed_tps: 145
+    ttft_sec: 0.32
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 66
+    ollama_cmd: ollama run nemotron-3-super
+    vllm_cmd: vllm serve nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16 --tensor-parallel-size 2
+    distilled_variants: []
+  hub_repos:
+    huggingface: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
+  badges:
+  - 性价比之王
+  - 128G本地可跑
+  - 开源可本地
+- id: deepseek-v4-flash-vision
+  name: DeepSeek-V4 Vision
+  provider: DeepSeek
+  release_date: '2026-08-21'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - deepseek-v4-flash-vision-exp
+    openrouter:
+    - deepseek/deepseek-v4-flash-vision-exp
+    aa:
+    - deepseek-v4-flash-vision
+    arena:
+    - deepseek-v4-flash-vision
+    livebench:
+    - deepseek-v4-flash
+    swebench:
+    - deepseek-v4-flash-vision
+    livecodebench:
+    - deepseek-v4-flash-vision
+    chinese:
+    - deepseek-v4-flash-vision
+    multimodal:
+    - deepseek-v4-flash-vision
+  consumer_meta:
+    one_liner: DeepSeek 首个原生百万上下文视觉多模态开源实验模型，看图解析图表与代码截图极强。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 看图识字
+    - 图表解析
+    - 国内直连
+    - 性价比 API
+    not_for:
+    - 极端复杂纯文本科研证明
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 128
+    params_active_b: 12
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.22
+      output: 0.65
+    speed_tps: 124
+    ttft_sec: 0.36
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 72
+    ollama_cmd: ollama run deepseek-v4:vision
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-V4-Flash-Vision
+    distilled_variants: []
+  badges:
+  - 开源多模态
+  - 国内直连
+  - 百万上下文
+- id: cohere-command-a-plus
+  name: Command A Plus
+  provider: Cohere
+  release_date: '2026-09-22'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - cohere/command-a-plus
+    aa:
+    - command-a-plus
+    arena:
+    - command-a-plus
+    livebench:
+    - command-a-03-2025
+    swebench:
+    - command-a-plus
+    livecodebench:
+    - command-a-plus
+    chinese:
+    - command-a-plus
+    multimodal: []
+  consumer_meta:
+    one_liner: Cohere 2026 企业级 RAG 与多语种检索开放权重旗舰，引用溯源与文档问答极其严谨。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 企业级 RAG
+    - 多语种检索
+    - 严谨引用溯源
+    not_for:
+    - 多模态看图任务
+    official_url: https://coral.cohere.com
+  dev_meta:
+    is_open_weights: true
+    license: CC-BY-NC-4.0
+    params_total_b: 111
+    params_active_b: 111
+    context_window_k: 192
+    api_pricing_usd_per_1m:
+      input: 0.3
+      output: 1.5
+    speed_tps: 94
+    ttft_sec: 0.45
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 62
+    ollama_cmd: ollama run command-a:plus
+    vllm_cmd: vllm serve CohereLabs/command-a-plus-05-2026-bf16 --tensor-parallel-size 2
+    distilled_variants: []
+  hub_repos:
+    huggingface: CohereLabs/command-a-plus-05-2026-bf16
+  badges:
+  - 企业RAG王者
+  - 64G显存可跑
+  - 开源可本地
+- id: mistral-pixtral-large
+  name: Pixtral Large 2502
+  provider: Mistral
+  release_date: '2026-11-20'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - mistralai/pixtral-large-2502
+    aa:
+    - pixtral-large
+    arena:
+    - pixtral-large-2502
+    livebench:
+    - pixtral-large
+    swebench:
+    - pixtral-large
+    livecodebench:
+    - pixtral-large
+    chinese:
+    - pixtral-large
+    multimodal:
+    - pixtral-large
+  consumer_meta:
+    one_liner: Mistral 124B 开源视觉多模态旗舰，高分辨率文档 OCR、图表分析与欧洲多语种出色。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 文档 OCR
+    - 看图识字
+    - 开源视觉私有化
+    not_for:
+    - 家用单卡部署
+    official_url: https://chat.mistral.ai
+  dev_meta:
+    is_open_weights: true
+    license: MRL
+    params_total_b: 124
+    params_active_b: 124
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 6.0
+    speed_tps: 78
+    ttft_sec: 0.58
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 70
+    ollama_cmd: ollama run pixtral-large
+    vllm_cmd: vllm serve mistralai/Pixtral-Large-Instruct-2411 --tensor-parallel-size 2
+    distilled_variants: []
+  badges:
+  - 开源视觉
+  - 文档OCR强
+  - 欧洲旗舰
+- id: deepseek-r1-2025
+  name: DeepSeek-R1
+  provider: DeepSeek
+  release_date: '2025-01-20'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - deepseek/deepseek-r1-0528
+    - deepseek/deepseek-r1
+    aa:
+    - deepseek-r1
+    - deepseek-r1-0528
+    arena:
+    - DeepSeek-R1-0528
+    - DeepSeek-R1
+    - deepseek-r1-0528
+    - deepseek-r1
+    livebench:
+    - deepseek-r1-0528
+    - deepseek-r1
+    swebench:
+    - deepseek-r1-0528
+    - deepseek-r1
+    livecodebench:
+    - deepseek-reasoner
+    - DeepSeek-R1-0528
+    chinese:
+    - deepseek-r1-0528
+    - deepseek-r1
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年引爆全球开源推理浪潮的一代神兽，现已由 DeepSeek-V4 系列接棒。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 2025 开源推理传奇
+    - 蒸馏本地部署
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 671
+    params_active_b: 37
+    context_window_k: 163
+    api_pricing_usd_per_1m:
+      input: 0.5
+      output: 2.15
+    speed_tps: 46
+    ttft_sec: 1.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 380
+    ollama_cmd: ollama run deepseek-r1:671b
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-R1 --tensor-parallel-size 8
+    distilled_variants:
+    - name: R1-Distill-32B
+      min_vram_gb_q4: 20
+      ollama_cmd: ollama run deepseek-r1:32b
+    - name: R1-Distill-14B
+      min_vram_gb_q4: 10
+      ollama_cmd: ollama run deepseek-r1:14b
+    - name: R1-Distill-8B
+      min_vram_gb_q4: 6
+      ollama_cmd: ollama run deepseek-r1:8b
+  hub_repos:
+    huggingface: deepseek-ai/DeepSeek-R1
+    modelscope: deepseek-ai/DeepSeek-R1
+  badges:
+  - 2025传奇
+  - 开源可本地
+  - 历史归档
+- id: qwen3-235b-a22b
+  name: Qwen3-235B-A22B
+  provider: 阿里云
+  release_date: '2025-04-29'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-235b-a22b
+    aa:
+    - qwen3-235b-a22b-instruct-2507-reasoning
+    - qwen3-235b-a22b
+    arena:
+    - Qwen3-235B-A22B
+    - Qwen3-235B-A22B-no-thinking
+    livebench:
+    - qwen3-235b-a22b-thinking
+    - qwen3-235b-a22b
+    swebench:
+    - Qwen3-235B-A22B
+    livecodebench:
+    - Qwen/Qwen3-235B-A22B
+    - Qwen3-235B-A22B
+    chinese:
+    - qwen3-235b-a22b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年混合思考开源 MoE 经典代表，现已迭代至 Qwen3.5 / Qwen4 系列。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 2025 开源 MoE 标杆
+    official_url: https://chat.qwen.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 235
+    params_active_b: 22
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.22
+      output: 0.88
+    speed_tps: 78
+    ttft_sec: 0.72
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 132
+    ollama_cmd: ollama run qwen3:235b
+    vllm_cmd: vllm serve Qwen/Qwen3-235B-A22B --tensor-parallel-size 4
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-235B-A22B
+    modelscope: Qwen/Qwen3-235B-A22B
+  badges:
+  - 开源可本地
+  - 历史归档
+- id: deepseek-v3-0324
+  name: DeepSeek-V3 (0324)
+  provider: DeepSeek
+  release_date: '2025-03-24'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - deepseek/deepseek-chat-v3-0324
+    aa:
+    - deepseek-v3-0324
+    - deepseek-v3
+    arena:
+    - DeepSeek-V3-0324
+    - DeepSeek-V3
+    livebench:
+    - deepseek-v3-0324
+    swebench:
+    - DeepSeek-V3-0324
+    - deepseek-v3
+    livecodebench:
+    - deepseek-chat
+    - DeepSeek-V3
+    chinese:
+    - deepseek-v3-0324
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年前端与日常开发爆款非推理主力，现已由 DeepSeek-V3.2 / V4 取代。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 685
+    params_active_b: 37
+    context_window_k: 163
+    api_pricing_usd_per_1m:
+      input: 0.25
+      output: 1.0
+    speed_tps: 65
+    ttft_sec: 0.65
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 385
+    ollama_cmd: ollama run deepseek-v3
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-V3-0324 --tensor-parallel-size 8
+    distilled_variants: []
+  hub_repos:
+    huggingface: deepseek-ai/DeepSeek-V3-0324
+    modelscope: deepseek-ai/DeepSeek-V3-0324
+  badges:
+  - 开源可本地
+  - 历史归档
+- id: llama-4-maverick
+  name: Llama 4 Maverick
+  provider: Meta
+  release_date: '2025-04-05'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - meta-llama/llama-4-maverick
+    aa:
+    - llama-4-maverick
+    arena:
+    - Llama-4-Maverick-17B-128E-Instruct
+    - llama-4-maverick
+    livebench:
+    - llama-4-maverick-17b-128e-instruct
+    swebench:
+    - llama-4-maverick
+    livecodebench:
+    - llama-4-maverick
+    chinese:
+    - llama-4-maverick
+    multimodal:
+    - llama-4-maverick
+  consumer_meta:
+    one_liner: Meta 2025 年初代开源 MoE 多模态模型，步入年度历史归档。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://www.llama.com
+  dev_meta:
+    is_open_weights: true
+    license: Llama 4 Community
+    params_total_b: 400
+    params_active_b: 17
+    context_window_k: 524
+    api_pricing_usd_per_1m:
+      input: 0.35
+      output: 1.0
+    speed_tps: 130
+    ttft_sec: 0.45
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 220
+    ollama_cmd: ollama run llama4:maverick
+    vllm_cmd: vllm serve meta-llama/Llama-4-Maverick-17B-128E-Instruct --tensor-parallel-size 4
+    distilled_variants: []
+  hub_repos:
+    huggingface: meta-llama/Llama-4-Maverick-17B-128E-Instruct
+    modelscope: LLM-Research/Llama-4-Maverick-17B-128E-Instruct
+  badges:
+  - 开源可本地
+  - 历史归档
+- id: qwen2.5-coder-32b
+  name: Qwen2.5-Coder-32B
+  provider: 阿里云
+  release_date: '2024-11-12'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen-2.5-coder-32b-instruct
+    aa:
+    - qwen2-5-coder-32b
+    arena:
+    - qwen2.5-coder-32b-instruct
+    livebench:
+    - qwen2.5-coder-32b-instruct
+    swebench:
+    - Qwen2.5-Coder-32B-Instruct
+    livecodebench:
+    - Qwen2.5-Coder-32B-Instruct
+    chinese:
+    - qwen2.5-coder-32b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2024 年底单卡 24G 本地代码神U，现已被 Qwen3.5 / Qwen4-35B-A3B 全面超越。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 2024 本地代码经典
+    official_url: https://huggingface.co/Qwen
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 32
+    params_active_b: 32
+    context_window_k: 32
+    api_pricing_usd_per_1m:
+      input: 0.66
+      output: 1.0
+    speed_tps: 96
+    ttft_sec: 0.35
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 20
+    ollama_cmd: ollama run qwen2.5-coder:32b
+    vllm_cmd: vllm serve Qwen/Qwen2.5-Coder-32B-Instruct --quantization awq
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen2.5-Coder-32B-Instruct
+    modelscope: Qwen/Qwen2.5-Coder-32B-Instruct
+  badges:
+  - 24G显存可跑
+  - 历史归档
+- id: mistral-large-2
+  name: Mistral Large 2
+  provider: Mistral
+  release_date: '2024-07-24'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - mistralai/mistral-large
+    aa:
+    - mistral-large-2
+    arena:
+    - mistral-large-2411
+    - mistral-large-2407
+    livebench:
+    - mistral-large-2411
+    - mistral-large-2407
+    swebench:
+    - mistral-large-2407
+    livecodebench:
+    - mistral-large-2
+    chinese:
+    - mistral-large-2411
+    - mistral-large-2407
+    multimodal: []
+  consumer_meta:
+    one_liner: 2024 年欧洲 123B 开源经典，现已由 Mistral Large 4 接棒。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://chat.mistral.ai
+  dev_meta:
+    is_open_weights: true
+    license: MRL
+    params_total_b: 123
+    params_active_b: 123
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 6.0
+    speed_tps: 58
+    ttft_sec: 0.8
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 72
+    ollama_cmd: ollama run mistral-large
+    vllm_cmd: vllm serve mistralai/Mistral-Large-Instruct-2407
+    distilled_variants: []
+  hub_repos:
+    huggingface: mistralai/Mistral-Large-Instruct-2407
+    modelscope: mistralai/Mistral-Large-Instruct-2407
+  badges:
+  - 开源可本地
+  - 历史归档
+- id: qwen4-35b-a3b
+  name: Qwen4-35B-A3B
+  provider: 阿里云
+  release_date: '2026-12-04'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen4-35b-a3b
+    aa:
+    - qwen4-35b-a3b
+    - qwen3-30b-a3b-2507-reasoning
+    arena:
+    - qwen4-35b-a3b
+    livebench:
+    - qwen4-35b-a3b
+    - qwen3.6-27b
+    swebench:
+    - qwen4-35b-a3b
+    livecodebench:
+    - qwen4-35b-a3b
+    chinese:
+    - qwen4-35b-a3b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2026.12 炸场级 24G 显存新卡皇！35B/A3B 稀疏 MoE 支持 1M 上下文，API 仅 $0.02/M。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 24G显卡新卡皇
+    - 百万上下文
+    - 极致性价比
+    - 本地代码
+    not_for:
+    - 8G 入门显卡满载
+    official_url: https://chat.qwen.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 35
+    params_active_b: 3
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.02
+      output: 0.14
+    speed_tps: 195
+    ttft_sec: 0.18
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 20
+    ollama_cmd: ollama run qwen4:35b-a3b
+    vllm_cmd: vllm serve Qwen/Qwen4-35B-A3B
+    distilled_variants: []
+  badges:
+  - 2026.12卡皇
+  - 24G显存可跑
+  - 性价比之王
+- id: qwen3.6-35b-a3b
+  name: Qwen3.6-35B-A3B
+  provider: 阿里云
+  release_date: '2026-04-27'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3.6-35b-a3b
+    aa:
+    - qwen3.6-35b-a3b
+    - qwen3-30b-a3b-2507-reasoning
+    arena:
+    - qwen3.6-35b-a3b
+    livebench:
+    - qwen3.6-27b
+    swebench:
+    - Qwen3-Coder-30B-A3B-Instruct
+    livecodebench:
+    - qwen3.6-35b-a3b
+    chinese:
+    - qwen3.6-35b-a3b
+    multimodal: []
+  consumer_meta:
+    one_liner: 仅 3B 激活的 35B 本地 MoE 神U，RTX 4090 / Mac 32G 跑出百 token/s 丝滑速度。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 极速本地推理
+    - 中文办公
+    not_for:
+    - 8G 显存独立运行
+    official_url: https://huggingface.co/Qwen/Qwen3.6-35B-A3B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 35
+    params_active_b: 3
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.12
+      output: 0.9
+    speed_tps: 182
+    ttft_sec: 0.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 20
+    ollama_cmd: ollama run qwen3.6:35b-a3b
+    vllm_cmd: vllm serve Qwen/Qwen3.6-35B-A3B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3.6-35B-A3B
+    modelscope: Qwen/Qwen3.6-35B-A3B
+  badges:
+  - 24G显存可跑
+  - 开源可本地
+  - 极速MoE
+- id: gemma-4-31b
+  name: Gemma 4 31B
+  provider: Google
+  release_date: '2026-04-02'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - google/gemma-4-31b-it
+    aa:
+    - gemma-4-31b-it
+    - gemma-4-31b
+    arena:
+    - gemma-4-31b-it
+    livebench:
+    - gemma-4-31b-it
+    swebench:
+    - gemma-4-31b-it
+    livecodebench:
+    - gemma-4-31b-it
+    chinese:
+    - gemma-4-31b-it
+    multimodal:
+    - gemma-4-31b-it
+  consumer_meta:
+    one_liner: Google 2026 新一代单卡多模态小钢炮，24G 显存即可离线看图识字与流畅多语种对话。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 24G本地多模态
+    - 看图识字
+    - 多语种翻译
+    not_for:
+    - 8G 显存独立运行
+    official_url: https://ai.google.dev/gemma
+  dev_meta:
+    is_open_weights: true
+    license: Gemma License
+    params_total_b: 31
+    params_active_b: 31
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.2
+      output: 0.4
+    speed_tps: 116
+    ttft_sec: 0.28
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 20
+    ollama_cmd: ollama run gemma4:31b
+    vllm_cmd: vllm serve google/gemma-4-31B-it
+    distilled_variants:
+    - name: Gemma 4 26B-A4B (MoE)
+      min_vram_gb_q4: 16
+      ollama_cmd: ollama run gemma4:26b-a4b
+  hub_repos:
+    huggingface: google/gemma-4-31B-it
+  badges:
+  - 24G显存可跑
+  - 本地多模态
+  - 开源可本地
+- id: qwen3.5-27b
+  name: Qwen3.5-27B
+  provider: 阿里云
+  release_date: '2026-02-25'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3.5-27b
+    - qwen/qwen3.6-27b
+    aa:
+    - qwen3.5-27b
+    arena:
+    - qwen3.5-27b
+    livebench:
+    - qwen3.6-27b
+    - qwen3.5-27b
+    swebench:
+    - qwen3.5-27b
+    livecodebench:
+    - qwen3.5-27b
+    chinese:
+    - qwen3.5-27b
+    multimodal: []
+  consumer_meta:
+    one_liner: 稠密 27B 参数黄金甜点，24G 显存留出充足长上下文 KV 缓存，逻辑与中文写作极稳。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 隐私办公
+    - 中文长文
+    not_for:
+    - 8G 轻薄本
+    official_url: https://huggingface.co/Qwen/Qwen3.5-27B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 27
+    params_active_b: 27
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.26
+      output: 2.6
+    speed_tps: 118
+    ttft_sec: 0.26
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 17
+    ollama_cmd: ollama run qwen3.5:27b
+    vllm_cmd: vllm serve Qwen/Qwen3.5-27B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3.5-27B
+    modelscope: Qwen/Qwen3.5-27B
+  badges:
+  - 24G显存可跑
+  - 开源可本地
+  - 中文强
+- id: deepseek-v4.1-flash
+  name: DeepSeek-V4.1 Flash
+  provider: DeepSeek
+  release_date: '2026-10-17'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    commandcode:
+    - deepseek-v4-1-flash
+    openrouter:
+    - deepseek/deepseek-v4.1-flash-1017
+    - deepseek/deepseek-v4.1-flash
+    aa:
+    - deepseek-v4-flash
+    arena:
+    - deepseek-v4-flash
+    livebench:
+    - deepseek-v4-flash
+    swebench:
+    - deepseek-v4-flash
+    livecodebench:
+    - deepseek-v4-flash
+    chinese:
+    - deepseek-v4-flash
+    multimodal: []
+  consumer_meta:
+    one_liner: 2026.10 极速轻量推理爆款！1M 上下文 + $0.02/M 逆天低价，高并发 Agent 必选。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 高并发 Agent
+    - 极致性价比
+    - 百万上下文
+    - 国内直连
+    not_for:
+    - 看图多模态
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 32
+    params_active_b: 4
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.02
+      output: 0.2
+    speed_tps: 210
+    ttft_sec: 0.16
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 18
+    ollama_cmd: ollama run deepseek-v4:flash
+    vllm_cmd: vllm serve deepseek-ai/DeepSeek-V4-Flash
+    distilled_variants: []
+  badges:
+  - 性价比之王
+  - 百万上下文
+  - 24G显存可跑
+  hub_repos:
+    modelscope: deepseek-ai/DeepSeek-V4.1-Flash-1017
+- id: gemma-4-26b-a4b
+  name: Gemma 4 26B-A4B
+  provider: Google
+  release_date: '2026-04-03'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - google/gemma-4-26b-a4b-it
+    aa:
+    - gemma-4-26b-a4b-it
+    arena:
+    - gemma-4-26b-a4b-it
+    livebench:
+    - gemma-4-26b-a4b-it
+    swebench:
+    - gemma-4-26b-a4b-it
+    livecodebench:
+    - gemma-4-26b-a4b-it
+    chinese:
+    - gemma-4-26b-a4b-it
+    multimodal:
+    - gemma-4-26b-a4b-it
+  consumer_meta:
+    one_liner: Google 首个 4B 激活多模态稀疏 MoE，16G/24G 显存极速跑出图文理解与高吞吐输出。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 本地多模态
+    - 极速生成
+    - 16G/24G本地跑
+    not_for:
+    - 8G 显存
+    official_url: https://ai.google.dev/gemma
+  dev_meta:
+    is_open_weights: true
+    license: Gemma License
+    params_total_b: 26
+    params_active_b: 4
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.09
+      output: 0.27
+    speed_tps: 176
+    ttft_sec: 0.19
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 14
+    ollama_cmd: ollama run gemma4:26b-a4b
+    vllm_cmd: vllm serve google/gemma-4-26B-A4B-it
+    distilled_variants: []
+  hub_repos:
+    huggingface: google/gemma-4-26B-A4B-it
+  badges:
+  - 16G显存可跑
+  - 本地多模态
+  - 极速MoE
+- id: qwen3.5-9b
+  name: Qwen3.5-9B
+  provider: 阿里云
+  release_date: '2026-03-10'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3.5-9b
+    aa:
+    - qwen3.5-9b
+    arena:
+    - qwen3.5-9b
+    livebench:
+    - qwen3.5-9b
+    swebench:
+    - qwen3.5-9b
+    livecodebench:
+    - qwen3.5-9b
+    chinese:
+    - qwen3.5-9b
+    multimodal: []
+  consumer_meta:
+    one_liner: RTX 4060 8G 与 16G 笔记本的 2026 离线神器！仅需 6G 显存即可流畅跑深度思考。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 8G显卡新神U
+    - 笔记本离线助手
+    - 本地 RAG
+    not_for:
+    - 大型多仓库架构重构
+    official_url: https://huggingface.co/Qwen/Qwen3.5-9B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 9
+    params_active_b: 9
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.08
+      output: 0.12
+    speed_tps: 196
+    ttft_sec: 0.14
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 6
+    ollama_cmd: ollama run qwen3.5:9b
+    vllm_cmd: vllm serve Qwen/Qwen3.5-9B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3.5-9B
+    modelscope: Qwen/Qwen3.5-9B
+  badges:
+  - 8G显存可跑
+  - 开源可本地
+  - 端侧神U
+- id: qwen3.8-27b
+  name: Qwen3.8-27B
+  provider: 阿里云
+  release_date: '2026-08-14'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    commandcode:
+    - qwen3-8-27b
+    openrouter:
+    - qwen/qwen3.8-27b
+    aa:
+    - qwen3.8-27b
+    arena:
+    - qwen3.8-27b
+    livebench:
+    - qwen3.6-27b
+    swebench:
+    - qwen3.8-27b
+    livecodebench:
+    - qwen3.8-27b
+    chinese:
+    - qwen3.8-27b
+    multimodal: []
+  consumer_meta:
+    one_liner: Hugging Face 月下载超 540 万的 24G 显存稠密神U，原生支持 1M 上下文与深度推理。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 百万上下文
+    - 中文深度推理
+    not_for:
+    - 8G 入门笔记本
+    official_url: https://huggingface.co/Qwen/Qwen3.8-27B-FP8
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 27
+    params_active_b: 27
+    context_window_k: 1024
+    api_pricing_usd_per_1m:
+      input: 0.06
+      output: 1.96
+    speed_tps: 122
+    ttft_sec: 0.25
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 17
+    ollama_cmd: ollama run qwen3.8:27b
+    vllm_cmd: vllm serve Qwen/Qwen3.8-27B-FP8
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3.8-27B-FP8
+    modelscope: Qwen/Qwen3.8-27B
+  badges:
+  - 24G显存可跑
+  - HF超500万下载
+  - 百万上下文
+- id: xiaomi-mimo-v2.6-flash
+  name: 小米 MiMo v2.6 Flash
+  provider: 小米
+  release_date: '2026-09-21'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - xiaomi/mimo-v2.6-flash
+    - xiaomi/mimo-v2.6-flash-mopd
+    aa:
+    - mimo-v2.6-flash
+    arena:
+    - mimo-v2.6-flash
+    livebench:
+    - mimo-v2.6-flash
+    swebench:
+    - mimo-v2.6-flash
+    livecodebench:
+    - mimo-v2.6-flash
+    chinese:
+    - mimo-v2.6-flash
+    multimodal: []
+  consumer_meta:
+    one_liner: 小米开源强化学习轻量推理模型，1M 上下文 + 极速响应，附带 9B 蒸馏版供 8G 显存本地跑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 高性价比推理
+    - 8G/16G本地跑
+    - 国内直连
+    not_for:
+    - 看图多模态
+    official_url: https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 16
+    params_active_b: 4
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.14
+      output: 0.28
+    speed_tps: 192
+    ttft_sec: 0.16
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 11
+    ollama_cmd: ollama run mimo-v2.6:flash
+    vllm_cmd: vllm serve XiaomiMiMo/MiMo-V2.6-Flash-RL
+    distilled_variants:
+    - name: MiMo-V2.6-Distill-9B
+      min_vram_gb_q4: 6
+      ollama_cmd: ollama run mimo-v2.6:9b
+  hub_repos:
+    huggingface: XiaomiMiMo/MiMo-V2.6-Flash-RL
+  badges:
+  - 16G显存可跑
+  - 8G蒸馏版
+  - 开源可本地
+- id: tencent-hy4-flash
+  name: 混元 HY4 Flash
+  provider: 腾讯
+  release_date: '2026-11-16'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - tencent/hy4-flash
+    aa:
+    - tencent-hy4-flash
+    arena:
+    - tencent-hy4-flash
+    livebench:
+    - tencent-hy4-flash
+    swebench:
+    - tencent-hy4-flash
+    livecodebench:
+    - tencent-hy4-flash
+    chinese:
+    - tencent-hy4-flash
+    multimodal:
+    - tencent-hy4-flash
+  consumer_meta:
+    one_liner: 腾讯混元 4.0 极速轻量版，百万上下文 + $0.07/M 极致低价，适合国内高并发业务接入。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 高并发业务
+    - 中文摘要
+    - 性价比 API
+    - 国内直连
+    not_for:
+    - 纯离线本地部署
+    official_url: https://yuanbao.tencent.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 0.28
+    speed_tps: 185
+    ttft_sec: 0.18
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 极致低价
+  - 百万上下文
+- id: meta-muse-ember
+  name: Meta Muse Ember
+  provider: Meta
+  release_date: '2026-11-09'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - meta/muse-ember
+    aa:
+    - muse-ember
+    arena:
+    - muse-ember
+    livebench:
+    - muse-ember
+    swebench:
+    - muse-ember
+    livecodebench:
+    - muse-ember
+    chinese:
+    - muse-ember
+    multimodal:
+    - muse-ember
+  consumer_meta:
+    one_liner: Meta 2026.11 超轻量多模态高速端侧模型，1M 上下文 + $0.10/M 亲民定价。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 英文极速对话
+    - 看图识字
+    - 高吞吐批处理
+    not_for:
+    - 地道中文写作
+    official_url: https://meta.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.1
+      output: 0.5
+    speed_tps: 205
+    ttft_sec: 0.15
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 极速多模态
+  - 百万上下文
+  - 免费可用
+- id: mistral-small-2603
+  name: Mistral Small 2603
+  provider: Mistral
+  release_date: '2026-03-16'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - mistralai/mistral-small-2603
+    aa:
+    - mistral-small-2603
+    arena:
+    - mistral-small-2603
+    - Mistral-Small-2506
+    livebench:
+    - mistral-small-2603
+    swebench:
+    - mistral-small-2603
+    livecodebench:
+    - mistral-small-2603
+    chinese:
+    - mistral-small-2603
+    multimodal:
+    - mistral-small-2603
+  consumer_meta:
+    one_liner: Mistral 2026 24B 单卡多模态小钢炮，Apache 2.0 协议，RTX 4090 / 16G~24G 显存极速跑。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 欧洲多语种
+    - 本地多模态
+    - Apache2.0
+    not_for:
+    - 中文网文创作
+    official_url: https://chat.mistral.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 24
+    params_active_b: 24
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.15
+      output: 0.6
+    speed_tps: 158
+    ttft_sec: 0.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 15
+    ollama_cmd: ollama run mistral-small:2603
+    vllm_cmd: vllm serve mistralai/Mistral-Small-2603
+    distilled_variants: []
+  badges:
+  - 16G显存可跑
+  - Apache2.0
+  - 本地多模态
+- id: glm-5.3-flash
+  name: GLM-5.3 Flash
+  provider: 智谱 AI
+  release_date: '2026-08-26'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - glm-5-3-flash
+    openrouter:
+    - z-ai/glm-5.3-flash
+    aa:
+    - glm-5.3-flash
+    arena:
+    - glm-5.3-flash
+    livebench:
+    - glm-5.3-flash
+    swebench:
+    - glm-5.3-flash
+    livecodebench:
+    - glm-5.3-flash
+    chinese:
+    - glm-5.3-flash
+    multimodal:
+    - glm-5.3-flash
+  consumer_meta:
+    one_liner: 智谱 $0.04/M 超白菜价百万上下文 Flash 模型，免费额度慷慨，适合轻量自动化与日常助手。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 极致白菜价
+    - 国内直连
+    - 免费可用
+    - 百万上下文
+    not_for:
+    - 高难竞赛数学
+    official_url: https://chatglm.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.04
+      output: 0.18
+    speed_tps: 198
+    ttft_sec: 0.16
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 免费可用
+  - 性价比之王
+- id: qwen3-32b
+  name: Qwen3-32B
+  provider: 阿里云
+  release_date: '2025-04-29'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-32b
+    aa:
+    - qwen3-32b-instruct-reasoning
+    - qwen3-32b
+    arena:
+    - Qwen3-32B
+    - qwen3-32b
+    livebench:
+    - qwen3-32b-thinking
+    - qwen3-32b
+    swebench:
+    - Qwen3-32B
+    livecodebench:
+    - qwen3-32b
+    chinese:
+    - qwen3-32b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年 24G 显存本地甜点卡皇，现已迭代至 Qwen3.6 / Qwen4-35B-A3B。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 2025 24G本地经典
+    official_url: https://huggingface.co/Qwen/Qwen3-32B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 32
+    params_active_b: 32
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.08
+      output: 0.28
+    speed_tps: 105
+    ttft_sec: 0.32
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 20
+    ollama_cmd: ollama run qwen3:32b
+    vllm_cmd: vllm serve Qwen/Qwen3-32B --quantization awq
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-32B
+    modelscope: Qwen/Qwen3-32B
+  badges:
+  - 24G显存可跑
+  - 历史归档
+- id: gemma-3-27b
+  name: Gemma 3 27B
+  provider: Google
+  release_date: '2025-03-12'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - google/gemma-3-27b-it
+    aa:
+    - gemma-3-27b-it
+    - gemma-3-27b
+    arena:
+    - Gemma-3-27B-it
+    - gemma-3-27b-it
+    livebench:
+    - gemma-3-27b-it
+    swebench:
+    - gemma-3-27b-it
+    livecodebench:
+    - gemma-3-27b-it
+    chinese:
+    - gemma-3-27b-it
+    multimodal:
+    - gemma-3-27b-it
+  consumer_meta:
+    one_liner: 2025 年初代单卡多模态小钢炮，现已由 Gemma 4 31B / 26B-A4B 接棒。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 2025 本地多模态经典
+    official_url: https://ai.google.dev/gemma
+  dev_meta:
+    is_open_weights: true
+    license: Gemma License
+    params_total_b: 27
+    params_active_b: 27
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.09
+      output: 0.18
+    speed_tps: 112
+    ttft_sec: 0.3
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 18
+    ollama_cmd: ollama run gemma3:27b
+    vllm_cmd: vllm serve google/gemma-3-27b-it
+    distilled_variants: []
+  hub_repos:
+    huggingface: google/gemma-3-27b-it
+    modelscope: LLM-Research/gemma-3-27b-it
+  badges:
+  - 24G显存可跑
+  - 历史归档
+- id: qwen3-14b
+  name: Qwen3-14B
+  provider: 阿里云
+  release_date: '2025-04-29'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-14b
+    aa:
+    - qwen3-14b-instruct-reasoning
+    - qwen3-14b
+    arena:
+    - Qwen3-14B
+    - qwen3-14b
+    livebench:
+    - qwen3-14b-thinking
+    - qwen3-14b
+    swebench:
+    - qwen3-14b
+    livecodebench:
+    - qwen3-14b
+    chinese:
+    - qwen3-14b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年 16G 显存黄金甜点，已步入年度归档。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 16G本地经典
+    official_url: https://huggingface.co/Qwen/Qwen3-14B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 14
+    params_active_b: 14
+    context_window_k: 40
+    api_pricing_usd_per_1m:
+      input: 0.12
+      output: 0.24
+    speed_tps: 145
+    ttft_sec: 0.22
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 10
+    ollama_cmd: ollama run qwen3:14b
+    vllm_cmd: vllm serve Qwen/Qwen3-14B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-14B
+    modelscope: Qwen/Qwen3-14B
+  badges:
+  - 16G显存可跑
+  - 历史归档
+- id: phi-4-14b
+  name: Phi-4 14B
+  provider: Microsoft
+  release_date: '2024-12-12'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - microsoft/phi-4
+    aa:
+    - phi-4
+    arena:
+    - phi-4
+    - Phi-4
+    livebench:
+    - phi-4
+    swebench:
+    - phi-4
+    livecodebench:
+    - phi-4
+    chinese:
+    - phi-4
+    multimodal: []
+  consumer_meta:
+    one_liner: 2024 年底合成数据理科小天才，已步入历史归档。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 历史对比
+    official_url: https://huggingface.co/microsoft/phi-4
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 14
+    params_active_b: 14
+    context_window_k: 16
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 0.14
+    speed_tps: 152
+    ttft_sec: 0.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 9.5
+    ollama_cmd: ollama run phi4
+    vllm_cmd: vllm serve microsoft/phi-4
+    distilled_variants: []
+  hub_repos:
+    huggingface: microsoft/phi-4
+    modelscope: LLM-Research/phi-4
+  badges:
+  - 16G显存可跑
+  - 历史归档
+- id: qwen3-8b
+  name: Qwen3-8B
+  provider: 阿里云
+  release_date: '2025-04-29'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-8b
+    aa:
+    - qwen3-8b-instruct-reasoning
+    - qwen3-8b
+    arena:
+    - Qwen3-8B
+    - qwen3-8b
+    livebench:
+    - qwen3-8b-thinking
+    - qwen3-8b
+    swebench:
+    - qwen3-8b
+    livecodebench:
+    - qwen3-8b
+    chinese:
+    - qwen3-8b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2025 年 8G 显存入门神U，现已升级至 Qwen3.5-9B。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 8G显存经典
+    official_url: https://huggingface.co/Qwen/Qwen3-8B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 8
+    params_active_b: 8
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.03
+      output: 0.09
+    speed_tps: 185
+    ttft_sec: 0.15
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 5.5
+    ollama_cmd: ollama run qwen3:8b
+    vllm_cmd: vllm serve Qwen/Qwen3-8B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-8B
+    modelscope: Qwen/Qwen3-8B
+  badges:
+  - 8G显存可跑
+  - 历史归档
+- id: llama-3.2-3b
+  name: Llama 3.2 3B
+  provider: Meta
+  release_date: '2024-09-25'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - meta-llama/llama-3.2-3b-instruct
+    aa:
+    - llama-3-2-3b-instruct
+    arena:
+    - llama-3.2-3b-instruct
+    livebench:
+    - llama-3.2-3b-instruct
+    swebench:
+    - llama-3.2-3b
+    livecodebench:
+    - llama-3.2-3b
+    chinese:
+    - llama-3.2-3b-instruct
+    multimodal: []
+  consumer_meta:
+    one_liner: 2024 年 2.5G 手机/树莓派端侧启蒙小模型，保留作超轻量化历史基准。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 超轻量化历史参考
+    official_url: https://www.llama.com
+  dev_meta:
+    is_open_weights: true
+    license: Llama 3.2 Community
+    params_total_b: 3
+    params_active_b: 3
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.05
+      output: 0.33
+    speed_tps: 260
+    ttft_sec: 0.09
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 2.5
+    ollama_cmd: ollama run llama3.2:3b
+    vllm_cmd: vllm serve meta-llama/Llama-3.2-3B-Instruct
+    distilled_variants: []
+  hub_repos:
+    huggingface: meta-llama/Llama-3.2-3B-Instruct
+    modelscope: LLM-Research/Llama-3.2-3B-Instruct
+  badges:
+  - 端侧极速
+  - 历史归档
+- id: claude-mythos-5.2
+  name: Claude Mythos 5.2
+  provider: Anthropic
+  release_date: '2026-11-09'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - anthropic/claude-mythos-5.2
+    aa:
+    - claude-mythos-5-2
+    arena:
+    - claude-mythos-5.2
+    livebench:
+    - claude-mythos-5.2
+    swebench:
+    - claude-mythos-5.2
+    livecodebench:
+    - claude-mythos-5.2
+    chinese:
+    - claude-mythos-5.2
+    multimodal:
+    - claude-mythos-5.2
+  consumer_meta:
+    one_liner: Anthropic 2026.11 超大规模前沿推理旗舰，深度科研与超复杂多文件工程能力拉满。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 前沿科研
+    - 深度工程
+    - 百万长文
+    not_for:
+    - 高并发低预算
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 8.0
+      output: 40.0
+    speed_tps: 70
+    ttft_sec: 0.95
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.11旗舰
+  - 科研推理
+  - 百万上下文
+- id: gemini-4-hydrogen
+  name: Gemini 4 Hydrogen
+  provider: Google
+  release_date: '2026-11-12'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - google/gemini-4-hydrogen
+    aa:
+    - gemini-4-hydrogen
+    - gemini-4-carbon-low
+    arena:
+    - gemini-4-hydrogen
+    livebench:
+    - gemini-3.5-flash-high
+    swebench:
+    - gemini-4-hydrogen
+    livecodebench:
+    - gemini-4-hydrogen
+    chinese:
+    - gemini-4-hydrogen
+    multimodal:
+    - gemini-4-hydrogen
+  consumer_meta:
+    one_liner: Google 2026.11 高性价比 Gemini 4 甜点版，1M 上下文多模态，价格仅为 Carbon 的 37%。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 性价比多模态
+    - 百万长文
+    - 日常主力
+    not_for:
+    - 国内直接访问
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 1.5
+      output: 7.5
+    speed_tps: 142
+    ttft_sec: 0.36
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - Gemini4甜点
+  - 百万上下文
+  - 免费可用
+- id: gemini-3.8-flash
+  name: Gemini 3.8 Flash
+  provider: Google
+  release_date: '2026-09-02'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gemini-3-8-flash
+    openrouter:
+    - google/gemini-3.8-flash
+    aa:
+    - gemini-3-8-flash
+    arena:
+    - gemini-3.8-flash
+    livebench:
+    - gemini-3.5-flash-high
+    swebench:
+    - gemini-3.8-flash
+    livecodebench:
+    - gemini-3-flash-reasoning
+    chinese:
+    - gemini-3.8-flash
+    multimodal:
+    - gemini-3.8-flash
+  consumer_meta:
+    one_liner: AA GPQA 科学推理冲上全球前三（95.3%）的轻量速度怪兽，1M 上下文性价比炸裂。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - GPQA前3
+    - 极速多模态
+    - 高性价比 API
+    not_for:
+    - 国内免代理直连
+    official_url: https://aistudio.google.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.83
+      output: 4.12
+    speed_tps: 162
+    ttft_sec: 0.28
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - GPQA前3
+  - 极速Flash
+  - 免费可用
+- id: gpt-6-luna-pro
+  name: GPT-6 Luna Pro
+  provider: OpenAI
+  release_date: '2026-09-22'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - openai/gpt-6-luna-pro
+    aa:
+    - gpt-6-luna-pro
+    arena:
+    - gpt-6-luna-pro
+    livebench:
+    - gpt-5.4-nano-xhigh
+    swebench:
+    - gpt-6-luna-pro
+    livecodebench:
+    - gpt-6-luna-pro
+    chinese:
+    - gpt-6-luna-pro
+    multimodal:
+    - gpt-6-luna-pro
+  consumer_meta:
+    one_liner: OpenAI 2026 百万上下文超低价极速主力（zsh.10/M），高频 Agent 与批量流水线首选。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 极速低价
+    - 高频 Agent
+    - 百万上下文
+    not_for:
+    - 极限科研证明
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1050
+    api_pricing_usd_per_1m:
+      input: 0.1
+      output: 0.5
+    speed_tps: 185
+    ttft_sec: 0.22
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - OpenAI低价主力
+  - 百万上下文
+  - 免费可用
+- id: grok-4.20-multi-agent
+  name: Grok 4.20 Multi-Agent
+  provider: xAI
+  release_date: '2026-03-31'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - x-ai/grok-4.20-multi-agent
+    - x-ai/grok-4.20
+    aa:
+    - grok-4.20
+    - grok-4
+    arena:
+    - grok-4.20
+    livebench:
+    - grok-4.20
+    swebench:
+    - grok-4.20
+    livecodebench:
+    - grok-4.20
+    chinese:
+    - grok-4.20
+    multimodal:
+    - grok-4.20
+  consumer_meta:
+    one_liner: xAI 罕见的 200 万超长上下文多智能体协作模型，擅长跨多文档调研与实时联网检索。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 2M超长上下文
+    - 多Agent协作
+    - 实时联网
+    not_for:
+    - 中文公文
+    official_url: https://grok.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 2000
+    api_pricing_usd_per_1m:
+      input: 1.25
+      output: 2.5
+    speed_tps: 110
+    ttft_sec: 0.5
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 200万上下文
+  - 多Agent
+  - 实时联网
+- id: qwen3.8-max-prime
+  name: 通义 Qwen3.8 Max Prime
+  provider: 阿里云
+  release_date: '2026-09-23'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - qwen3-8-max-prime
+    openrouter:
+    - qwen/qwen3.8-max-prime
+    - qwen/qwen3.8-max-0902
+    aa:
+    - qwen3-8-max
+    arena:
+    - qwen3.8-max-prime
+    livebench:
+    - qwen3.7-max
+    swebench:
+    - qwen3.8-max-prime
+    livecodebench:
+    - qwen3.8-max-prime
+    chinese:
+    - qwen3.8-max-prime
+    multimodal:
+    - qwen3.8-max-prime
+  consumer_meta:
+    one_liner: 阿里云超强推理增强商业版，AA GPQA 榜上有名，深度分析与代码质量极高。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 深度科研
+    - 中文写作
+    - 企业级应用
+    - 国内直连
+    not_for:
+    - 极致低预算批量
+    official_url: https://tongyi.aliyun.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 4.0
+      output: 12.0
+    speed_tps: 82
+    ttft_sec: 0.6
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - AA GPQA上榜
+  - 国内直连
+  - 百万上下文
+- id: inclusionai-ling-3.2-air
+  name: 蚂蚁百灵 Ling 3.2 Air
+  provider: 蚂蚁集团
+  release_date: '2026-11-25'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - inclusionai/ling-3.2-air
+    - inclusionai/ling-3.2-flash
+    aa:
+    - ling-3.2-air
+    arena:
+    - ling-3.2-air
+    livebench:
+    - ling-3.2-air
+    swebench:
+    - ling-3.2-air
+    livecodebench:
+    - ling-3.2-air
+    chinese:
+    - ling-3.2-air
+    multimodal:
+    - ling-3.2-air
+  consumer_meta:
+    one_liner: 蚂蚁集团 InclusionAI 2026.11 百灵 3.2 新一代主力，金融/医疗合规问答与中文推理扎实。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 金融医疗问答
+    - 中文推理
+    - 国内直连
+    not_for:
+    - 海外冷门语种
+    official_url: https://inclusionai.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.5
+      output: 1.0
+    speed_tps: 114
+    ttft_sec: 0.38
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 2026.11上新
+  - 国内直连
+  - 金融医疗强
+- id: glm-5v-turbo
+  name: GLM-5V Turbo
+  provider: 智谱 AI
+  release_date: '2026-04-01'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - z-ai/glm-5v-turbo
+    aa:
+    - glm-5v-turbo
+    arena:
+    - glm-5v-turbo
+    livebench:
+    - glm-5v-turbo
+    swebench:
+    - glm-5v-turbo
+    livecodebench:
+    - glm-5v-turbo
+    chinese:
+    - glm-5v-turbo
+    multimodal:
+    - glm-5v-turbo
+  consumer_meta:
+    one_liner: 智谱视觉与 GUI 屏幕操作多模态专精模型，复杂中文文档 OCR、表格与手机/PC 界面理解出众。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 看图识字
+    - GUI Agent
+    - 中文 OCR
+    - 国内直连
+    not_for:
+    - 离线本地运行
+    official_url: https://chatglm.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 202
+    api_pricing_usd_per_1m:
+      input: 1.2
+      output: 4.0
+    speed_tps: 96
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 视觉专精
+  - GUI Agent
+  - 国内直连
+- id: iflytek-spark-x1.5
+  name: 讯飞星火 X1.5
+  provider: 科大讯飞
+  release_date: '2026-07-15'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - iflytek/spark-x1.5
+    aa:
+    - spark-x1.5
+    arena:
+    - spark-x1.5
+    livebench:
+    - spark-x1.5
+    swebench:
+    - spark-x1.5
+    livecodebench:
+    - spark-x1.5
+    chinese:
+    - spark-x1.5
+    multimodal:
+    - spark-x1.5
+  consumer_meta:
+    one_liner: 全国产算力训练的深度推理旗舰，教育数学解题、公文写作与语音交互本土化体验极佳。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 教育数学
+    - 公文写作
+    - 语音交互
+    - 国产算力
+    not_for:
+    - 海外英文代码库
+    official_url: https://xinghuo.xfyun.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.35
+      output: 1.05
+    speed_tps: 88
+    ttft_sec: 0.52
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国产算力
+  - 国内直连
+  - 免费可用
+- id: sensenova-v6-pro
+  name: 商汤日日新 V6 Pro
+  provider: 商汤科技
+  release_date: '2026-06-18'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - sensetime/sensenova-v6-pro
+    aa:
+    - sensenova-v6-pro
+    arena:
+    - sensenova-v6-pro
+    livebench:
+    - sensenova-v6-pro
+    swebench:
+    - sensenova-v6-pro
+    livecodebench:
+    - sensenova-v6-pro
+    chinese:
+    - sensenova-v6-pro
+    multimodal:
+    - sensenova-v6-pro
+  consumer_meta:
+    one_liner: 商汤原生图文音视频多模态融合旗舰，实时视频流对话与中文多模态推理表现突出。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 视频流多模态
+    - 看图识字
+    - 中文推理
+    - 国内直连
+    not_for:
+    - 离线本地部署
+    official_url: https://chat.sensetime.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 256
+    api_pricing_usd_per_1m:
+      input: 0.42
+      output: 1.26
+    speed_tps: 92
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 原生多模态
+  - 国内直连
+  - 免费可用
+- id: qwen3.8-2.4t-a95b
+  name: Qwen3.8-2.4T-A95B
+  provider: 阿里云
+  release_date: '2026-08-12'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3.8-2.4t-a95b
+    aa:
+    - qwen3-8-2-4t-a95b
+    arena:
+    - qwen3.8-2.4t-a95b
+    livebench:
+    - qwen3.7-max
+    swebench:
+    - qwen3.8-2.4t-a95b
+    livecodebench:
+    - qwen3.8-2.4t-a95b
+    chinese:
+    - qwen3.8-2.4t-a95b
+    multimodal: []
+  consumer_meta:
+    one_liner: 2.4 万亿总参 / 95B 激活参数的开源 MoE 巨无霸，AA GPQA 上榜，集群级科研推理天花板。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 科研推理
+    - 百万上下文
+    - 集群私有化
+    not_for:
+    - 单机消费级显卡
+    official_url: https://chat.qwen.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 2400
+    params_active_b: 95
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 6.0
+    speed_tps: 68
+    ttft_sec: 0.85
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 1200
+    ollama_cmd: ollama run qwen3.8:2.4t
+    vllm_cmd: vllm serve Qwen/Qwen3.8-2.4T-A95B --tensor-parallel-size 16
+    distilled_variants: []
+  badges:
+  - 2.4T巨无霸
+  - AA GPQA上榜
+  - 百万上下文
+- id: nvidia-nemotron-3.5-super-vl
+  name: Nemotron 3.5 Super VL
+  provider: NVIDIA
+  release_date: '2026-10-15'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - nemotron-3-5-super-vl
+    openrouter:
+    - nvidia/nemotron-3.5-super-vl
+    aa:
+    - nemotron-3.5-super-vl
+    arena:
+    - nemotron-3.5-super-vl
+    livebench:
+    - nemotron-3.5-super-vl
+    swebench:
+    - nemotron-3.5-super-vl
+    livecodebench:
+    - nemotron-3.5-super-vl
+    chinese:
+    - nemotron-3.5-super-vl
+    multimodal:
+    - nemotron-3.5-super-vl
+  consumer_meta:
+    one_liner: NVIDIA 2026.10 百万上下文视觉多模态开源旗舰（120B/A12B），工作站即可私有化看图推理。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 开源视觉
+    - 百万上下文
+    - 128G工作站部署
+    not_for:
+    - 中文文学创作
+    official_url: https://build.nvidia.com
+  dev_meta:
+    is_open_weights: true
+    license: NVIDIA Open Model
+    params_total_b: 120
+    params_active_b: 12
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.15
+      output: 0.47
+    speed_tps: 138
+    ttft_sec: 0.34
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 68
+    ollama_cmd: ollama run nemotron-3.5-vl
+    vllm_cmd: vllm serve nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4
+    distilled_variants: []
+  hub_repos:
+    huggingface: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4
+  badges:
+  - 开源视觉
+  - 百万上下文
+  - 性价比之王
+- id: tencent-hy-mt2-30b
+  name: 混元 HY-MT2-30B-A3B
+  provider: 腾讯
+  release_date: '2026-08-20'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - tencent/hy-mt2-30b-a3b
+    aa:
+    - hy-mt2-30b-a3b
+    arena:
+    - hy-mt2-30b-a3b
+    livebench:
+    - hy-mt2-30b-a3b
+    swebench:
+    - hy-mt2-30b-a3b
+    livecodebench:
+    - hy-mt2-30b-a3b
+    chinese:
+    - hy-mt2-30b-a3b
+    multimodal: []
+  consumer_meta:
+    one_liner: 腾讯混元 30B/A3B 开源多语种翻译与本地化专精 MoE，24G 显存即可私有化满速跑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 多语种翻译
+    - 24G显卡可跑
+    - 国内直连
+    not_for:
+    - 超长代码仓库重构
+    official_url: https://yuanbao.tencent.com
+  dev_meta:
+    is_open_weights: true
+    license: Tencent Hunyuan
+    params_total_b: 30
+    params_active_b: 3
+    context_window_k: 8
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 0.29
+    speed_tps: 178
+    ttft_sec: 0.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 18
+    ollama_cmd: ollama run hunyuan-mt2:30b
+    vllm_cmd: vllm serve tencent/HY-MT2-30B-A3B
+    distilled_variants:
+    - name: HY-MT2-7B
+      min_vram_gb_q4: 5
+      ollama_cmd: ollama run hunyuan-mt2:7b
+  badges:
+  - 24G显存可跑
+  - 翻译专精
+  - 国内直连
+- id: inclusionai-ling-3.1-vl
+  name: 百灵 Ling 3.1 Air VL
+  provider: 蚂蚁集团
+  release_date: '2026-11-26'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - inclusionai/lingsante-3.1-air-vl
+    - inclusionai/ling-3.0-flash-vl
+    aa:
+    - ling-3.1-air-vl
+    arena:
+    - ling-3.1-air-vl
+    livebench:
+    - ling-3.1-air-vl
+    swebench:
+    - ling-3.1-air-vl
+    livecodebench:
+    - ling-3.1-air-vl
+    chinese:
+    - ling-3.1-air-vl
+    multimodal:
+    - ling-3.1-air-vl
+  consumer_meta:
+    one_liner: 蚂蚁 InclusionAI 2026.11 开源多模态视觉模型，中文票据/医疗影像/文档解析极具优势。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 中文文档OCR
+    - 看图识字
+    - 国内直连
+    not_for:
+    - 超长英文小说
+    official_url: https://inclusionai.com
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 64
+    params_active_b: 8
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.12
+      output: 0.36
+    speed_tps: 140
+    ttft_sec: 0.28
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 36
+    ollama_cmd: ollama run ling-3.1-vl
+    vllm_cmd: vllm serve inclusionAI/Ling-3.1-Air-VL
+    distilled_variants: []
+  badges:
+  - 开源视觉
+  - 国内直连
+  - MIT协议
+- id: nvidia-nemotron-3.5-lightning
+  name: Nemotron 3.5 Lightning
+  provider: NVIDIA
+  release_date: '2026-08-11'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - nvidia/nemotron-3.5-lightning
+    aa:
+    - nemotron-3.5-lightning
+    arena:
+    - nemotron-3.5-lightning
+    livebench:
+    - nemotron-3.5-lightning
+    swebench:
+    - nemotron-3.5-lightning
+    livecodebench:
+    - nemotron-3.5-lightning
+    chinese:
+    - nemotron-3.5-lightning
+    multimodal: []
+  consumer_meta:
+    one_liner: NVIDIA 百万上下文超高速开源推理引擎，API 仅 zsh.06/M，吞吐速度突破 200 tok/s。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 极致吞吐
+    - 百万上下文
+    - 性价比 API
+    not_for:
+    - 中文文学创作
+    official_url: https://build.nvidia.com
+  dev_meta:
+    is_open_weights: true
+    license: NVIDIA Open Model
+    params_total_b: 70
+    params_active_b: 8
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.06
+      output: 0.16
+    speed_tps: 215
+    ttft_sec: 0.16
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 40
+    ollama_cmd: ollama run nemotron-3.5:lightning
+    vllm_cmd: vllm serve nvidia/Nemotron-3.5-Lightning
+    distilled_variants: []
+  badges:
+  - 200+TPS极速
+  - 百万上下文
+  - 性价比之王
+- id: bytedance-seed-2.0-mini
+  name: 豆包 Seed 2.0 Mini
+  provider: 字节跳动
+  release_date: '2026-02-26'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - bytedance-seed/seed-2.0-mini
+    - bytedance-seed/seed-2.0-lite
+    aa:
+    - seed-2.0-mini
+    arena:
+    - seed-2.0-mini
+    livebench:
+    - seed-2.0-mini
+    swebench:
+    - seed-2.0-mini
+    livecodebench:
+    - seed-2.0-mini
+    chinese:
+    - seed-2.0-mini
+    multimodal:
+    - seed-2.0-mini
+  consumer_meta:
+    one_liner: 字节豆包轻量极速版，262K 上下文 + zsh.10/M 亲民价，日常中文问答与多模态分类利器。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 日常快答
+    - 性价比 API
+    - 国内直连
+    not_for:
+    - 重度架构设计
+    official_url: https://www.doubao.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.1
+      output: 0.4
+    speed_tps: 195
+    ttft_sec: 0.17
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 极速低价
+  - 免费可用
+- id: step-3.7-flash
+  name: 跃问 Step-3.7 Flash
+  provider: 阶跃星辰
+  release_date: '2026-05-28'
+  tier_column: domestic_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - step-3-7-flash
+    openrouter:
+    - stepfun/step-3.7-flash
+    aa:
+    - step-3.7-flash
+    arena:
+    - step-3.7-flash
+    livebench:
+    - step-3.7-flash
+    swebench:
+    - step-3.7-flash
+    livecodebench:
+    - step-3.7-flash
+    chinese:
+    - step-3.7-flash
+    multimodal:
+    - step-3.7-flash
+  consumer_meta:
+    one_liner: 阶跃星辰高速多模态轻量版，256K 上下文，中文摘要与图文理解响应迅速。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 图文理解
+    - 中文摘要
+    - 国内直连
+    not_for:
+    - 复杂科研推理
+    official_url: https://yuewen.cn
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 256
+    api_pricing_usd_per_1m:
+      input: 0.2
+      output: 1.15
+    speed_tps: 164
+    ttft_sec: 0.22
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 国内直连
+  - 高速多模态
+  - 免费可用
+- id: meta-muse-glimmer-30b
+  name: Meta Muse Glimmer 30B
+  provider: Meta
+  release_date: '2026-08-09'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - meta/muse-glimmer-30b
+    aa:
+    - muse-glimmer-30b
+    arena:
+    - muse-glimmer-30b
+    livebench:
+    - muse-glimmer-30b
+    swebench:
+    - muse-glimmer-30b
+    livecodebench:
+    - muse-glimmer-30b
+    chinese:
+    - muse-glimmer-30b
+    multimodal:
+    - muse-glimmer-30b
+  consumer_meta:
+    one_liner: Meta 30B 级单卡轻量多模态模型，RTX 4090 / Mac 32G 即可本地流畅运行。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 英文对话
+    - 本地多模态
+    not_for:
+    - 地道中文古诗文
+    official_url: https://meta.ai
+  dev_meta:
+    is_open_weights: true
+    license: Muse Open License
+    params_total_b: 30
+    params_active_b: 30
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.3
+      output: 1.2
+    speed_tps: 140
+    ttft_sec: 0.24
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 19
+    ollama_cmd: ollama run muse-glimmer:30b
+    vllm_cmd: vllm serve meta/muse-glimmer-30b
+    distilled_variants: []
+  badges:
+  - 24G显存可跑
+  - 本地多模态
+  - 开源可本地
+- id: ibm-granite-4.2-8b
+  name: IBM Granite 4.2 8B
+  provider: IBM
+  release_date: '2026-08-31'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - ibm-granite/granite-4.2-8b
+    aa:
+    - granite-4.2-8b
+    arena:
+    - granite-4.2-8b
+    livebench:
+    - granite-4.2-8b
+    swebench:
+    - granite-4.2-8b
+    livecodebench:
+    - granite-4.2-8b
+    chinese:
+    - granite-4.2-8b
+    multimodal: []
+  consumer_meta:
+    one_liner: IBM Apache 2.0 企业合规 8B 小模型，RTX 4060 8G 与笔记本离线运行稳健。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 8G显卡本地跑
+    - 企业合规
+    - Apache2.0
+    not_for:
+    - 中文创意写作
+    official_url: https://www.ibm.com/granite
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 8
+    params_active_b: 8
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.06
+      output: 0.15
+    speed_tps: 210
+    ttft_sec: 0.13
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 5.5
+    ollama_cmd: ollama run granite4:8b
+    vllm_cmd: vllm serve ibm-granite/granite-4.2-8b-instruct
+    distilled_variants: []
+  badges:
+  - 8G显存可跑
+  - Apache2.0
+  - 企业合规
+- id: openbmb-minicpm-4-8b
+  name: 面壁 MiniCPM-4 8B
+  provider: 面壁智能
+  release_date: '2026-05-15'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - openbmb/minicpm-4-8b
+    aa:
+    - minicpm-4-8b
+    arena:
+    - minicpm-4-8b
+    livebench:
+    - minicpm-4-8b
+    swebench:
+    - minicpm-4-8b
+    livecodebench:
+    - minicpm-4-8b
+    chinese:
+    - minicpm-4-8b
+    multimodal:
+    - minicpm-4-8b
+  consumer_meta:
+    one_liner: 国产端侧钢炮标杆，仅需 5.5G 显存即可在手机/轻薄本离线跑中文多模态与看图识字。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 8G显存多模态
+    - 手机/PC端侧
+    - 中文离线
+    not_for:
+    - 大型多仓库重构
+    official_url: https://modelbest.cn
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 8
+    params_active_b: 8
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.03
+      output: 0.09
+    speed_tps: 208
+    ttft_sec: 0.13
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 5.5
+    ollama_cmd: ollama run minicpm-v
+    vllm_cmd: vllm serve openbmb/MiniCPM-4-8B
+    distilled_variants: []
+  badges:
+  - 8G显存多模态
+  - 国产端侧钢炮
+  - Apache2.0
+- id: openai-gpt-oss-120b
+  name: OpenAI gpt-oss-120B
+  provider: OpenAI
+  release_date: '2026-01-15'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - openai/gpt-oss-120b
+    aa:
+    - gpt-oss-120b
+    arena:
+    - gpt-oss-120b
+    livebench:
+    - gpt-oss-120b
+    swebench:
+    - gpt-oss-120b
+    livecodebench:
+    - gpt-oss-120b
+    chinese:
+    - gpt-oss-120b
+    multimodal: []
+  consumer_meta:
+    one_liner: OpenAI 重磅 Apache 2.0 开源 120B MoE 模型，HF 月下载近 200 万、5400+ Likes，单张 80G 显卡可跑。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - OpenAI开源权重
+    - Apache2.0
+    - 深度推理
+    not_for:
+    - 看图多模态
+    official_url: https://huggingface.co/openai/gpt-oss-120b
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 120
+    params_active_b: 5.1
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.09
+      output: 0.36
+    speed_tps: 155
+    ttft_sec: 0.26
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 64
+    ollama_cmd: ollama run gpt-oss:120b
+    vllm_cmd: vllm serve openai/gpt-oss-120b
+    distilled_variants:
+    - name: gpt-oss-20B
+      min_vram_gb_q4: 14
+      ollama_cmd: ollama run gpt-oss:20b
+  hub_repos:
+    huggingface: openai/gpt-oss-120b
+    modelscope: openai-mirror/gpt-oss-120b
+  badges:
+  - HF超190万下载
+  - Apache2.0
+  - OpenAI开源
+- id: glm-5.3-open
+  name: GLM-5.3 (开源版)
+  provider: 智谱 AI
+  release_date: '2026-08-18'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - z-ai/glm-5.3
+    aa:
+    - glm-5.3
+    arena:
+    - glm-5.3
+    livebench:
+    - glm-5.2
+    swebench:
+    - glm-5.3
+    livecodebench:
+    - glm-5.3
+    chinese:
+    - glm-5.3
+    multimodal: []
+  consumer_meta:
+    one_liner: HF 热榜爆款！月下载 61 万+、2500+ Likes，智谱最新开源 MoE 底座，代码与 Agent 工具调用极强。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - HF热榜开源
+    - Agent开发
+    - 国内直连
+    not_for:
+    - 单卡消费级显存
+    official_url: https://huggingface.co/zai-org/GLM-5.3
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 355
+    params_active_b: 32
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.07
+      output: 1.4
+    speed_tps: 96
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 196
+    ollama_cmd: ollama run glm5.3
+    vllm_cmd: vllm serve zai-org/GLM-5.3 --tensor-parallel-size 4
+    distilled_variants: []
+  hub_repos:
+    huggingface: zai-org/GLM-5.3
+  badges:
+  - HF热榜
+  - 百万上下文
+  - MIT协议
+- id: qwen3-coder-30b-a3b
+  name: Qwen3-Coder-30B-A3B
+  provider: 阿里云
+  release_date: '2026-01-12'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-coder-30b-a3b-instruct
+    aa:
+    - qwen3-coder-30b-a3b
+    arena:
+    - qwen3-coder-30b-a3b
+    livebench:
+    - qwen3-coder-30b-a3b
+    swebench:
+    - Qwen3-Coder-30B-A3B-Instruct
+    livecodebench:
+    - Qwen3-Coder-30B-A3B-Instruct
+    chinese:
+    - qwen3-coder-30b-a3b
+    multimodal: []
+  consumer_meta:
+    one_liner: HF 月下载近 180 万的 24G 显存本地代码神U！仅 3B 激活参数，Cursor/Continue 本地代码补全天花板。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 24G本地代码
+    - SWE-bench强
+    - Apache2.0
+    not_for:
+    - 看图多模态
+    official_url: https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 30
+    params_active_b: 3
+    context_window_k: 262
+    api_pricing_usd_per_1m:
+      input: 0.15
+      output: 0.6
+    speed_tps: 178
+    ttft_sec: 0.2
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 18
+    ollama_cmd: ollama run qwen3-coder:30b
+    vllm_cmd: vllm serve Qwen/Qwen3-Coder-30B-A3B-Instruct
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-Coder-30B-A3B-Instruct
+    modelscope: Qwen/Qwen3-Coder-30B-A3B-Instruct
+  badges:
+  - HF近180万下载
+  - 24G代码神U
+  - 开源可本地
+- id: meituan-longcat-2.5
+  name: 美团 LongCat 2.5
+  provider: 美团
+  release_date: '2026-11-15'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - meituan/longcat-2.5
+    aa:
+    - longcat-2.5
+    arena:
+    - longcat-2.5
+    livebench:
+    - longcat-2.5
+    swebench:
+    - longcat-2.5
+    livecodebench:
+    - longcat-2.5
+    chinese:
+    - longcat-2.5
+    multimodal: []
+  consumer_meta:
+    one_liner: 魔搭社区热门开源新秀！美团龙猫 LongCat 2.5，中文生活服务、Agent 规划与代码表现均衡。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 魔搭热门
+    - 中文Agent
+    - 国内直连
+    not_for:
+    - 海外冷门语种
+    official_url: https://modelscope.cn/models/meituan-longcat/LongCat-2.5
+  dev_meta:
+    is_open_weights: true
+    license: MIT
+    params_total_b: 180
+    params_active_b: 18
+    context_window_k: 256
+    api_pricing_usd_per_1m:
+      input: 0.16
+      output: 0.56
+    speed_tps: 115
+    ttft_sec: 0.36
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 98
+    ollama_cmd: ollama run longcat:2.5
+    vllm_cmd: vllm serve meituan-longcat/LongCat-2.5
+    distilled_variants: []
+  hub_repos:
+    modelscope: meituan-longcat/LongCat-2.5
+  badges:
+  - 魔搭热门
+  - 美团开源
+  - 国内直连
+
+- id: xingchen-xing-4.1
+  name: 星辰 Xing 4.1 Preview
+  provider: 星辰 AGI
+  release_date: '2026-11-28'
+  tier_column: open_source
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - xingchen/xing-4.1
+    aa:
+    - xing-4.1
+    arena:
+    - xing-4.1
+    livebench:
+    - xing-4.1
+    swebench:
+    - xing-4.1
+    livecodebench:
+    - xing-4.1
+    chinese:
+    - xing-4.1
+    multimodal: []
+  consumer_meta:
+    one_liner: 魔搭社区 4.8 万+ 下载黑马开源模型，中文长文推理与结构化生成社区热度极高。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 魔搭热榜
+    - 中文长文
+    - 开源私有化
+    not_for:
+    - 海外冷门语种
+    official_url: https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 72
+    params_active_b: 72
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.12
+      output: 0.38
+    speed_tps: 102
+    ttft_sec: 0.36
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 42
+    ollama_cmd: ollama run xing4.1
+    vllm_cmd: vllm serve XingChen-AGI/Xing4.1-Preview
+    distilled_variants: []
+  hub_repos:
+    modelscope: XingChen-AGI/Xing4.1-Preview
+  badges:
+  - 魔搭热榜
+  - Apache2.0
+  - 国内直连
+- id: openai-gpt-oss-20b
+  name: OpenAI gpt-oss-20B
+  provider: OpenAI
+  release_date: '2026-01-15'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - openai/gpt-oss-20b
+    aa:
+    - gpt-oss-20b
+    arena:
+    - gpt-oss-20b
+    livebench:
+    - gpt-oss-20b
+    swebench:
+    - gpt-oss-20b
+    livecodebench:
+    - gpt-oss-20b
+    chinese:
+    - gpt-oss-20b
+    multimodal: []
+  consumer_meta:
+    one_liner: HF 月下载超 560 万的现象级单卡神U！16G 显存/Mac 即可本地跑 OpenAI Apache 2.0 推理模型。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - HF超560万下载
+    - 16G显卡本地跑
+    - OpenAI开源
+    not_for:
+    - 地道中文古诗文
+    official_url: https://huggingface.co/openai/gpt-oss-20b
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 20
+    params_active_b: 3.6
+    context_window_k: 131
+    api_pricing_usd_per_1m:
+      input: 0.03
+      output: 0.13
+    speed_tps: 210
+    ttft_sec: 0.15
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 14
+    ollama_cmd: ollama run gpt-oss:20b
+    vllm_cmd: vllm serve openai/gpt-oss-20b
+    distilled_variants: []
+  hub_repos:
+    huggingface: openai/gpt-oss-20b
+  badges:
+  - HF超560万下载
+  - 16G显存可跑
+  - OpenAI开源
+- id: openbmb-minicpm5-15b
+  name: 面壁 MiniCPM5-15B-A2.5B
+  provider: 面壁智能
+  release_date: '2026-12-01'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - openbmb/minicpm5-15b-a2.5b
+    aa:
+    - minicpm5-15b
+    arena:
+    - minicpm5-15b
+    livebench:
+    - minicpm5-15b
+    swebench:
+    - minicpm5-15b
+    livecodebench:
+    - minicpm5-15b
+    chinese:
+    - minicpm5-15b
+    multimodal: []
+  consumer_meta:
+    one_liner: HF 趋势榜第 2 名！2026.12 面壁最新 15B/A2.5B 稀疏端侧钢炮，16G 显存极速跑出越级推理能力。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - HF趋势#2
+    - 16G显存极速
+    - 国产端侧
+    not_for:
+    - 看图多模态
+    official_url: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 15
+    params_active_b: 2.5
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.03
+      output: 0.1
+    speed_tps: 235
+    ttft_sec: 0.12
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 10
+    ollama_cmd: ollama run minicpm5:15b
+    vllm_cmd: vllm serve openbmb/MiniCPM5-15B-A2.5B
+    distilled_variants: []
+  hub_repos:
+    huggingface: openbmb/MiniCPM5-15B-A2.5B
+  badges:
+  - HF趋势#2
+  - 16G显存可跑
+  - 2.5B极速激活
+- id: qwen3-4b-instruct
+  name: Qwen3-4B-Instruct
+  provider: 阿里云
+  release_date: '2026-01-10'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - qwen/qwen3-4b
+    aa:
+    - qwen3-4b
+    arena:
+    - qwen3-4b
+    livebench:
+    - qwen3-4b
+    swebench:
+    - qwen3-4b
+    livecodebench:
+    - qwen3-4b
+    chinese:
+    - qwen3-4b
+    multimodal: []
+  consumer_meta:
+    one_liner: Hugging Face 全站下载量破 1700 万的端侧之王！仅需 3G 显存，手机与老笔记本秒开离线跑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - HF 1700万下载
+    - 手机/8G显存
+    - 极速端侧
+    not_for:
+    - 超复杂长程规划
+    official_url: https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 4
+    params_active_b: 4
+    context_window_k: 256
+    api_pricing_usd_per_1m:
+      input: 0.01
+      output: 0.04
+    speed_tps: 270
+    ttft_sec: 0.09
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 3
+    ollama_cmd: ollama run qwen3:4b
+    vllm_cmd: vllm serve Qwen/Qwen3-4B-Instruct-2507
+    distilled_variants: []
+  hub_repos:
+    huggingface: Qwen/Qwen3-4B-Instruct-2507
+    modelscope: Qwen/Qwen3-4B-Instruct-2507
+  badges:
+  - HF 1700万下载
+  - 8G显存可跑
+  - 端侧之王
+- id: nanbeige-4.3-3b
+  name: 南北阁 Nanbeige 4.3 3B
+  provider: 南北阁
+  release_date: '2026-12-02'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - nanbeige/nanbeige-4.3-3b
+    aa:
+    - nanbeige-4.3-3b
+    arena:
+    - nanbeige-4.3-3b
+    livebench:
+    - nanbeige-4.3-3b
+    swebench:
+    - nanbeige-4.3-3b
+    livecodebench:
+    - nanbeige-4.3-3b
+    chinese:
+    - nanbeige-4.3-3b
+    multimodal: []
+  consumer_meta:
+    one_liner: 同时登顶魔搭社区热榜与 HF 趋势榜的 3B 国产超轻端侧黑马，手机/树莓派离线中文问答顺滑。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - HF+魔搭双热榜
+    - 手机端侧
+    - 中文离线
+    not_for:
+    - 复杂多文件开发
+    official_url: https://modelscope.cn/models/nanbeige/Nanbeige4.3-3B
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 3
+    params_active_b: 3
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.01
+      output: 0.03
+    speed_tps: 285
+    ttft_sec: 0.08
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 2.5
+    ollama_cmd: ollama run nanbeige4.3:3b
+    vllm_cmd: vllm serve Nanbeige/Nanbeige4.3-3B
+    distilled_variants: []
+  hub_repos:
+    huggingface: Nanbeige/Nanbeige4.3-3B
+    modelscope: nanbeige/Nanbeige4.3-3B
+  badges:
+  - HF·魔搭双热榜
+  - 8G显存可跑
+  - 3B黑马
+- id: google-cellgemma-e4b
+  name: Google CellGemma E4B
+  provider: Google
+  release_date: '2026-12-01'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - google/cellgemma-e4b
+    aa:
+    - cellgemma-e4b
+    arena:
+    - cellgemma-e4b
+    livebench:
+    - cellgemma-e4b
+    swebench:
+    - cellgemma-e4b
+    livecodebench:
+    - cellgemma-e4b
+    chinese:
+    - cellgemma-e4b
+    multimodal: []
+  consumer_meta:
+    one_liner: 同时登上 HF 与魔搭社区热门榜的 Google 4B 轻量化科学/端侧新模型，3G 显存极速运行。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - HF·魔搭双热榜
+    - 科研端侧
+    - 8G显存可跑
+    not_for:
+    - 中文网文
+    official_url: https://huggingface.co/google/cellgemma-e4b
+  dev_meta:
+    is_open_weights: true
+    license: Gemma License
+    params_total_b: 4
+    params_active_b: 4
+    context_window_k: 128
+    api_pricing_usd_per_1m:
+      input: 0.01
+      output: 0.04
+    speed_tps: 265
+    ttft_sec: 0.09
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 3
+    ollama_cmd: ollama run cellgemma:e4b
+    vllm_cmd: vllm serve google/cellgemma-e4b
+    distilled_variants: []
+  hub_repos:
+    huggingface: google/cellgemma-e4b
+    modelscope: google/cellgemma-e4b
+  badges:
+  - HF·魔搭双热榜
+  - Google开源
+  - 8G显存可跑
+- id: nvidia-nemotron-bolt-2gb
+  name: Nemotron 3.5 Bolt 2GB
+  provider: NVIDIA
+  release_date: '2026-12-03'
+  tier_column: edge_local
+  supports_multimodal: false
+  aliases:
+    openrouter:
+    - nvidia/nemotron-3.5-bolt
+    aa:
+    - nemotron-3.5-bolt
+    arena:
+    - nemotron-3.5-bolt
+    livebench:
+    - nemotron-3.5-bolt
+    swebench:
+    - nemotron-3.5-bolt
+    livecodebench:
+    - nemotron-3.5-bolt
+    chinese:
+    - nemotron-3.5-bolt
+    multimodal: []
+  consumer_meta:
+    one_liner: NVIDIA 登上 HF 趋势榜的 2GB 极致端侧闪电模型，任意核显笔记本/边缘设备均可 300+ TPS 狂飙。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 2GB极致端侧
+    - 300+TPS
+    - HF热榜
+    not_for:
+    - 重度中文写作
+    official_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB
+  dev_meta:
+    is_open_weights: true
+    license: NVIDIA Open Model
+    params_total_b: 2
+    params_active_b: 2
+    context_window_k: 64
+    api_pricing_usd_per_1m:
+      input: 0.01
+      output: 0.02
+    speed_tps: 320
+    ttft_sec: 0.06
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 2
+    ollama_cmd: ollama run nemotron-bolt:2b
+    vllm_cmd: vllm serve nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB
+    distilled_variants: []
+  hub_repos:
+    huggingface: nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB
+  badges:
+  - 2GB显存可跑
+  - HF热榜
+  - 300+TPS
+- id: thinkingmachines-inkling
+  name: Inkling
+  provider: Thinking Machines
+  release_date: '2026-07-15'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - thinkingmachines/inkling
+    commandcode:
+    - inkling
+  consumer_meta:
+    one_liner: Thinking Machines 首款开放权重旗舰，975B/41B MoE，文本/图像/音频原生混合推理，可调思考强度。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 开源权重门户
+    - 多模态推理
+    - 自主微调
+    not_for:
+    - 国内免代理直连
+    official_url: https://thinkingmachines.ai/inkling/
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 975
+    params_active_b: 41
+    context_window_k: 512
+    api_pricing_usd_per_1m:
+      input: 1.25
+      output: 5.0
+    speed_tps: 62
+    ttft_sec: 0.95
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    ollama_cmd: null
+    vllm_cmd: null
+    distilled_variants: []
+  hub_repos:
+    huggingface: thinkingmachines/Inkling
+  badges:
+  - 开源权重
+  - Apache 2.0
+  - 原生多模态
+  - 可调思考强度
+- id: thinkingmachines-inkling-small
+  name: Inkling Small
+  provider: Thinking Machines
+  release_date: '2026-07-30'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - thinkingmachines/inkling-small
+    commandcode:
+    - inkling-small
+  consumer_meta:
+    one_liner: Inkling 家族的高性价比尺寸，保留文本/图像/音频三模态与可调思考强度，定价只有旗舰的三分之一。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 开源权重门户
+    - 多模态理解
+    - 成本可控批量任务
+    not_for:
+    - 国内免代理直连
+    - 高难科研推理
+    official_url: https://thinkingmachines.ai/inkling/
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 512
+    api_pricing_usd_per_1m:
+      input: 0.45
+      output: 1.2
+    speed_tps: 88
+    ttft_sec: 0.62
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    ollama_cmd: null
+    vllm_cmd: null
+    distilled_variants: []
+  hub_repos:
+    huggingface: thinkingmachines/Inkling-Small
+  badges:
+  - 开源权重
+  - Apache 2.0
+  - 原生多模态
+- id: thinkingmachines-inkling-2-small
+  name: Inkling 2 Small
+  provider: Thinking Machines
+  release_date: '2026-11-05'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - thinkingmachines/inkling-2-small
+    commandcode:
+    - inkling-2-small
+  consumer_meta:
+    one_liner: Inkling 第二代最强者，594B/17B MoE，办公文档与知识工作接近人类专家水位，百万上下文 + 视觉推理。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 办公文档
+    - 报告分析
+    - 百万长文
+    - 看图识字
+    not_for:
+    - 国内免代理直连
+    official_url: https://thinkingmachines.ai/inkling/
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 594
+    params_active_b: 17
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.3
+      output: 1.0
+    speed_tps: 104
+    ttft_sec: 0.48
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    ollama_cmd: null
+    vllm_cmd: null
+    distilled_variants: []
+  hub_repos:
+    huggingface: thinkingmachines/Inkling-2-Small
+    modelscope: thinkingmachines/Inkling-2-Small
+  badges:
+  - 开源权重
+  - Apache 2.0
+  - 办公文档强
+  - 百万上下文
+  - 魔搭热榜
+- id: thinkingmachines-inkling-2-mini
+  name: Inkling 2 Mini
+  provider: Thinking Machines
+  release_date: '2026-11-20'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    openrouter:
+    - thinkingmachines/inkling-2-mini
+    commandcode:
+    - inkling-2-mini
+  consumer_meta:
+    one_liner: 26B 级开源循环 Transformer，笔记本可跑的 agentic coding 与知识工作小钢炮，$0.075/M 极低价。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 端侧轻量
+    - 开源权重门户
+    - Agent 长任务
+    not_for:
+    - 高难科研推理
+    official_url: https://thinkingmachines.ai/inkling/
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 26.4
+    params_active_b: 3.4
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.075
+      output: 0.3
+    speed_tps: 178
+    ttft_sec: 0.21
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 18
+    ollama_cmd: ollama run hf.co/thinkingmachines/Inkling-2-Mini-GGUF
+    vllm_cmd: vllm serve thinkingmachines/Inkling-2-Mini
+    distilled_variants: []
+  hub_repos:
+    huggingface: thinkingmachines/Inkling-2-Mini
+  badges:
+  - 开源权重
+  - Apache 2.0
+  - 24G显存可跑
+  - 百万上下文
