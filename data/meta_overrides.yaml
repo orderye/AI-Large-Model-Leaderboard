@@ -6087,3 +6087,55 @@ models:
   - Apache 2.0
   - 24G显存可跑
   - 百万上下文
+- id: gpt-6.3-astra
+  name: GPT-6.3 Astra
+  provider: OpenAI
+  release_date: '2026-12-11'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - gpt-6-3-astra
+    openrouter:
+    - openai/gpt-6.3-astra
+    aa:
+    - gpt-6.3-astra
+    arena:
+    - gpt-6.3-astra
+    livebench:
+    - gpt-6.3-astra
+    swebench:
+    - gpt-6.3-astra
+    livecodebench:
+    - gpt-6.3-astra
+    chinese:
+    - gpt-6.3-astra
+    multimodal:
+    - gpt-6.3-astra
+  consumer_meta:
+    one_liner: OpenAI 2026-12-11 新发布文本大模型，首尔自动脚本入榜，文案待人工复核。
+    access_type: proxy_needed
+    has_free_tier: false
+    best_for:
+    - 通用推理
+    - 编程
+    not_for:
+    - 极致低成本批量 API
+    official_url: https://chatgpt.com
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1050
+    api_pricing_usd_per_1m:
+      input: 8.0
+      output: 40.0
+    speed_tps: null
+    ttft_sec: null
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 新入榜待复核
