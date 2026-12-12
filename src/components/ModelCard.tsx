@@ -90,7 +90,7 @@ export function ModelCard({
           onSelectDetail(model);
         }
       }}
-      className={`group animate-card-in absolute right-3 left-3 cursor-pointer overflow-hidden rounded-xl border py-2 pr-3.5 pl-4 transition-[top,transform,opacity,border-color,box-shadow,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+      className={`group animate-card-in absolute right-3 left-3 cursor-pointer overflow-hidden rounded-2xl border py-2 pr-3.5 pl-4 transition-[top,transform,opacity,border-color,box-shadow,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
         isVramDimmed
           ? 'border-line-2 bg-surface-3/50 opacity-25 grayscale hover:opacity-65'
           : isAnchor
@@ -100,8 +100,8 @@ export function ModelCard({
               : isVramHighlighted
                 ? 'border-emerald-400/80 bg-emerald-50/60 shadow-sm shadow-emerald-500/10 ring-1 ring-emerald-400/30 dark:border-emerald-400/50 dark:bg-emerald-500/[0.1]'
                 : isHovered
-                  ? `bg-surface-card shadow-[0_6px_20px_rgba(15,23,42,0.09)] ${columnConfig.borderClass} dark:bg-surface-4 dark:shadow-[0_8px_24px_rgba(0,0,0,0.5)]`
-                  : 'border-line-1 bg-surface-card shadow-[0_1px_2px_rgba(15,23,42,0.04)] hover:-translate-y-px hover:border-stone-300 dark:hover:border-white/[0.16]'
+                  ? `bg-surface-card shadow-[0_6px_20px_rgba(74,64,44,0.09)] ${columnConfig.borderClass} dark:bg-surface-4 dark:shadow-[0_8px_24px_rgba(0,0,0,0.5)]`
+                  : 'border-line-1 bg-surface-card shadow-[0_1px_2px_rgba(74,64,44,0.04)] hover:-translate-y-px hover:border-line-1 dark:hover:border-white/[0.16]'
       }`}
     >
       {/* 左侧阵营细色条 */}

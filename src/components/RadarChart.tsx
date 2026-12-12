@@ -133,7 +133,7 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
                     cx={p.x}
                     cy={p.y}
                     r={rawVal === null ? 2.5 : 3.5}
-                    fill={rawVal === null ? '#64748b' : s.dotColor}
+                    fill={rawVal === null ? '#716854' : s.dotColor}
                     className="stroke-white dark:stroke-slate-900"
                     strokeWidth={1.3}
                   />

@@ -95,7 +95,7 @@ export function ModelDetailModal({
       <div
         ref={panelRef}
         tabIndex={-1}
-        className="animate-dialog-in max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-line-1 bg-surface-1 shadow-2xl outline-none"
+        className="animate-dialog-in max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-2xl outline-none"
         onClick={(e) => e.stopPropagation()}
       >
         {/* 头部 */}
@@ -176,7 +176,7 @@ export function ModelDetailModal({
             </div>
           </div>
 
-          <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 text-xs shadow-2xs dark:border-slate-700/80 dark:bg-slate-900">
+          <div className="inline-flex rounded-lg border border-slate-200 bg-surface-card p-0.5 text-xs shadow-2xs dark:border-slate-700/80 dark:bg-slate-900">
             <button
               type="button"
               onClick={() => setTab('consumer')}
@@ -270,7 +270,7 @@ export function ModelDetailModal({
                       (item) => (
                         <span
                           key={item}
-                          className="rounded-md border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300"
+                          className="rounded-md border border-slate-200 bg-surface-card px-2 py-1 text-xs text-slate-600 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300"
                         >
                           {item}
                         </span>
@@ -327,7 +327,7 @@ export function ModelDetailModal({
                         href={model.hub_resources.modelscope.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1 rounded-md border border-violet-300 bg-white px-2.5 py-1 font-medium text-violet-800 transition hover:bg-violet-100 dark:border-violet-500/40 dark:bg-violet-500/15 dark:text-violet-200 dark:hover:bg-violet-500/25"
+                        className="inline-flex items-center gap-1 rounded-md border border-violet-300 bg-surface-card px-2.5 py-1 font-medium text-violet-800 transition hover:bg-violet-100 dark:border-violet-500/40 dark:bg-violet-500/15 dark:text-violet-200 dark:hover:bg-violet-500/25"
                       >
                         <span>🔮 魔搭社区 (国内直连)</span>
                         <span className="font-mono text-[10px] text-violet-700/80 dark:text-violet-300/80">
@@ -351,11 +351,11 @@ export function ModelDetailModal({
                       {
                         label: model.name,
                         scores: model.scores.sub_scores,
-                        stroke: isDark ? '#22d3ee' : '#0284c7',
+                        stroke: isDark ? '#b7c47e' : '#55662a',
                         fill: isDark
-                          ? 'rgba(34, 211, 238, 0.22)'
-                          : 'rgba(2, 132, 199, 0.16)',
-                        dotColor: isDark ? '#67e8f9' : '#0284c7',
+                          ? 'rgba(183, 196, 126, 0.22)'
+                          : 'rgba(85, 102, 42, 0.16)',
+                        dotColor: isDark ? '#cdd9a3' : '#55662a',
                       },
                     ]}
                   />
@@ -564,7 +564,7 @@ export function ModelDetailModal({
                           </strong>
                         </span>
                       </div>
-                      <div className="flex items-center justify-between gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[10px] text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
+                      <div className="flex items-center justify-between gap-1.5 rounded-lg border border-slate-200 bg-surface-card px-2.5 py-1.5 font-mono text-[10px] text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
                         <code className="truncate">
                           {model.hub_resources.huggingface.download_cmd}
                         </code>
@@ -630,7 +630,7 @@ export function ModelDetailModal({
                           </strong>
                         </span>
                       </div>
-                      <div className="flex items-center justify-between gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[10px] text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
+                      <div className="flex items-center justify-between gap-1.5 rounded-lg border border-slate-200 bg-surface-card px-2.5 py-1.5 font-mono text-[10px] text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
                         <code className="truncate">
                           {model.hub_resources.modelscope.download_cmd}
                         </code>
@@ -678,7 +678,7 @@ export function ModelDetailModal({
                   </div>
 
                   {model.local_deploy.ollama_cmd && (
-                    <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 font-mono text-xs text-slate-800 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-200">
+                    <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-surface-card px-3 py-2 font-mono text-xs text-slate-800 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-200">
                       <code className="truncate">{model.local_deploy.ollama_cmd}</code>
                       <button
                         type="button"
@@ -703,7 +703,7 @@ export function ModelDetailModal({
                   )}
 
                   {model.local_deploy.vllm_cmd && (
-                    <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 font-mono text-xs text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
+                    <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-surface-card px-3 py-2 font-mono text-xs text-slate-700 dark:border-transparent dark:bg-slate-950/90 dark:text-slate-300">
                       <code className="truncate">{model.local_deploy.vllm_cmd}</code>
                       <button
                         type="button"
@@ -736,7 +736,7 @@ export function ModelDetailModal({
                         {model.local_deploy.distilled_variants.map((v) => (
                           <div
                             key={v.name}
-                            className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs dark:border-slate-800 dark:bg-slate-950/80"
+                            className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-surface-card px-3 py-1.5 text-xs dark:border-slate-800 dark:bg-slate-950/80"
                           >
                             <div className="min-w-0">
                               <span className="font-semibold text-emerald-800 dark:text-emerald-200">
@@ -787,7 +787,7 @@ export function ModelDetailModal({
               className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
                 isAnchor
                   ? 'border-amber-400 bg-amber-100 text-amber-800 dark:border-amber-400/60 dark:bg-amber-500/20 dark:text-amber-200'
-                  : 'border-slate-200 bg-white text-slate-700 hover:border-amber-400 hover:text-amber-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-amber-500/50 dark:hover:text-amber-200'
+                  : 'border-slate-200 bg-surface-card text-slate-700 hover:border-amber-400 hover:text-amber-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-amber-500/50 dark:hover:text-amber-200'
               }`}
             >
               <Crosshair className="h-3.5 w-3.5" />
@@ -800,7 +800,7 @@ export function ModelDetailModal({
               className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
                 isPkSelected
                   ? 'border-cyan-500 bg-cyan-50 text-cyan-800 dark:border-cyan-400/60 dark:bg-cyan-500/20 dark:text-cyan-200'
-                  : 'border-slate-200 bg-white text-slate-700 hover:border-cyan-500 hover:text-cyan-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-cyan-500/50 dark:hover:text-cyan-200'
+                  : 'border-slate-200 bg-surface-card text-slate-700 hover:border-cyan-500 hover:text-cyan-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-cyan-500/50 dark:hover:text-cyan-200'
               }`}
             >
               <Swords className="h-3.5 w-3.5" />

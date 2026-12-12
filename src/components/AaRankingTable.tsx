@@ -223,7 +223,7 @@ export function AaRankingTable({
 
   return (
     <main className="mx-auto max-w-[1440px] px-4 py-4 pb-28 sm:px-6">
-      <div className="overflow-x-auto rounded-2xl border border-line-1 bg-surface-1 shadow-[0_6px_24px_rgba(15,23,42,0.05)] transition-colors dark:shadow-[0_14px_44px_rgba(0,0,0,0.5)]">
+      <div className="overflow-x-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-[0_6px_24px_rgba(74,64,44,0.05)] transition-colors dark:shadow-[0_14px_44px_rgba(0,0,0,0.5)]">
         <div
           ref={exportRef}
           className="min-w-[1060px] bg-surface-1 text-ink-1"
@@ -264,8 +264,8 @@ export function AaRankingTable({
                 onClick={() => setColumnFilter('all')}
                 className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
                   columnFilter === 'all'
-                    ? 'bg-slate-900 text-white shadow-2xs dark:bg-white dark:text-slate-950'
-                    : 'border border-stone-200 bg-white text-slate-600 hover:bg-stone-100 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300 dark:hover:bg-white/[0.08]'
+                    ? 'bg-ink-1 text-surface-1 shadow-2xs'
+                    : 'border border-stone-200 bg-surface-card text-slate-600 hover:bg-stone-100 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300 dark:hover:bg-white/[0.08]'
                 }`}
               >
                 全部 ({scopedModels.length})
@@ -284,7 +284,7 @@ export function AaRankingTable({
                     className={`rounded-full border px-3 py-1 text-xs font-semibold transition ${
                       active
                         ? col.badgeClass
-                        : 'border-stone-200 bg-white text-slate-600 hover:bg-stone-100 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-400 dark:hover:text-slate-200'
+                        : 'border-stone-200 bg-surface-card text-slate-600 hover:bg-stone-100 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-400 dark:hover:text-slate-200'
                     }`}
                   >
                     {col.label} ({count})
@@ -310,7 +310,7 @@ export function AaRankingTable({
                   <div
                     key={model.id}
                     onClick={() => onSelectDetail(model)}
-                    className={`animate-card-in group cursor-pointer rounded-xl border p-3.5 shadow-[0_1px_3px_rgba(15,23,42,0.04)] transition hover:-translate-y-0.5 hover:shadow-md dark:shadow-none ${st.ring}`}
+                    className={`animate-card-in group cursor-pointer rounded-2xl border p-3.5 shadow-[0_1px_3px_rgba(74,64,44,0.04)] transition hover:-translate-y-0.5 hover:shadow-md dark:shadow-none ${st.ring}`}
                     style={{ animationDelay: `${i * 70}ms` }}
                   >
                     <div className="flex items-center justify-between gap-2">

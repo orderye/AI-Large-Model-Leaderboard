@@ -9,43 +9,49 @@
    border-line-1 等语义类，不再各自硬编码十六进制色值。
    ------------------------------------------------------------------ */
 :root {
-  --page-bg: #f5f5f1;
-  --surface-1: #ffffff;   /* 画布 */
-  --surface-card: #ffffff;/* 卡片（暗色下略高于画布，保持层次） */
-  --surface-2: #f8f8f4;   /* 列头、信息带、输入底色 */
-  --surface-3: #f0f0eb;   /* 刻度尺、弱化区块 */
-  --surface-4: #e7e7e0;   /* 悬停、进度条槽 */
-  --line-1: rgba(28, 25, 23, 0.11);
-  --line-2: rgba(28, 25, 23, 0.06);
-  --ink-1: #12161d;
-  --ink-2: #4a5361;
-  --ink-3: #6b7280;
-  --accent: #4f46e5;
-  --accent-soft: rgba(79, 70, 229, 0.1);
-  --page-glow: rgba(99, 102, 241, 0.045);
-  --scroll-track: rgba(226, 232, 240, 0.55);
-  --scroll-thumb: rgba(148, 163, 184, 0.65);
-  --scroll-thumb-hover: rgba(100, 116, 139, 0.9);
+  /* 首尔空间风格：浅米纸底 + 近白暖卡 + 橄榄绿/铁锈红克制点缀 */
+  --page-bg: #f3efe4;
+  --surface-1: #fffdf7;   /* 画布 */
+  --surface-card: #fffdf7;/* 卡片 */
+  --surface-2: #faf6ea;   /* 列头、信息带、输入底色 */
+  --surface-3: #f1ebdb;   /* 刻度尺、弱化区块 */
+  --surface-4: #e6ddc8;   /* 悬停、进度条槽 */
+  --line-1: rgba(74, 64, 44, 0.16);
+  --line-2: rgba(74, 64, 44, 0.09);
+  --ink-1: #29241a;
+  --ink-2: #554e3d;
+  --ink-3: #716854;
+  --accent: #55662a;      /* 橄榄绿 */
+  --accent-soft: rgba(95, 111, 46, 0.12);
+  --rust: #a84a26;        /* 铁锈红：名次/警示/第二点缀 */
+  --rust-soft: rgba(168, 74, 38, 0.11);
+  --page-glow: rgba(150, 138, 92, 0.05);
+  --scroll-track: rgba(230, 221, 200, 0.55);
+  --scroll-thumb: rgba(150, 138, 105, 0.65);
+  --scroll-thumb-hover: rgba(113, 104, 84, 0.9);
 }
 
 .dark {
-  --page-bg: #070910;
-  --surface-1: #0c0f16;
-  --surface-card: #11141d;
-  --surface-2: #10131b;
-  --surface-3: #090b11;
-  --surface-4: #171b25;
-  --line-1: rgba(255, 255, 255, 0.09);
-  --line-2: rgba(255, 255, 255, 0.055);
-  --ink-1: #e9ecf3;
-  --ink-2: #a8b1c0;
-  --ink-3: #77808f;
-  --accent: #a5b4fc;
-  --accent-soft: rgba(129, 140, 248, 0.16);
-  --page-glow: rgba(99, 102, 241, 0.08);
-  --scroll-track: rgba(15, 23, 42, 0.45);
-  --scroll-thumb: rgba(71, 85, 105, 0.55);
-  --scroll-thumb-hover: rgba(100, 116, 139, 0.85);
+  /* 暖炭橄榄暗底，不再是冷藏蓝黑 */
+  --page-bg: #161a11;
+  --surface-1: #1d2116;
+  --surface-card: #232819;
+  --surface-2: #20251a;
+  --surface-3: #181c12;
+  --surface-4: #2c3222;
+  --line-1: rgba(240, 234, 214, 0.11);
+  --line-2: rgba(240, 234, 214, 0.065);
+  --ink-1: #f0ead6;
+  --ink-2: #cbc3ab;
+  --ink-3: #a29a81;
+  --accent: #b7c47e;
+  --accent-soft: rgba(183, 196, 126, 0.16);
+  --rust: #e08a63;
+  --rust-soft: rgba(224, 138, 99, 0.16);
+  --page-glow: rgba(150, 165, 95, 0.06);
+  --scroll-track: rgba(32, 37, 26, 0.5);
+  --scroll-thumb: rgba(113, 120, 92, 0.55);
+  --scroll-thumb-hover: rgba(150, 158, 120, 0.85);
 }
 
 @theme inline {
@@ -61,6 +67,32 @@
   --color-ink-3: var(--ink-3);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
+  --color-rust: var(--rust);
+  --color-rust-soft: var(--rust-soft);
+}
+
+/* 色板重映射：组件里的 slate/indigo/cyan/amber 等色族类统一落到
+   暖灰/橄榄/鼠尾草/赭石铁锈，保持原明度阶梯与语义区分 */
+@theme {
+  /* slate */ --color-slate-50:#f7f6f5; --color-slate-100:#efeeec; --color-slate-200:#e0deda; --color-slate-300:#cdc9be; --color-slate-400:#b4ab97; --color-slate-500:#9b9075; --color-slate-600:#84795f; --color-slate-700:#6c634e; --color-slate-800:#544d3d; --color-slate-900:#3e392d; --color-slate-950:#2b271f;
+  /* stone */ --color-stone-50:#f7f6f5; --color-stone-100:#efeeec; --color-stone-200:#dfdeda; --color-stone-300:#cdc8bf; --color-stone-400:#b3aa98; --color-stone-500:#9a8e77; --color-stone-600:#827760; --color-stone-700:#6b624f; --color-stone-800:#544c3e; --color-stone-900:#3e382e; --color-stone-950:#2b271f;
+  /* indigo */ --color-indigo-50:#f7f8f4; --color-indigo-100:#eff0ea; --color-indigo-200:#e0e3d6; --color-indigo-300:#ced5b6; --color-indigo-400:#b6c487; --color-indigo-500:#9eb160; --color-indigo-600:#86984b; --color-indigo-700:#6e7d3d; --color-indigo-800:#566130; --color-indigo-900:#3f4823; --color-indigo-950:#2c3218;
+  /* violet */ --color-violet-50:#f7f8f5; --color-violet-100:#eff0ea; --color-violet-200:#e0e2d7; --color-violet-300:#cfd3b8; --color-violet-400:#b8c18b; --color-violet-500:#a0ac65; --color-violet-600:#88944f; --color-violet-700:#707941; --color-violet-800:#575e33; --color-violet-900:#404625; --color-violet-950:#2c301a;
+  /* purple */ --color-purple-50:#f7f8f5; --color-purple-100:#eff0ea; --color-purple-200:#e1e2d7; --color-purple-300:#d0d3b8; --color-purple-400:#b9c18b; --color-purple-500:#a3ac65; --color-purple-600:#8a944f; --color-purple-700:#727941; --color-purple-800:#595e33; --color-purple-900:#414625; --color-purple-950:#2d301a;
+  /* emerald */ --color-emerald-50:#f7f8f4; --color-emerald-100:#eef1ea; --color-emerald-200:#dee3d6; --color-emerald-300:#cad6b5; --color-emerald-400:#aec686; --color-emerald-500:#94b35e; --color-emerald-600:#7c9a49; --color-emerald-700:#667f3c; --color-emerald-800:#50632f; --color-emerald-900:#3b4922; --color-emerald-950:#293218;
+  /* green */ --color-green-50:#f6f8f4; --color-green-100:#eef0ea; --color-green-200:#dee3d6; --color-green-300:#c9d5b6; --color-green-400:#acc487; --color-green-500:#90b160; --color-green-600:#79984b; --color-green-700:#637d3d; --color-green-800:#4e6130; --color-green-900:#394823; --color-green-950:#273218;
+  /* lime */ --color-lime-50:#f7f8f4; --color-lime-100:#eef1e9; --color-lime-200:#dfe4d5; --color-lime-300:#cbd7b4; --color-lime-400:#b1c884; --color-lime-500:#97b55b; --color-lime-600:#809d46; --color-lime-700:#69803a; --color-lime-800:#52642d; --color-lime-900:#3c4a21; --color-lime-950:#2a3317;
+  /* teal */ --color-teal-50:#f5f7f5; --color-teal-100:#ebf0ea; --color-teal-200:#d9e2d7; --color-teal-300:#bdd2b9; --color-teal-400:#95bf8d; --color-teal-500:#72aa67; --color-teal-600:#5c9152; --color-teal-700:#4c7743; --color-teal-800:#3b5d34; --color-teal-900:#2c4527; --color-teal-950:#1e2f1b;
+  /* sky */ --color-sky-50:#f5f7f5; --color-sky-100:#ebf0eb; --color-sky-200:#d8e1d9; --color-sky-300:#bbd1be; --color-sky-400:#90bb96; --color-sky-500:#6ca574; --color-sky-600:#568d5e; --color-sky-700:#47734d; --color-sky-800:#375a3c; --color-sky-900:#29422c; --color-sky-950:#1c2e1e;
+  /* cyan */ --color-cyan-50:#f5f7f6; --color-cyan-100:#ebf0ec; --color-cyan-200:#d8e1db; --color-cyan-300:#bad2c2; --color-cyan-400:#8fbd9e; --color-cyan-500:#6aa77e; --color-cyan-600:#548f68; --color-cyan-700:#457555; --color-cyan-800:#365c42; --color-cyan-900:#284331; --color-cyan-950:#1b2f22;
+  /* blue */ --color-blue-50:#f5f7f5; --color-blue-100:#ebf0eb; --color-blue-200:#d8e1d8; --color-blue-300:#bbd1bb; --color-blue-400:#90bb90; --color-blue-500:#6ca56c; --color-blue-600:#568d56; --color-blue-700:#477347; --color-blue-800:#375a37; --color-blue-900:#294229; --color-blue-950:#1c2e1c;
+  /* amber */ --color-amber-50:#f9f7f3; --color-amber-100:#f3eee7; --color-amber-200:#e8dfd1; --color-amber-300:#e2cba9; --color-amber-400:#ddb16e; --color-amber-500:#d2973f; --color-amber-600:#b8802b; --color-amber-700:#976923; --color-amber-800:#76521c; --color-amber-900:#573c14; --color-amber-950:#3c2a0e;
+  /* yellow */ --color-yellow-50:#f9f7f3; --color-yellow-100:#f3f0e7; --color-yellow-200:#e8e1d1; --color-yellow-300:#e1d1aa; --color-yellow-400:#dbbb70; --color-yellow-500:#d0a541; --color-yellow-600:#b68d2d; --color-yellow-700:#957325; --color-yellow-800:#745a1d; --color-yellow-900:#564215; --color-yellow-950:#3b2e0f;
+  /* orange */ --color-orange-50:#f9f5f3; --color-orange-100:#f3ebe7; --color-orange-200:#e8d9d1; --color-orange-300:#e2bca9; --color-orange-400:#dd936e; --color-orange-500:#d2703f; --color-orange-600:#b85a2b; --color-orange-700:#974a23; --color-orange-800:#763a1c; --color-orange-900:#572a14; --color-orange-950:#3c1d0e;
+  /* rose */ --color-rose-50:#f9f4f3; --color-rose-100:#f2eae8; --color-rose-200:#e7d6d2; --color-rose-300:#deb7ad; --color-rose-400:#d68976; --color-rose-500:#c86248; --color-rose-600:#af4d34; --color-rose-700:#8f3f2b; --color-rose-800:#703121; --color-rose-900:#522419; --color-rose-950:#391911;
+  /* red */ --color-red-50:#f9f4f3; --color-red-100:#f3e9e8; --color-red-200:#e7d6d2; --color-red-300:#dfb4ac; --color-red-400:#d88474; --color-red-500:#cb5c46; --color-red-600:#b14732; --color-red-700:#913a29; --color-red-800:#712e20; --color-red-900:#542218; --color-red-950:#3a1710;
+  /* pink */ --color-pink-50:#f8f5f4; --color-pink-100:#f2ebe9; --color-pink-200:#e5d8d4; --color-pink-300:#dbbab1; --color-pink-400:#cf907d; --color-pink-500:#bf6b52; --color-pink-600:#a6563d; --color-pink-700:#884632; --color-pink-800:#6a3727; --color-pink-900:#4e281d; --color-pink-950:#361c14;
+  /* fuchsia */ --color-fuchsia-50:#f8f5f4; --color-fuchsia-100:#f1ebe9; --color-fuchsia-200:#e4d9d5; --color-fuchsia-300:#d8bdb3; --color-fuchsia-400:#c99582; --color-fuchsia-500:#b87259; --color-fuchsia-600:#9f5c44; --color-fuchsia-700:#824c38; --color-fuchsia-800:#663b2c; --color-fuchsia-900:#4b2c20; --color-fuchsia-950:#341e16;
 }
 
 @layer base {
