@@ -1,4 +1,6 @@
-发现 **2** 个近 14 天新上线但尚未加入 `meta_overrides.yaml` 的旗舰厂模型：
+发现 **4** 个近 14 天新上线但尚未加入 `meta_overrides.yaml` 的旗舰厂模型：
 
+- `openai/gpt-6.3-astra:batch` (OpenAI: GPT-6.3 Astra (batch)) — 上线日期: 2026-12-11
+- `openai/gpt-6.3-astra` (OpenAI: GPT-6.3 Astra) — 上线日期: 2026-12-11
 - `google/gemini-nano-banana-3` (Google: Nano Banana 3) — 上线日期: 2026-12-08
 - `qwen/qwen4-35b-a3b:tee` (Qwen: Qwen4 35B A3B (TEE)) — 上线日期: 2026-12-04
