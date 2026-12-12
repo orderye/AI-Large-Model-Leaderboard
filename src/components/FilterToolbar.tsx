@@ -33,7 +33,7 @@ export function FilterToolbar({
     <div className="flex flex-wrap items-center gap-1.5">
       {/* 仅极客版保留「我的显卡能跑谁」显存高亮选择器 */}
       {mode === 'dev' && (
-        <div className="flex h-8 items-center gap-1.5 rounded-lg border border-emerald-500/25 bg-emerald-50/70 px-2 dark:border-emerald-400/20 dark:bg-emerald-500/10">
+        <div className="flex h-8 items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-50/70 px-2 dark:border-emerald-400/20 dark:bg-emerald-500/10">
           <Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
           <label
             htmlFor="vram-selector"
@@ -49,7 +49,7 @@ export function FilterToolbar({
                 e.target.value === '' ? null : Number(e.target.value)
               )
             }
-            className="rounded-md bg-surface-1 px-1.5 py-0.5 text-[11px] font-medium text-ink-1 outline-none ring-1 ring-emerald-500/30 focus:ring-emerald-500 dark:ring-emerald-400/30"
+            className="rounded-full bg-surface-1 px-2 py-0.5 text-[11px] font-medium text-ink-1 outline-none ring-1 ring-emerald-500/30 focus:ring-emerald-500 dark:ring-emerald-400/30"
           >
             {VRAM_PRESETS.map((p) => (
               <option
@@ -61,7 +61,7 @@ export function FilterToolbar({
             ))}
           </select>
           {selectedVramGb !== null && (
-            <span className="rounded bg-emerald-600/15 px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums text-emerald-700 dark:bg-emerald-400/20 dark:text-emerald-300">
+            <span className="rounded-full bg-emerald-600/15 px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums text-emerald-700 dark:bg-emerald-400/20 dark:text-emerald-300">
               {vramMatchedCount} 可跑
             </span>
           )}
@@ -76,7 +76,7 @@ export function FilterToolbar({
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="搜索模型或厂商"
           aria-label="搜索模型、厂商或标签"
-          className="h-8 w-full min-w-0 flex-1 rounded-lg border border-line-1 bg-surface-3 py-1 pr-7 pl-8 text-xs text-ink-1 placeholder:text-ink-3/80 outline-none transition-[width,border-color] duration-200 focus:border-indigo-500 focus:bg-surface-1 sm:w-44 sm:flex-none sm:focus:w-56 dark:focus:border-indigo-400/60 [&::-webkit-search-cancel-button]:appearance-none"
+          className="h-8 w-full min-w-0 flex-1 rounded-full border border-line-1 bg-surface-3 py-1 pr-7 pl-8 text-xs text-ink-1 placeholder:text-ink-3/80 outline-none transition-[width,border-color] duration-200 focus:border-indigo-500 focus:bg-surface-1 sm:w-44 sm:flex-none sm:focus:w-56 dark:focus:border-indigo-400/60 [&::-webkit-search-cancel-button]:appearance-none"
         />
         {searchQuery && (
           <button
@@ -94,7 +94,7 @@ export function FilterToolbar({
         type="button"
         onClick={() => onShowArchivedChange(!showArchived)}
         aria-pressed={showArchived}
-        className={`pressable inline-flex h-8 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-medium ${
+        className={`pressable inline-flex h-8 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium ${
           showArchived
             ? 'border-amber-400/60 bg-amber-50 text-amber-800 dark:border-amber-400/35 dark:bg-amber-500/15 dark:text-amber-200'
             : 'border-line-1 bg-surface-3 text-ink-2 hover:text-ink-1 dark:hover:bg-white/[0.07]'
@@ -116,7 +116,7 @@ export function FilterToolbar({
         )}
       </button>
 
-      <span className="inline-flex h-8 items-center rounded-lg bg-surface-3 px-2.5 font-mono text-[11px] font-semibold tabular-nums text-ink-3">
+      <span className="inline-flex h-8 items-center rounded-full bg-surface-3 px-3 font-mono text-[11px] font-semibold tabular-nums text-ink-3">
         {showArchived ? `${visibleCount}/${totalCount}` : `${visibleCount} 在榜`}
       </span>
     </div>

@@ -32,7 +32,7 @@ export function MethodologyModal({
       <div
         ref={panelRef}
         tabIndex={-1}
-        className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-line-1 bg-surface-1 shadow-2xl outline-none"
+        className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-2xl outline-none"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="sticky top-0 flex items-center justify-between border-b border-line-1 bg-surface-1/95 px-6 py-4 backdrop-blur-md">

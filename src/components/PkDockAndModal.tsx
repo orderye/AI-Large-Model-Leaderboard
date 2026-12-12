@@ -175,7 +175,7 @@ export function PkDockAndModal({
           <div
             ref={panelRef}
             tabIndex={-1}
-            className="animate-dialog-in max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-line-1 bg-surface-1 shadow-2xl outline-none"
+            className="animate-dialog-in max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-2xl outline-none"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
@@ -214,20 +214,20 @@ export function PkDockAndModal({
                       {
                         label: modelA.name,
                         scores: modelA.scores.sub_scores,
-                        stroke: isDark ? '#22d3ee' : '#0284c7',
+                        stroke: isDark ? '#b7c47e' : '#55662a',
                         fill: isDark
-                          ? 'rgba(34, 211, 238, 0.22)'
-                          : 'rgba(2, 132, 199, 0.16)',
-                        dotColor: isDark ? '#22d3ee' : '#0284c7',
+                          ? 'rgba(183, 196, 126, 0.22)'
+                          : 'rgba(85, 102, 42, 0.16)',
+                        dotColor: isDark ? '#b7c47e' : '#55662a',
                       },
                       {
                         label: modelB.name,
                         scores: modelB.scores.sub_scores,
-                        stroke: isDark ? '#fbbf24' : '#d97706',
+                        stroke: isDark ? '#e08a63' : '#a84a26',
                         fill: isDark
-                          ? 'rgba(251, 191, 36, 0.20)'
-                          : 'rgba(217, 119, 6, 0.16)',
-                        dotColor: isDark ? '#fbbf24' : '#d97706',
+                          ? 'rgba(224, 138, 99, 0.20)'
+                          : 'rgba(168, 74, 38, 0.16)',
+                        dotColor: isDark ? '#e08a63' : '#a84a26',
                       },
                     ]}
                   />

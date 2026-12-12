@@ -78,7 +78,7 @@ export function HeaderBar({
     <header
       className={`sticky top-0 z-30 border-b border-line-1 bg-surface-2/95 supports-[backdrop-filter]:bg-surface-2/90 backdrop-blur-xl transition-shadow duration-300 ${
         scrolled
-          ? 'shadow-[0_10px_28px_-20px_rgba(15,23,42,0.45)] dark:shadow-[0_12px_30px_-18px_rgba(0,0,0,0.9)]'
+          ? 'shadow-[0_10px_28px_-20px_rgba(74,64,44,0.45)] dark:shadow-[0_12px_30px_-18px_rgba(0,0,0,0.9)]'
           : 'shadow-none'
       }`}
     >
@@ -92,7 +92,7 @@ export function HeaderBar({
                 <h1 className="text-[16px] font-extrabold tracking-tight text-ink-1">
                   AI 大模型天梯榜
                 </h1>
-                <span className="rounded bg-surface-4 px-1.5 py-0.5 font-mono text-[10px] font-bold text-ink-2">
+                <span className="rounded-full bg-rust-soft px-2 py-0.5 font-mono text-[10px] font-bold text-rust">
                   2026
                 </span>
               </div>
@@ -108,7 +108,7 @@ export function HeaderBar({
           {/* 中央：主导航视图切换（四列天梯 / AA 综合榜 / 美国榜 / 中国榜） */}
           <nav
             aria-label="主榜单视图"
-            className="no-scrollbar order-3 inline-flex max-w-full flex-nowrap items-center gap-0.5 overflow-x-auto rounded-xl border border-line-1 bg-surface-3 p-1 sm:order-2"
+            className="no-scrollbar order-3 inline-flex max-w-full flex-nowrap items-center gap-0.5 overflow-x-auto rounded-full border border-line-1 bg-surface-3 p-1 sm:order-2"
           >
             {VIEW_TABS.map((tab) => {
               const active = viewLayout === tab.key;
@@ -118,7 +118,7 @@ export function HeaderBar({
                   type="button"
                   onClick={() => onViewLayoutChange(tab.key)}
                   aria-current={active ? 'page' : undefined}
-                  className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold ${
+                  className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ${
                     active
                       ? 'bg-surface-1 text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-white/12 dark:text-white dark:ring-white/10'
                       : 'text-ink-3 hover:text-ink-1 dark:hover:text-white'
@@ -134,7 +134,7 @@ export function HeaderBar({
           {/* 右侧：大众/极客切换 + 主题切换 + 公式 + 导出 */}
           <div className="order-2 flex items-center gap-2 sm:order-3">
             <div
-              className="inline-flex items-center rounded-lg border border-line-1 bg-surface-3 p-0.5"
+              className="inline-flex items-center rounded-full border border-line-1 bg-surface-3 p-0.5"
               role="tablist"
               aria-label="视角模式切换"
             >
@@ -144,7 +144,7 @@ export function HeaderBar({
                 aria-selected={mode === 'consumer'}
                 title="选型版：面向大众的综合战力视角"
                 onClick={() => onModeChange('consumer')}
-                className={`pressable inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold ${
+                className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'consumer'
                     ? 'bg-surface-1 text-emerald-700 shadow-2xs ring-1 ring-emerald-500/25 dark:bg-emerald-500/20 dark:text-emerald-300 dark:ring-emerald-400/30'
                     : 'text-ink-3 hover:text-ink-1'
@@ -159,7 +159,7 @@ export function HeaderBar({
                 aria-selected={mode === 'dev'}
                 title="极客版：面向开发者的工程视角"
                 onClick={() => onModeChange('dev')}
-                className={`pressable inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold ${
+                className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'dev'
                     ? 'bg-surface-1 text-sky-700 shadow-2xs ring-1 ring-sky-500/25 dark:bg-sky-500/20 dark:text-sky-300 dark:ring-sky-400/30'
                     : 'text-ink-3 hover:text-ink-1'
@@ -175,7 +175,7 @@ export function HeaderBar({
               onClick={onToggleTheme}
               aria-label={theme === 'dark' ? '切换为日间模式' : '切换为夜间模式'}
               title={theme === 'dark' ? '切换为日间模式' : '切换为夜间模式'}
-              className="pressable inline-flex h-8 w-8 items-center justify-center rounded-lg border border-line-1 bg-surface-1 text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
+              className="pressable inline-flex h-8 w-8 items-center justify-center rounded-full border border-line-1 bg-surface-1 text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
             >
               {theme === 'dark' ? (
                 <Sun className="h-3.5 w-3.5 text-amber-400" />
@@ -187,7 +187,7 @@ export function HeaderBar({
             <button
               type="button"
               onClick={onOpenMethodology}
-              className="pressable inline-flex h-8 items-center gap-1.5 rounded-lg border border-line-1 bg-surface-1 px-2.5 text-xs font-medium text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
+              className="pressable inline-flex h-8 items-center gap-1.5 rounded-full border border-line-1 bg-surface-1 px-3 text-xs font-medium text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
             >
               <BookOpen className="h-3.5 w-3.5 opacity-75" />
               <span className="hidden lg:inline">算法</span>
@@ -197,7 +197,7 @@ export function HeaderBar({
               type="button"
               onClick={onExportImage}
               disabled={isExporting}
-              className="pressable inline-flex h-8 items-center gap-1.5 rounded-lg bg-slate-900 px-3 text-xs font-semibold text-white shadow-xs hover:bg-slate-800 disabled:cursor-wait disabled:opacity-60 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
+              className="pressable inline-flex h-8 items-center gap-1.5 rounded-full bg-ink-1 px-3.5 text-xs font-semibold text-surface-1 shadow-xs hover:opacity-85 disabled:cursor-wait disabled:opacity-60"
             >
               {isExporting ? (
                 <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -230,7 +230,7 @@ export function HeaderBar({
                         aria-pressed={active}
                         className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap ${
                           active
-                            ? 'bg-slate-900 text-white shadow-2xs dark:bg-white dark:text-slate-950'
+                            ? 'bg-ink-1 text-surface-1 shadow-2xs'
                             : 'text-ink-2 hover:bg-surface-3 hover:text-ink-1'
                         }`}
                       >

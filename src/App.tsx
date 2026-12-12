@@ -7,6 +7,7 @@ import { HeaderBar } from './components/HeaderBar';
 import { LadderBoard } from './components/LadderBoard';
 import { MethodologyModal } from './components/MethodologyModal';
 import { ModelDetailModal } from './components/ModelDetailModal';
+import { OverviewBar } from './components/OverviewBar';
 import { ToastHost } from './components/ToastHost';
 import { PkDockAndModal } from './components/PkDockAndModal';
 import { useModelsData } from './hooks/useModelsData';
@@ -83,6 +84,21 @@ export default function App() {
     }).length;
   }, [filteredModels, selectedVramGb]);
 
+  // 顶部概览榜首：按当前视角综合分取在册第一（动态数据，不写死）
+  const topModel = useMemo(() => {
+    let best: LLMModel | null = null;
+    let bestScore = -Infinity;
+    for (const m of allModels) {
+      if (m.is_archived) continue;
+      const score = getActiveScore(m, 'overall', mode);
+      if (score !== null && score > bestScore) {
+        best = m;
+        bestScore = score;
+      }
+    }
+    return best ? { model: best, score: bestScore } : null;
+  }, [allModels, mode]);
+
   const anchorModel = useMemo(
     () => allModels.find((m) => m.id === anchorModelId) ?? null,
     [allModels, anchorModelId]
@@ -124,7 +140,7 @@ export default function App() {
       const dataUrl = await toPng(exportRef.current, {
         cacheBust: true,
         pixelRatio: 2,
-        backgroundColor: theme === 'dark' ? '#070910' : '#ffffff',
+        backgroundColor: theme === 'dark' ? '#161a11' : '#f3efe4',
       });
       const link = document.createElement('a');
       const exportTag = viewLayout === 'ladder' ? dimension : viewLayout;
@@ -239,6 +255,18 @@ export default function App() {
             vramMatchedCount={vramMatchedCount}
           />
         }
+      />
+
+      <OverviewBar
+        modelCount={dataset.model_count}
+        archivedCount={archivedCount}
+        topName={topModel?.model.name ?? null}
+        topProvider={topModel?.model.provider ?? null}
+        topScore={topModel?.score ?? null}
+        modeLabel={mode === 'consumer' ? '大众选型' : '极客工程'}
+        updatedAt={dataset.updated_at}
+        auditPassed={dataset.audit_passed}
+        scoringVersion={dataset.scoring_version}
       />
 
       {viewLayout === 'ladder' ? (

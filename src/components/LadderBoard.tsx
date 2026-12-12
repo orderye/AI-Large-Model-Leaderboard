@@ -90,16 +90,16 @@ export function LadderBoard({
       <div className="relative">
         {/* 移动端横向滚动提示：右缘渐隐，滑动后不再压住卡片 */}
         <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-8 rounded-r-2xl bg-gradient-to-l from-surface-1/95 to-transparent lg:hidden" />
-        <div className="animate-fade-in overflow-x-auto rounded-2xl border border-line-1 bg-surface-1 shadow-[0_6px_24px_rgba(15,23,42,0.05)] transition-colors dark:shadow-[0_14px_44px_rgba(0,0,0,0.5)]">
+        <div className="animate-fade-in overflow-x-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-[0_6px_24px_rgba(74,64,44,0.05)] transition-colors dark:shadow-[0_14px_44px_rgba(0,0,0,0.5)]">
         {/* 可导出的完整一图流容器 */}
         <div
           ref={exportRef}
           className="min-w-[1180px] bg-surface-1 text-ink-1"
         >
           {/* 海报顶部信息带 */}
-          <div className="flex items-center justify-between border-b border-line-1 bg-gradient-to-r from-surface-2 via-indigo-50/45 to-surface-2 px-6 py-3.5 dark:via-indigo-500/[0.05]">
+          <div className="flex items-center justify-between border-b border-line-1 bg-surface-2 px-6 py-3.5">
             <div className="flex items-center gap-3">
-              <span className="rounded-md bg-accent-soft px-2 py-0.5 font-mono text-[11px] font-bold text-accent ring-1 ring-indigo-500/20 dark:ring-indigo-400/25">
+              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 font-mono text-[11px] font-bold text-accent ring-1 ring-indigo-500/20 dark:ring-indigo-400/25">
                 LLM LADDER 2026
               </span>
               <span className="text-[15px] font-extrabold tracking-tight text-ink-1">
@@ -320,11 +320,11 @@ export function LadderBoard({
                             stroke={
                               isHov
                                 ? isDark
-                                  ? 'rgba(129, 140, 248, 0.95)'
-                                  : 'rgba(79, 70, 229, 0.9)'
+                                  ? 'rgba(183, 196, 126, 0.95)'
+                                  : 'rgba(85, 102, 42, 0.9)'
                                 : isDark
-                                  ? 'rgba(148, 163, 184, 0.25)'
-                                  : 'rgba(148, 163, 184, 0.45)'
+                                  ? 'rgba(163, 154, 130, 0.25)'
+                                  : 'rgba(163, 154, 130, 0.45)'
                             }
                             strokeWidth={isHov ? 1.6 : 1}
                             strokeDasharray="2 2"
@@ -336,11 +336,11 @@ export function LadderBoard({
                             fill={
                               isHov
                                 ? isDark
-                                  ? '#818cf8'
-                                  : '#4f46e5'
+                                  ? '#b7c47e'
+                                  : '#55662a'
                                 : isDark
-                                  ? '#475569'
-                                  : '#94a3b8'
+                                  ? '#6f6752'
+                                  : '#a39a82'
                             }
                           />
                         </g>

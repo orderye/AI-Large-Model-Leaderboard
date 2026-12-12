@@ -153,6 +153,7 @@ export interface ModelsDataset {
   model_count: number;
   sync_mode?: 'live' | 'offline_cache';
   scoring_version?: string;
+  audit_passed?: boolean;
   sources?: Record<string, SourceHealth>;
   live_hits?: Record<string, number>;
   models: LLMModel[];
