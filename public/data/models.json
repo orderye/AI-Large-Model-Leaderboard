@@ -1,8 +1,8 @@
 {
   "schema_version": "2.6.0",
-  "updated_at": "2026-12-13 10:00 UTC",
-  "updated_date": "2026-12-13",
-  "model_count": 108,
+  "updated_at": "2026-12-14 14:14 UTC",
+  "updated_date": "2026-12-14",
+  "model_count": 109,
   "sync_mode": "live",
   "scoring_version": "v2.6-office-gdpval-c",
   "audit_passed": true,
@@ -10,7 +10,7 @@
     "openrouter": {
       "source": "OpenRouter API",
       "url": "https://openrouter.ai/api/v1/models",
-      "records": 466,
+      "records": 469,
       "status": "ok"
     },
     "aa": {
@@ -47,10 +47,10 @@
       "snapshots": [
         "2026_06_25",
         "2026_01_08",
-        "2025_12_23",
-        "2025_11_25"
+        "2025_11_25",
+        "2025_05_30"
       ],
-      "records": 130,
+      "records": 154,
       "status": "ok"
     },
     "swebench": {
@@ -86,20 +86,21 @@
     "commandcode": {
       "status": "ok",
       "records": 38,
-      "requested": 41,
+      "requested": 42,
       "gdpval": 30,
       "failed": [
         "glm-5.3-flashx",
         "qwen3.8-omni-flash",
-        "qwen3.8-max-prime"
+        "qwen3.8-max-prime",
+        "deepseek-v4.1-flash-1214"
       ]
     }
   },
   "live_hits": {
-    "openrouter": 90,
+    "openrouter": 91,
     "aa": 55,
     "arena": 18,
-    "livebench": 40,
+    "livebench": 44,
     "swebench": 19,
     "livecodebench": 16,
     "arena_chinese": 12,
@@ -118,12 +119,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 85.7,
-        "dev_overall": 81.0,
+        "dev_overall": 81.1,
         "performance_index": 85.8,
         "aa_overall": 64.0,
         "aa_official_rank": 2,
-        "value_score": 54.7,
-        "speed_score": 29.9,
+        "value_score": 54.3,
+        "speed_score": 30.7,
         "sub_scores": {
           "arena": null,
           "aa_intelligence": 85.0,
@@ -202,12 +203,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 85.1,
-        "dev_overall": 82.9,
+        "dev_overall": 83.0,
         "performance_index": 86.5,
         "aa_overall": 59.1,
         "aa_official_rank": 2,
-        "value_score": 61.0,
-        "speed_score": 38.6,
+        "value_score": 60.4,
+        "speed_score": 39.6,
         "sub_scores": {
           "arena": 86.6,
           "aa_intelligence": 84.1,
@@ -333,8 +334,8 @@
         "performance_index": 86.9,
         "aa_overall": 57.0,
         "aa_official_rank": 6,
-        "value_score": 55.9,
-        "speed_score": 39.9,
+        "value_score": 55.6,
+        "speed_score": 41.0,
         "sub_scores": {
           "arena": 86.3,
           "aa_intelligence": 84.9,
@@ -452,12 +453,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 85.0,
-        "dev_overall": 82.4,
+        "dev_overall": 82.5,
         "performance_index": 85.3,
         "aa_overall": 60.0,
         "aa_official_rank": 4,
-        "value_score": 59.7,
-        "speed_score": 45.1,
+        "value_score": 59.2,
+        "speed_score": 46.0,
         "sub_scores": {
           "arena": 87.1,
           "aa_intelligence": 84.7,
@@ -489,7 +490,7 @@
           "livebench_reasoning": {
             "value": 89.52,
             "reasoning": 84.0,
-            "math": 91.04,
+            "math": 91.05,
             "origin": "live",
             "matched": "gemini-3.1-pro-preview-high"
           },
@@ -575,12 +576,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 84.3,
-        "dev_overall": 81.7,
+        "dev_overall": 81.8,
         "performance_index": 85.5,
         "aa_overall": 59.1,
         "aa_official_rank": null,
-        "value_score": 54.4,
-        "speed_score": 35.5,
+        "value_score": 54.0,
+        "speed_score": 36.6,
         "sub_scores": {
           "arena": 86.8,
           "aa_intelligence": 84.1,
@@ -678,12 +679,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 83.5,
-        "dev_overall": 83.7,
+        "dev_overall": 83.8,
         "performance_index": 85.9,
         "aa_overall": 54.6,
         "aa_official_rank": 8,
-        "value_score": 69.9,
-        "speed_score": 57.2,
+        "value_score": 68.6,
+        "speed_score": 57.8,
         "sub_scores": {
           "arena": 84.6,
           "aa_intelligence": 84.4,
@@ -809,8 +810,8 @@
         "performance_index": 85.6,
         "aa_overall": 54.5,
         "aa_official_rank": 9,
-        "value_score": 68.9,
-        "speed_score": 48.3,
+        "value_score": 67.7,
+        "speed_score": 49.1,
         "sub_scores": {
           "arena": 85.7,
           "aa_intelligence": 83.1,
@@ -932,12 +933,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 81.4,
-        "dev_overall": 81.8,
+        "dev_overall": 81.9,
         "performance_index": 83.0,
         "aa_overall": 52.8,
         "aa_official_rank": 9,
-        "value_score": 60.2,
-        "speed_score": 60.1,
+        "value_score": 59.5,
+        "speed_score": 60.7,
         "sub_scores": {
           "arena": 83.3,
           "aa_intelligence": 80.9,
@@ -1048,12 +1049,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 81.3,
-        "dev_overall": 80.4,
+        "dev_overall": 80.5,
         "performance_index": 83.0,
         "aa_overall": 49.2,
         "aa_official_rank": 20,
-        "value_score": 52.5,
-        "speed_score": 36.7,
+        "value_score": 52.0,
+        "speed_score": 37.8,
         "sub_scores": {
           "arena": 85.3,
           "aa_intelligence": 76.2,
@@ -1179,8 +1180,8 @@
         "performance_index": 83.3,
         "aa_overall": 54.0,
         "aa_official_rank": 8,
-        "value_score": 70.7,
-        "speed_score": 64.2,
+        "value_score": 69.4,
+        "speed_score": 64.7,
         "sub_scores": {
           "arena": 81.7,
           "aa_intelligence": 82.3,
@@ -1286,12 +1287,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 80.8,
-        "dev_overall": 78.1,
+        "dev_overall": 78.2,
         "performance_index": 81.2,
         "aa_overall": 51.4,
         "aa_official_rank": null,
-        "value_score": 84.5,
-        "speed_score": 38.8,
+        "value_score": 84.3,
+        "speed_score": 39.8,
         "sub_scores": {
           "arena": 82.5,
           "aa_intelligence": 80.2,
@@ -1417,12 +1418,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 79.8,
-        "dev_overall": 77.4,
+        "dev_overall": 77.5,
         "performance_index": 80.8,
         "aa_overall": 50.2,
         "aa_official_rank": null,
-        "value_score": 64.6,
-        "speed_score": 35.8,
+        "value_score": 63.8,
+        "speed_score": 36.9,
         "sub_scores": {
           "arena": 79.1,
           "aa_intelligence": 78.7,
@@ -1539,16 +1540,16 @@
         "performance_index": 80.3,
         "aa_overall": 50.0,
         "aa_official_rank": null,
-        "value_score": 56.6,
-        "speed_score": 43.7,
+        "value_score": 56.1,
+        "speed_score": 44.6,
         "sub_scores": {
           "arena": 78.3,
           "aa_intelligence": 77.7,
           "reasoning": 84.8,
           "coding": 79.0,
-          "chinese": 81.2,
+          "chinese": 81.1,
           "multimodal": 73.5,
-          "office": 78.6
+          "office": 78.5
         },
         "raw_benchmarks": {
           "arena": 1492.0,
@@ -1652,12 +1653,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 79.4,
-        "dev_overall": 79.8,
+        "dev_overall": 79.9,
         "performance_index": 81.3,
         "aa_overall": 51.0,
         "aa_official_rank": 9,
-        "value_score": 55.5,
-        "speed_score": 53.5,
+        "value_score": 55.0,
+        "speed_score": 54.2,
         "sub_scores": {
           "arena": 80.0,
           "aa_intelligence": 77.2,
@@ -1777,8 +1778,8 @@
         "performance_index": 81.3,
         "aa_overall": 49.4,
         "aa_official_rank": null,
-        "value_score": 76.9,
-        "speed_score": 69.2,
+        "value_score": 75.3,
+        "speed_score": 69.6,
         "sub_scores": {
           "arena": 77.3,
           "aa_intelligence": 76.8,
@@ -1895,12 +1896,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 77.5,
-        "dev_overall": 76.9,
+        "dev_overall": 77.0,
         "performance_index": 79.2,
         "aa_overall": 46.5,
         "aa_official_rank": 23,
-        "value_score": 66.9,
-        "speed_score": 41.2,
+        "value_score": 66.4,
+        "speed_score": 42.1,
         "sub_scores": {
           "arena": 74.8,
           "aa_intelligence": 73.5,
@@ -1993,12 +1994,12 @@
         "params_active_b": null,
         "context_window_k": 1048,
         "api_pricing_usd_per_1m": {
-          "input": 0.253,
+          "input": 0.21,
           "output": 8.1
         },
         "speed_tps": 78,
         "ttft_sec": 0.68,
-        "blended_price_usd_per_1m": 2.215
+        "blended_price_usd_per_1m": 2.183
       },
       "local_deploy": {
         "can_run_local": false,
@@ -2009,8 +2010,8 @@
         "modelscope": {
           "repo_id": "moonshotai/Kimi-K3.1-Pro",
           "url": "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro",
-          "downloads": 24172,
-          "stars": 564,
+          "downloads": 24541,
+          "stars": 583,
           "license": "other",
           "last_modified": "2026-11-25",
           "download_cmd": "modelscope download --model moonshotai/Kimi-K3.1-Pro",
@@ -2037,8 +2038,8 @@
         "performance_index": 75.2,
         "aa_overall": 43.0,
         "aa_official_rank": 13,
-        "value_score": 60.6,
-        "speed_score": 47.2,
+        "value_score": 60.1,
+        "speed_score": 48.1,
         "sub_scores": {
           "arena": 79.6,
           "aa_intelligence": 67.8,
@@ -2156,12 +2157,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 76.1,
-        "dev_overall": 77.4,
+        "dev_overall": 77.5,
         "performance_index": 78.9,
         "aa_overall": 50.1,
         "aa_official_rank": 17,
-        "value_score": 53.1,
-        "speed_score": 48.6,
+        "value_score": 52.6,
+        "speed_score": 49.4,
         "sub_scores": {
           "arena": 79.1,
           "aa_intelligence": 75.6,
@@ -2274,12 +2275,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 75.6,
-        "dev_overall": 75.7,
+        "dev_overall": 75.8,
         "performance_index": 76.2,
         "aa_overall": 51.3,
         "aa_official_rank": 14,
-        "value_score": 63.6,
-        "speed_score": 61.4,
+        "value_score": 62.8,
+        "speed_score": 62.0,
         "sub_scores": {
           "arena": 80.6,
           "aa_intelligence": 78.0,
@@ -2396,8 +2397,8 @@
         "performance_index": 75.4,
         "aa_overall": 47.0,
         "aa_official_rank": 11,
-        "value_score": 68.2,
-        "speed_score": 53.0,
+        "value_score": 67.3,
+        "speed_score": 53.7,
         "sub_scores": {
           "arena": 73.9,
           "aa_intelligence": 74.2,
@@ -2500,6 +2501,137 @@
       ]
     },
     {
+      "id": "gpt-5-2025",
+      "name": "GPT-5 (2025)",
+      "provider": "OpenAI",
+      "region": "US",
+      "release_date": "2025-08-07",
+      "is_archived": true,
+      "tier_column": "overseas_closed",
+      "scores": {
+        "public_overall": 73.7,
+        "dev_overall": 75.8,
+        "performance_index": 79.0,
+        "aa_overall": 44.5,
+        "aa_official_rank": null,
+        "value_score": 59.7,
+        "speed_score": 42.8,
+        "sub_scores": {
+          "arena": 63.9,
+          "aa_intelligence": 70.0,
+          "reasoning": 87.5,
+          "coding": 82.2,
+          "chinese": 65.2,
+          "multimodal": 68.0,
+          "office": 66.9
+        },
+        "raw_benchmarks": {
+          "arena": 1442.0,
+          "aa_intelligence": 44.5,
+          "reasoning": 94.28,
+          "coding": 71.8,
+          "chinese": 91.5,
+          "multimodal": 84.2,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1442.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 44.5,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "aa_aime": {
+            "value": 95.67,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "aa_math500": {
+            "value": 99.4,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "aa_mmlu_pro": {
+            "value": 87.1,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "livebench_reasoning": {
+            "value": 94.28,
+            "reasoning": 98.38,
+            "math": 92.77,
+            "origin": "live",
+            "matched": "gpt-5-high"
+          },
+          "swebench_verified": {
+            "value": 71.8,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "livecodebench_pass1": {
+            "value": 84.6,
+            "origin": "live",
+            "matched": "gpt-5"
+          },
+          "livebench_coding": {
+            "value": 82.06,
+            "origin": "live",
+            "matched": "gpt-5-high"
+          },
+          "chinese_cached": {
+            "value": 91.5,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 84.2,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "live",
+            "matched": "openai/gpt-5"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2025 年里程碑旗舰，已被 GPT-6.2 系列接棒，保留作历史跨代参考。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "历史跨代对比",
+          "通用对话"
+        ],
+        "official_url": "https://chatgpt.com"
+      },
+      "dev_meta": {
+        "is_open_weights": false,
+        "license": "Proprietary",
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 400,
+        "api_pricing_usd_per_1m": {
+          "input": 1.25,
+          "output": 10.0
+        },
+        "speed_tps": 78,
+        "ttft_sec": 0.65,
+        "blended_price_usd_per_1m": 3.438
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "2025旗舰",
+        "历史归档"
+      ]
+    },
+    {
       "id": "grok-4.7",
       "name": "Grok 4.7",
       "provider": "xAI",
@@ -2509,12 +2641,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 73.1,
-        "dev_overall": 75.7,
+        "dev_overall": 75.8,
         "performance_index": 78.9,
         "aa_overall": 51.8,
         "aa_official_rank": null,
-        "value_score": 62.2,
-        "speed_score": 51.4,
+        "value_score": 61.4,
+        "speed_score": 52.2,
         "sub_scores": {
           "arena": 64.2,
           "aa_intelligence": 78.3,
@@ -2643,8 +2775,8 @@
         "performance_index": 72.6,
         "aa_overall": 46.2,
         "aa_official_rank": null,
-        "value_score": 77.5,
-        "speed_score": 50.8,
+        "value_score": 75.7,
+        "speed_score": 51.5,
         "sub_scores": {
           "arena": 72.3,
           "aa_intelligence": 70.4,
@@ -2752,7 +2884,7 @@
         "aa_overall": 44.2,
         "aa_official_rank": 22,
         "value_score": 84.9,
-        "speed_score": 50.8,
+        "speed_score": 51.5,
         "sub_scores": {
           "arena": 70.2,
           "aa_intelligence": 66.2,
@@ -2847,8 +2979,8 @@
         "huggingface": {
           "repo_id": "zai-org/GLM-5.3",
           "url": "https://huggingface.co/zai-org/GLM-5.3",
-          "downloads_30d": 586366,
-          "likes": 2591,
+          "downloads_30d": 581740,
+          "likes": 2601,
           "gated": false,
           "license": "other",
           "last_modified": "2026-10-14",
@@ -2876,8 +3008,8 @@
         "performance_index": 75.5,
         "aa_overall": 48.2,
         "aa_official_rank": null,
-        "value_score": 66.1,
-        "speed_score": 54.2,
+        "value_score": 65.2,
+        "speed_score": 54.9,
         "sub_scores": {
           "arena": 76.2,
           "aa_intelligence": 73.1,
@@ -2995,12 +3127,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 72.3,
-        "dev_overall": 73.3,
+        "dev_overall": 73.4,
         "performance_index": 73.2,
         "aa_overall": 45.6,
         "aa_official_rank": 24,
-        "value_score": 81.6,
-        "speed_score": 57.0,
+        "value_score": 79.6,
+        "speed_score": 57.6,
         "sub_scores": {
           "arena": 73.3,
           "aa_intelligence": 68.9,
@@ -3113,12 +3245,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 72.0,
-        "dev_overall": 71.6,
+        "dev_overall": 71.7,
         "performance_index": 69.8,
         "aa_overall": 42.0,
         "aa_official_rank": 14,
-        "value_score": 52.7,
-        "speed_score": 49.0,
+        "value_score": 52.2,
+        "speed_score": 49.8,
         "sub_scores": {
           "arena": 77.3,
           "aa_intelligence": 55.6,
@@ -3231,129 +3363,6 @@
       ]
     },
     {
-      "id": "gpt-5-2025",
-      "name": "GPT-5 (2025)",
-      "provider": "OpenAI",
-      "region": "US",
-      "release_date": "2025-08-07",
-      "is_archived": true,
-      "tier_column": "overseas_closed",
-      "scores": {
-        "public_overall": 71.9,
-        "dev_overall": 73.5,
-        "performance_index": 76.4,
-        "aa_overall": 44.5,
-        "aa_official_rank": null,
-        "value_score": 56.9,
-        "speed_score": 41.8,
-        "sub_scores": {
-          "arena": 63.9,
-          "aa_intelligence": 70.0,
-          "reasoning": 79.3,
-          "coding": 82.2,
-          "chinese": 64.4,
-          "multimodal": 67.0,
-          "office": 66.6
-        },
-        "raw_benchmarks": {
-          "arena": 1442.0,
-          "aa_intelligence": 44.5,
-          "reasoning": 94.28,
-          "coding": 71.8,
-          "chinese": 91.5,
-          "multimodal": 84.2,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1442.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 44.5,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "aa_aime": {
-            "value": 95.67,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "aa_math500": {
-            "value": 99.4,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "aa_mmlu_pro": {
-            "value": 87.1,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "livebench_reasoning": {
-            "value": 94.28,
-            "origin": "cache"
-          },
-          "swebench_verified": {
-            "value": 71.8,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "livecodebench_pass1": {
-            "value": 84.6,
-            "origin": "live",
-            "matched": "gpt-5"
-          },
-          "chinese_cached": {
-            "value": 91.5,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 84.2,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "live",
-            "matched": "openai/gpt-5"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年里程碑旗舰，已被 GPT-6.2 系列接棒，保留作历史跨代参考。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "历史跨代对比",
-          "通用对话"
-        ],
-        "official_url": "https://chatgpt.com"
-      },
-      "dev_meta": {
-        "is_open_weights": false,
-        "license": "Proprietary",
-        "params_total_b": null,
-        "params_active_b": null,
-        "context_window_k": 400,
-        "api_pricing_usd_per_1m": {
-          "input": 1.25,
-          "output": 10.0
-        },
-        "speed_tps": 78,
-        "ttft_sec": 0.65,
-        "blended_price_usd_per_1m": 3.438
-      },
-      "local_deploy": {
-        "can_run_local": false,
-        "min_vram_gb_q4": null,
-        "distilled_variants": []
-      },
-      "hub_resources": {},
-      "badges": [
-        "2025旗舰",
-        "历史归档"
-      ]
-    },
-    {
       "id": "kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "provider": "月之暗面",
@@ -3367,8 +3376,8 @@
         "performance_index": 74.3,
         "aa_overall": 45.0,
         "aa_official_rank": null,
-        "value_score": 65.6,
-        "speed_score": 47.5,
+        "value_score": 64.7,
+        "speed_score": 48.3,
         "sub_scores": {
           "arena": 71.3,
           "aa_intelligence": 67.6,
@@ -3482,12 +3491,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 71.1,
-        "dev_overall": 73.0,
+        "dev_overall": 73.1,
         "performance_index": 73.5,
         "aa_overall": 46.4,
         "aa_official_rank": 29,
-        "value_score": 58.7,
-        "speed_score": 52.8,
+        "value_score": 58.1,
+        "speed_score": 53.5,
         "sub_scores": {
           "arena": 74.8,
           "aa_intelligence": 70.9,
@@ -3593,153 +3602,6 @@
       ]
     },
     {
-      "id": "glm-5-open",
-      "name": "GLM-5 (开源旗舰)",
-      "provider": "智谱 AI",
-      "region": "CN",
-      "release_date": "2026-02-15",
-      "is_archived": false,
-      "tier_column": "open_source",
-      "scores": {
-        "public_overall": 71.0,
-        "dev_overall": 70.8,
-        "performance_index": 72.3,
-        "aa_overall": 44.2,
-        "aa_official_rank": null,
-        "value_score": 59.9,
-        "speed_score": 46.1,
-        "sub_scores": {
-          "arena": 69.7,
-          "aa_intelligence": 66.2,
-          "reasoning": 72.8,
-          "coding": 80.4,
-          "chinese": 73.2,
-          "multimodal": 61.2,
-          "office": 69.4
-        },
-        "raw_benchmarks": {
-          "arena": 1462.0,
-          "aa_intelligence": 44.2,
-          "reasoning": 78.54,
-          "coding": 72.8,
-          "chinese": 94.6,
-          "multimodal": 82.4,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1462.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 44.2,
-            "origin": "cache",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 78.54,
-            "reasoning": 69.11,
-            "math": 83.46,
-            "origin": "live",
-            "matched": "glm-5"
-          },
-          "swebench_verified": {
-            "value": 72.8,
-            "origin": "live",
-            "matched": "GLM-5"
-          },
-          "livebench_coding": {
-            "value": 82.88,
-            "origin": "live",
-            "matched": "glm-5"
-          },
-          "chinese_cached": {
-            "value": 94.6,
-            "origin": "cache"
-          },
-          "multimodal_cached": {
-            "value": 82.4,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "live",
-            "matched": "z-ai/glm-5"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "智谱 2026 开源 MoE 大底座，HF 与魔搭双库开源，Agent 工具调用与中文工程能力出众。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "开源 Agent",
-          "企业私有化",
-          "中文编程",
-          "国内直连"
-        ],
-        "not_for": [
-          "单卡消费级显存跑满血"
-        ],
-        "official_url": "https://chatglm.cn"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 355,
-        "params_active_b": 32,
-        "context_window_k": 204,
-        "api_pricing_usd_per_1m": {
-          "input": 1.0,
-          "output": 3.2
-        },
-        "speed_tps": 86,
-        "ttft_sec": 0.55,
-        "blended_price_usd_per_1m": 1.55
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 196,
-        "ollama_cmd": "ollama run glm5",
-        "vllm_cmd": "vllm serve zai-org/GLM-5 --tensor-parallel-size 4",
-        "distilled_variants": [
-          {
-            "name": "GLM-4.5-Air (106B MoE)",
-            "min_vram_gb_q4": 58,
-            "ollama_cmd": "ollama run glm4.5:air"
-          }
-        ]
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "zai-org/GLM-5",
-          "url": "https://huggingface.co/zai-org/GLM-5",
-          "downloads_30d": 123613,
-          "likes": 2015,
-          "gated": false,
-          "license": "mit",
-          "last_modified": "2026-08-11",
-          "download_cmd": "huggingface-cli download zai-org/GLM-5",
-          "origin": "live"
-        },
-        "modelscope": {
-          "repo_id": "ZhipuAI/GLM-5",
-          "url": "https://modelscope.cn/models/ZhipuAI/GLM-5",
-          "downloads": 1022583,
-          "stars": 425,
-          "license": "mit",
-          "last_modified": "2026-08-11",
-          "download_cmd": "modelscope download --model ZhipuAI/GLM-5",
-          "origin": "live"
-        }
-      },
-      "badges": [
-        "开源可本地",
-        "Agent强",
-        "国内直连"
-      ]
-    },
-    {
       "id": "doubao-seed-2.1",
       "name": "豆包 Seed 2.1 Turbo",
       "provider": "字节跳动",
@@ -3753,8 +3615,8 @@
         "performance_index": 70.1,
         "aa_overall": 45.2,
         "aa_official_rank": null,
-        "value_score": 62.5,
-        "speed_score": 63.2,
+        "value_score": 61.7,
+        "speed_score": 63.7,
         "sub_scores": {
           "arena": 72.3,
           "aa_intelligence": 68.1,
@@ -3852,26 +3714,26 @@
       "is_archived": false,
       "tier_column": "open_source",
       "scores": {
-        "public_overall": 70.3,
-        "dev_overall": 68.8,
-        "performance_index": 70.9,
+        "public_overall": 70.4,
+        "dev_overall": 69.0,
+        "performance_index": 71.1,
         "aa_overall": 44.8,
         "aa_official_rank": null,
-        "value_score": 84.3,
-        "speed_score": 44.5,
+        "value_score": 84.1,
+        "speed_score": 45.5,
         "sub_scores": {
           "arena": 70.7,
           "aa_intelligence": 65.9,
-          "reasoning": 81.1,
+          "reasoning": 81.7,
           "coding": 66.5,
-          "chinese": 75.8,
+          "chinese": 75.9,
           "multimodal": null,
-          "office": 70.5
+          "office": 70.6
         },
         "raw_benchmarks": {
           "arena": 1466.0,
           "aa_intelligence": 44.8,
-          "reasoning": 89.81,
+          "reasoning": 90.6,
           "coding": 60.0,
           "chinese": 95.2,
           "multimodal": null,
@@ -3893,8 +3755,8 @@
             "matched": "deepseek-v3-2-speciale"
           },
           "livebench_reasoning": {
-            "value": 89.81,
-            "reasoning": 81.45,
+            "value": 90.6,
+            "reasoning": 84.09,
             "math": 92.51,
             "origin": "live",
             "matched": "deepseek-v3.2-speciale"
@@ -3965,8 +3827,8 @@
         "huggingface": {
           "repo_id": "deepseek-ai/DeepSeek-V3.2",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-          "downloads_30d": 15009160,
-          "likes": 1539,
+          "downloads_30d": 15044822,
+          "likes": 1543,
           "gated": false,
           "license": "mit",
           "last_modified": "2025-12-01",
@@ -3976,8 +3838,8 @@
         "modelscope": {
           "repo_id": "deepseek-ai/DeepSeek-V3.2",
           "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3.2",
-          "downloads": 521892,
-          "stars": 511,
+          "downloads": 523309,
+          "stars": 512,
           "license": null,
           "last_modified": "2025-12-01",
           "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-V3.2",
@@ -4005,7 +3867,7 @@
         "aa_overall": 44.2,
         "aa_official_rank": null,
         "value_score": 85.2,
-        "speed_score": 74.9,
+        "speed_score": 75.2,
         "sub_scores": {
           "arena": 68.3,
           "aa_intelligence": 66.2,
@@ -4115,8 +3977,8 @@
         "performance_index": 69.5,
         "aa_overall": 44.6,
         "aa_official_rank": 31,
-        "value_score": 69.5,
-        "speed_score": 57.6,
+        "value_score": 68.2,
+        "speed_score": 58.2,
         "sub_scores": {
           "arena": 70.7,
           "aa_intelligence": 66.9,
@@ -4209,6 +4071,153 @@
       ]
     },
     {
+      "id": "glm-5-open",
+      "name": "GLM-5 (开源旗舰)",
+      "provider": "智谱 AI",
+      "region": "CN",
+      "release_date": "2026-02-15",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 68.9,
+        "dev_overall": 67.7,
+        "performance_index": 68.9,
+        "aa_overall": 44.2,
+        "aa_official_rank": null,
+        "value_score": 53.5,
+        "speed_score": 47.0,
+        "sub_scores": {
+          "arena": 69.7,
+          "aa_intelligence": 66.2,
+          "reasoning": 68.8,
+          "coding": 72.8,
+          "chinese": 72.9,
+          "multimodal": 60.7,
+          "office": 69.3
+        },
+        "raw_benchmarks": {
+          "arena": 1462.0,
+          "aa_intelligence": 44.2,
+          "reasoning": 73.19,
+          "coding": 72.8,
+          "chinese": 94.6,
+          "multimodal": 82.4,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1462.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 44.2,
+            "origin": "cache",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 73.19,
+            "reasoning": 69.67,
+            "math": 82.08,
+            "origin": "live",
+            "matched": "glm-4.5"
+          },
+          "swebench_verified": {
+            "value": 72.8,
+            "origin": "live",
+            "matched": "GLM-5"
+          },
+          "livebench_coding": {
+            "value": 61.15,
+            "origin": "live",
+            "matched": "glm-4.5"
+          },
+          "chinese_cached": {
+            "value": 94.6,
+            "origin": "cache"
+          },
+          "multimodal_cached": {
+            "value": 82.4,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "live",
+            "matched": "z-ai/glm-5"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "智谱 2026 开源 MoE 大底座，HF 与魔搭双库开源，Agent 工具调用与中文工程能力出众。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "开源 Agent",
+          "企业私有化",
+          "中文编程",
+          "国内直连"
+        ],
+        "not_for": [
+          "单卡消费级显存跑满血"
+        ],
+        "official_url": "https://chatglm.cn"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 355,
+        "params_active_b": 32,
+        "context_window_k": 204,
+        "api_pricing_usd_per_1m": {
+          "input": 1.0,
+          "output": 3.2
+        },
+        "speed_tps": 86,
+        "ttft_sec": 0.55,
+        "blended_price_usd_per_1m": 1.55
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 196,
+        "ollama_cmd": "ollama run glm5",
+        "vllm_cmd": "vllm serve zai-org/GLM-5 --tensor-parallel-size 4",
+        "distilled_variants": [
+          {
+            "name": "GLM-4.5-Air (106B MoE)",
+            "min_vram_gb_q4": 58,
+            "ollama_cmd": "ollama run glm4.5:air"
+          }
+        ]
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "zai-org/GLM-5",
+          "url": "https://huggingface.co/zai-org/GLM-5",
+          "downloads_30d": 115815,
+          "likes": 2016,
+          "gated": false,
+          "license": "mit",
+          "last_modified": "2026-08-11",
+          "download_cmd": "huggingface-cli download zai-org/GLM-5",
+          "origin": "live"
+        },
+        "modelscope": {
+          "repo_id": "ZhipuAI/GLM-5",
+          "url": "https://modelscope.cn/models/ZhipuAI/GLM-5",
+          "downloads": 1024134,
+          "stars": 425,
+          "license": "mit",
+          "last_modified": "2026-08-11",
+          "download_cmd": "modelscope download --model ZhipuAI/GLM-5",
+          "origin": "live"
+        }
+      },
+      "badges": [
+        "开源可本地",
+        "Agent强",
+        "国内直连"
+      ]
+    },
+    {
       "id": "gemini-2.5-pro",
       "name": "Gemini 2.5 Pro",
       "provider": "Google",
@@ -4218,12 +4227,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 68.7,
-        "dev_overall": 66.8,
+        "dev_overall": 66.9,
         "performance_index": 66.6,
         "aa_overall": 41.2,
         "aa_official_rank": null,
-        "value_score": 46.8,
-        "speed_score": 41.3,
+        "value_score": 46.6,
+        "speed_score": 42.3,
         "sub_scores": {
           "arena": 73.3,
           "aa_intelligence": 59.4,
@@ -4351,8 +4360,8 @@
         "performance_index": 74.2,
         "aa_overall": 43.6,
         "aa_official_rank": null,
-        "value_score": 71.8,
-        "speed_score": 41.8,
+        "value_score": 70.5,
+        "speed_score": 42.8,
         "sub_scores": {
           "arena": 47.8,
           "aa_intelligence": 65.1,
@@ -4464,8 +4473,8 @@
         "huggingface": {
           "repo_id": "moonshotai/Kimi-K2.5",
           "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
-          "downloads_30d": 260765,
-          "likes": 2577,
+          "downloads_30d": 255714,
+          "likes": 2580,
           "gated": false,
           "license": "other",
           "last_modified": "2026-11-20",
@@ -4475,8 +4484,8 @@
         "modelscope": {
           "repo_id": "moonshotai/Kimi-K2.5",
           "url": "https://modelscope.cn/models/moonshotai/Kimi-K2.5",
-          "downloads": 270989,
-          "stars": 305,
+          "downloads": 272325,
+          "stars": 307,
           "license": "other",
           "last_modified": "2026-11-25",
           "download_cmd": "modelscope download --model moonshotai/Kimi-K2.5",
@@ -4499,12 +4508,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 67.3,
-        "dev_overall": 65.4,
+        "dev_overall": 65.5,
         "performance_index": 66.0,
         "aa_overall": 42.8,
         "aa_official_rank": null,
-        "value_score": 59.5,
-        "speed_score": 49.4,
+        "value_score": 59.0,
+        "speed_score": 50.2,
         "sub_scores": {
           "arena": 67.6,
           "aa_intelligence": 63.3,
@@ -4608,7 +4617,7 @@
         "aa_overall": 41.6,
         "aa_official_rank": null,
         "value_score": 85.4,
-        "speed_score": 77.7,
+        "speed_score": 77.9,
         "sub_scores": {
           "arena": 63.9,
           "aa_intelligence": 60.7,
@@ -4731,8 +4740,8 @@
         "performance_index": 64.5,
         "aa_overall": 40.0,
         "aa_official_rank": 15,
-        "value_score": 49.1,
-        "speed_score": 45.8,
+        "value_score": 48.7,
+        "speed_score": 46.7,
         "sub_scores": {
           "arena": 71.3,
           "aa_intelligence": 57.0,
@@ -4835,12 +4844,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 66.9,
-        "dev_overall": 68.2,
+        "dev_overall": 68.3,
         "performance_index": 67.1,
         "aa_overall": 42.8,
         "aa_official_rank": null,
-        "value_score": 64.0,
-        "speed_score": 63.9,
+        "value_score": 63.1,
+        "speed_score": 64.4,
         "sub_scores": {
           "arena": 67.6,
           "aa_intelligence": 63.3,
@@ -4942,8 +4951,8 @@
         "performance_index": 66.3,
         "aa_overall": 42.8,
         "aa_official_rank": null,
-        "value_score": 58.5,
-        "speed_score": 57.9,
+        "value_score": 58.0,
+        "speed_score": 58.5,
         "sub_scores": {
           "arena": 66.9,
           "aa_intelligence": 63.3,
@@ -5052,7 +5061,7 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3.5-122B-A10B",
           "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
-          "downloads_30d": 111742,
+          "downloads_30d": 112179,
           "likes": 611,
           "gated": false,
           "license": "apache-2.0",
@@ -5063,8 +5072,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3.5-122B-A10B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3.5-122B-A10B",
-          "downloads": 418707,
-          "stars": 127,
+          "downloads": 420167,
+          "stars": 128,
           "license": "apache-2.0",
           "last_modified": "2026-04-24",
           "download_cmd": "modelscope download --model Qwen/Qwen3.5-122B-A10B",
@@ -5087,12 +5096,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 66.2,
-        "dev_overall": 67.3,
+        "dev_overall": 67.4,
         "performance_index": 66.3,
         "aa_overall": 42.2,
         "aa_official_rank": null,
-        "value_score": 73.2,
-        "speed_score": 60.6,
+        "value_score": 71.8,
+        "speed_score": 61.2,
         "sub_scores": {
           "arena": 65.6,
           "aa_intelligence": 62.0,
@@ -5207,12 +5216,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 66.0,
-        "dev_overall": 64.6,
+        "dev_overall": 64.7,
         "performance_index": 65.7,
         "aa_overall": 42.4,
         "aa_official_rank": null,
-        "value_score": 61.6,
-        "speed_score": 47.2,
+        "value_score": 60.8,
+        "speed_score": 48.1,
         "sub_scores": {
           "arena": 66.9,
           "aa_intelligence": 62.4,
@@ -5311,12 +5320,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 65.5,
-        "dev_overall": 65.5,
+        "dev_overall": 65.6,
         "performance_index": 65.2,
         "aa_overall": 42.0,
         "aa_official_rank": null,
-        "value_score": 72.9,
-        "speed_score": 58.4,
+        "value_score": 71.5,
+        "speed_score": 59.0,
         "sub_scores": {
           "arena": 66.3,
           "aa_intelligence": 61.6,
@@ -5403,8 +5412,8 @@
         "modelscope": {
           "repo_id": "meituan-longcat/LongCat-2.5",
           "url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5",
-          "downloads": 997,
-          "stars": 174,
+          "downloads": 1002,
+          "stars": 176,
           "license": "mit",
           "last_modified": "2026-11-10",
           "download_cmd": "modelscope download --model meituan-longcat/LongCat-2.5",
@@ -5431,8 +5440,8 @@
         "performance_index": 68.0,
         "aa_overall": 43.6,
         "aa_official_rank": 37,
-        "value_score": 83.9,
-        "speed_score": 63.7,
+        "value_score": 81.9,
+        "speed_score": 64.2,
         "sub_scores": {
           "arena": 66.9,
           "aa_intelligence": 65.1,
@@ -5529,8 +5538,8 @@
         "huggingface": {
           "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
-          "downloads_30d": 117475,
-          "likes": 332,
+          "downloads_30d": 105505,
+          "likes": 334,
           "gated": false,
           "license": "other",
           "last_modified": "2026-11-16",
@@ -5558,8 +5567,8 @@
         "performance_index": 63.7,
         "aa_overall": 41.2,
         "aa_official_rank": null,
-        "value_score": 70.3,
-        "speed_score": 67.0,
+        "value_score": 69.0,
+        "speed_score": 67.5,
         "sub_scores": {
           "arena": 65.6,
           "aa_intelligence": 60.2,
@@ -5666,7 +5675,7 @@
         "performance_index": 65.4,
         "aa_overall": 42.8,
         "aa_official_rank": null,
-        "value_score": 45.5,
+        "value_score": 45.2,
         "speed_score": 26.4,
         "sub_scores": {
           "arena": 60.1,
@@ -5791,8 +5800,8 @@
         "performance_index": 67.4,
         "aa_overall": 43.2,
         "aa_official_rank": null,
-        "value_score": 56.2,
-        "speed_score": 48.1,
+        "value_score": 55.6,
+        "speed_score": 48.9,
         "sub_scores": {
           "arena": 67.6,
           "aa_intelligence": 64.3,
@@ -5883,7 +5892,7 @@
         "modelscope": {
           "repo_id": "mistralai/Mistral-Large-4-1T-A52B",
           "url": "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B",
-          "downloads": 1884,
+          "downloads": 1886,
           "stars": 258,
           "license": "other",
           "last_modified": "2026-11-24",
@@ -5907,12 +5916,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 64.4,
-        "dev_overall": 65.8,
+        "dev_overall": 65.9,
         "performance_index": 66.1,
         "aa_overall": 40.5,
         "aa_official_rank": null,
-        "value_score": 62.7,
-        "speed_score": 54.5,
+        "value_score": 61.9,
+        "speed_score": 55.2,
         "sub_scores": {
           "arena": 62.8,
           "aa_intelligence": 58.5,
@@ -6012,7 +6021,7 @@
         "huggingface": {
           "repo_id": "MiniMaxAI/MiniMax-M2.5",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
-          "downloads_30d": 126863,
+          "downloads_30d": 120137,
           "likes": 1396,
           "gated": false,
           "license": "other",
@@ -6023,7 +6032,7 @@
         "modelscope": {
           "repo_id": "MiniMax/MiniMax-M2.5",
           "url": "https://modelscope.cn/models/MiniMax/MiniMax-M2.5",
-          "downloads": 377320,
+          "downloads": 377623,
           "stars": 244,
           "license": "other",
           "last_modified": "2026-11-25",
@@ -6051,8 +6060,8 @@
         "performance_index": 65.4,
         "aa_overall": 40.8,
         "aa_official_rank": null,
-        "value_score": 61.1,
-        "speed_score": 62.6,
+        "value_score": 51.8,
+        "speed_score": 63.1,
         "sub_scores": {
           "arena": 62.8,
           "aa_intelligence": 59.2,
@@ -6135,12 +6144,12 @@
         "params_active_b": 27,
         "context_window_k": 1024,
         "api_pricing_usd_per_1m": {
-          "input": 0.06,
-          "output": 1.96
+          "input": 0.45,
+          "output": 3.0
         },
         "speed_tps": 122,
         "ttft_sec": 0.25,
-        "blended_price_usd_per_1m": 0.535
+        "blended_price_usd_per_1m": 1.087
       },
       "local_deploy": {
         "can_run_local": true,
@@ -6153,8 +6162,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3.8-27B-FP8",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
-          "downloads_30d": 5184641,
-          "likes": 987,
+          "downloads_30d": 4793730,
+          "likes": 990,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-11-07",
@@ -6164,8 +6173,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3.8-27B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3.8-27B",
-          "downloads": 1158259,
-          "stars": 1972,
+          "downloads": 1161352,
+          "stars": 1980,
           "license": "apache-2.0",
           "last_modified": "2026-11-07",
           "download_cmd": "modelscope download --model Qwen/Qwen3.8-27B",
@@ -6192,8 +6201,8 @@
         "performance_index": 64.4,
         "aa_overall": 41.8,
         "aa_official_rank": null,
-        "value_score": 59.3,
-        "speed_score": 56.2,
+        "value_score": 58.6,
+        "speed_score": 56.8,
         "sub_scores": {
           "arena": 64.7,
           "aa_intelligence": 61.1,
@@ -6283,8 +6292,8 @@
         "modelscope": {
           "repo_id": "baidu/ERNIE-5.5-Flash-Preview",
           "url": "https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview",
-          "downloads": 1587,
-          "stars": 182,
+          "downloads": 1601,
+          "stars": 194,
           "license": "apache-2.0",
           "last_modified": "2026-12-07",
           "download_cmd": "modelscope download --model baidu/ERNIE-5.5-Flash-Preview",
@@ -6295,6 +6304,166 @@
         "国内直连",
         "百万上下文",
         "免费可用"
+      ]
+    },
+    {
+      "id": "deepseek-r1-2025",
+      "name": "DeepSeek-R1",
+      "provider": "DeepSeek",
+      "region": "CN",
+      "release_date": "2025-01-20",
+      "is_archived": true,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 64.1,
+        "dev_overall": 64.7,
+        "performance_index": 67.5,
+        "aa_overall": 39.6,
+        "aa_official_rank": null,
+        "value_score": 56.7,
+        "speed_score": 28.1,
+        "sub_scores": {
+          "arena": 58.8,
+          "aa_intelligence": 56.3,
+          "reasoning": 81.5,
+          "coding": 68.1,
+          "chinese": 63.8,
+          "multimodal": null,
+          "office": 60.3
+        },
+        "raw_benchmarks": {
+          "arena": 1424.0,
+          "aa_intelligence": 39.6,
+          "reasoning": 86.51,
+          "coding": 84.36,
+          "chinese": 1391.9,
+          "multimodal": null,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1424.0,
+            "origin": "live",
+            "matched": "DeepSeek-R1-0528"
+          },
+          "aa_intelligence": {
+            "value": 39.6,
+            "origin": "live",
+            "matched": "deepseek-r1"
+          },
+          "aa_aime": {
+            "value": 89.33,
+            "origin": "live",
+            "matched": "deepseek-r1"
+          },
+          "aa_math500": {
+            "value": 98.27,
+            "origin": "live",
+            "matched": "deepseek-r1"
+          },
+          "livebench_reasoning": {
+            "value": 86.51,
+            "reasoning": 90.19,
+            "math": 85.26,
+            "origin": "live",
+            "matched": "deepseek-r1-0528"
+          },
+          "livecodebench_pass1": {
+            "value": 84.36,
+            "origin": "live",
+            "matched": "deepseek-reasoner"
+          },
+          "livebench_coding": {
+            "value": 57.57,
+            "origin": "live",
+            "matched": "deepseek-r1-0528"
+          },
+          "arena_chinese_elo": {
+            "value": 1391.9,
+            "origin": "live",
+            "matched": "deepseek-r1"
+          },
+          "openrouter": {
+            "origin": "live",
+            "matched": "deepseek/deepseek-r1-0528"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "2025 年引爆全球开源推理浪潮的一代神兽，现已由 DeepSeek-V4 系列接棒。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "2025 开源推理传奇",
+          "蒸馏本地部署"
+        ],
+        "official_url": "https://chat.deepseek.com"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "MIT",
+        "params_total_b": 671,
+        "params_active_b": 37,
+        "context_window_k": 163,
+        "api_pricing_usd_per_1m": {
+          "input": 0.5,
+          "output": 2.15
+        },
+        "speed_tps": 46,
+        "ttft_sec": 1.2,
+        "blended_price_usd_per_1m": 0.912
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 380,
+        "ollama_cmd": "ollama run deepseek-r1:671b",
+        "vllm_cmd": "vllm serve deepseek-ai/DeepSeek-R1 --tensor-parallel-size 8",
+        "distilled_variants": [
+          {
+            "name": "R1-Distill-32B",
+            "min_vram_gb_q4": 20,
+            "ollama_cmd": "ollama run deepseek-r1:32b"
+          },
+          {
+            "name": "R1-Distill-14B",
+            "min_vram_gb_q4": 10,
+            "ollama_cmd": "ollama run deepseek-r1:14b"
+          },
+          {
+            "name": "R1-Distill-8B",
+            "min_vram_gb_q4": 6,
+            "ollama_cmd": "ollama run deepseek-r1:8b"
+          }
+        ]
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "deepseek-ai/DeepSeek-R1",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+          "downloads_30d": 2127265,
+          "likes": 13727,
+          "gated": false,
+          "license": "mit",
+          "last_modified": "2025-03-27",
+          "download_cmd": "huggingface-cli download deepseek-ai/DeepSeek-R1",
+          "origin": "live"
+        },
+        "modelscope": {
+          "repo_id": "deepseek-ai/DeepSeek-R1",
+          "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1",
+          "downloads": 932463,
+          "stars": 1482,
+          "license": "mit",
+          "last_modified": "2025-03-07",
+          "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-R1",
+          "origin": "live"
+        }
+      },
+      "badges": [
+        "2025传奇",
+        "开源可本地",
+        "历史归档"
       ]
     },
     {
@@ -6311,8 +6480,8 @@
         "performance_index": 63.9,
         "aa_overall": 40.2,
         "aa_official_rank": null,
-        "value_score": 68.7,
-        "speed_score": 81.1,
+        "value_score": 82.9,
+        "speed_score": 81.3,
         "sub_scores": {
           "arena": 62.1,
           "aa_intelligence": 57.5,
@@ -6396,12 +6565,12 @@
         "params_active_b": 4,
         "context_window_k": 1048,
         "api_pricing_usd_per_1m": {
-          "input": 0.15,
-          "output": 0.6
+          "input": 0.026,
+          "output": 0.26
         },
         "speed_tps": 210,
         "ttft_sec": 0.16,
-        "blended_price_usd_per_1m": 0.262
+        "blended_price_usd_per_1m": 0.085
       },
       "local_deploy": {
         "can_run_local": true,
@@ -6414,8 +6583,8 @@
         "modelscope": {
           "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "downloads": 66432,
-          "stars": 1497,
+          "downloads": 67164,
+          "stars": 1516,
           "license": "mit",
           "last_modified": "2026-11-10",
           "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -6426,158 +6595,6 @@
         "性价比之王",
         "百万上下文",
         "24G显存可跑"
-      ]
-    },
-    {
-      "id": "deepseek-r1-2025",
-      "name": "DeepSeek-R1",
-      "provider": "DeepSeek",
-      "region": "CN",
-      "release_date": "2025-01-20",
-      "is_archived": true,
-      "tier_column": "open_source",
-      "scores": {
-        "public_overall": 63.0,
-        "dev_overall": 64.0,
-        "performance_index": 66.1,
-        "aa_overall": 39.6,
-        "aa_official_rank": null,
-        "value_score": 54.4,
-        "speed_score": 28.1,
-        "sub_scores": {
-          "arena": 58.8,
-          "aa_intelligence": 56.3,
-          "reasoning": 68.9,
-          "coding": 77.3,
-          "chinese": 62.7,
-          "multimodal": null,
-          "office": 59.8
-        },
-        "raw_benchmarks": {
-          "arena": 1424.0,
-          "aa_intelligence": 39.6,
-          "reasoning": 86.51,
-          "coding": 84.36,
-          "chinese": 1391.9,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1424.0,
-            "origin": "live",
-            "matched": "DeepSeek-R1-0528"
-          },
-          "aa_intelligence": {
-            "value": 39.6,
-            "origin": "live",
-            "matched": "deepseek-r1"
-          },
-          "aa_aime": {
-            "value": 89.33,
-            "origin": "live",
-            "matched": "deepseek-r1"
-          },
-          "aa_math500": {
-            "value": 98.27,
-            "origin": "live",
-            "matched": "deepseek-r1"
-          },
-          "livebench_reasoning": {
-            "value": 86.51,
-            "origin": "cache"
-          },
-          "livecodebench_pass1": {
-            "value": 84.36,
-            "origin": "live",
-            "matched": "deepseek-reasoner"
-          },
-          "arena_chinese_elo": {
-            "value": 1391.9,
-            "origin": "live",
-            "matched": "deepseek-r1"
-          },
-          "openrouter": {
-            "origin": "live",
-            "matched": "deepseek/deepseek-r1-0528"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "2025 年引爆全球开源推理浪潮的一代神兽，现已由 DeepSeek-V4 系列接棒。",
-        "access_type": "direct_cn",
-        "has_free_tier": true,
-        "best_for": [
-          "2025 开源推理传奇",
-          "蒸馏本地部署"
-        ],
-        "official_url": "https://chat.deepseek.com"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "MIT",
-        "params_total_b": 671,
-        "params_active_b": 37,
-        "context_window_k": 163,
-        "api_pricing_usd_per_1m": {
-          "input": 0.5,
-          "output": 2.15
-        },
-        "speed_tps": 46,
-        "ttft_sec": 1.2,
-        "blended_price_usd_per_1m": 0.912
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 380,
-        "ollama_cmd": "ollama run deepseek-r1:671b",
-        "vllm_cmd": "vllm serve deepseek-ai/DeepSeek-R1 --tensor-parallel-size 8",
-        "distilled_variants": [
-          {
-            "name": "R1-Distill-32B",
-            "min_vram_gb_q4": 20,
-            "ollama_cmd": "ollama run deepseek-r1:32b"
-          },
-          {
-            "name": "R1-Distill-14B",
-            "min_vram_gb_q4": 10,
-            "ollama_cmd": "ollama run deepseek-r1:14b"
-          },
-          {
-            "name": "R1-Distill-8B",
-            "min_vram_gb_q4": 6,
-            "ollama_cmd": "ollama run deepseek-r1:8b"
-          }
-        ]
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "deepseek-ai/DeepSeek-R1",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "downloads_30d": 2081148,
-          "likes": 13725,
-          "gated": false,
-          "license": "mit",
-          "last_modified": "2025-03-27",
-          "download_cmd": "huggingface-cli download deepseek-ai/DeepSeek-R1",
-          "origin": "live"
-        },
-        "modelscope": {
-          "repo_id": "deepseek-ai/DeepSeek-R1",
-          "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1",
-          "downloads": 932196,
-          "stars": 1479,
-          "license": "mit",
-          "last_modified": "2025-03-07",
-          "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-R1",
-          "origin": "live"
-        }
-      },
-      "badges": [
-        "2025传奇",
-        "开源可本地",
-        "历史归档"
       ]
     },
     {
@@ -6594,8 +6611,8 @@
         "performance_index": 62.0,
         "aa_overall": 40.4,
         "aa_official_rank": null,
-        "value_score": 66.4,
-        "speed_score": 65.6,
+        "value_score": 65.4,
+        "speed_score": 66.0,
         "sub_scores": {
           "arena": 61.6,
           "aa_intelligence": 58.1,
@@ -6703,8 +6720,8 @@
         "performance_index": 58.0,
         "aa_overall": 43.2,
         "aa_official_rank": null,
-        "value_score": 42.3,
-        "speed_score": 50.8,
+        "value_score": 42.2,
+        "speed_score": 51.5,
         "sub_scores": {
           "arena": 68.8,
           "aa_intelligence": 64.3,
@@ -6815,8 +6832,8 @@
         "performance_index": 64.5,
         "aa_overall": 39.2,
         "aa_official_rank": null,
-        "value_score": 67.3,
-        "speed_score": 75.2,
+        "value_score": 66.1,
+        "speed_score": 75.5,
         "sub_scores": {
           "arena": 59.1,
           "aa_intelligence": 55.2,
@@ -6926,8 +6943,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3.6-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-          "downloads_30d": 3172998,
-          "likes": 3244,
+          "downloads_30d": 3226960,
+          "likes": 3245,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-11-07",
@@ -6937,8 +6954,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3.6-35B-A3B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3.6-35B-A3B",
-          "downloads": 708657,
-          "stars": 304,
+          "downloads": 728882,
+          "stars": 311,
           "license": "apache-2.0",
           "last_modified": "2026-11-07",
           "download_cmd": "modelscope download --model Qwen/Qwen3.6-35B-A3B",
@@ -6961,12 +6978,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 61.8,
-        "dev_overall": 62.4,
+        "dev_overall": 62.5,
         "performance_index": 62.9,
         "aa_overall": 45.8,
         "aa_official_rank": 39,
-        "value_score": 54.5,
-        "speed_score": 46.6,
+        "value_score": 54.2,
+        "speed_score": 47.4,
         "sub_scores": {
           "arena": 72.3,
           "aa_intelligence": 69.4,
@@ -7069,8 +7086,8 @@
         "huggingface": {
           "repo_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-          "downloads_30d": 412635,
-          "likes": 424,
+          "downloads_30d": 371266,
+          "likes": 427,
           "gated": false,
           "license": "other",
           "last_modified": "2026-08-24",
@@ -7098,8 +7115,8 @@
         "performance_index": 61.9,
         "aa_overall": 40.4,
         "aa_official_rank": null,
-        "value_score": 61.3,
-        "speed_score": 65.4,
+        "value_score": 60.5,
+        "speed_score": 65.8,
         "sub_scores": {
           "arena": 62.8,
           "aa_intelligence": 58.1,
@@ -7195,8 +7212,8 @@
         "modelscope": {
           "repo_id": "MiniMax/MiniMax-M3.1-Flash",
           "url": "https://modelscope.cn/models/MiniMax/MiniMax-M3.1-Flash",
-          "downloads": 11448,
-          "stars": 419,
+          "downloads": 11847,
+          "stars": 425,
           "license": "other",
           "last_modified": "2026-11-05",
           "download_cmd": "modelscope download --model MiniMax/MiniMax-M3.1-Flash",
@@ -7219,12 +7236,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 61.0,
-        "dev_overall": 64.6,
+        "dev_overall": 64.7,
         "performance_index": 67.9,
         "aa_overall": 40.5,
         "aa_official_rank": null,
-        "value_score": 45.6,
-        "speed_score": 36.4,
+        "value_score": 45.4,
+        "speed_score": 37.5,
         "sub_scores": {
           "arena": 43.4,
           "aa_intelligence": 58.5,
@@ -7345,8 +7362,8 @@
         "performance_index": 60.4,
         "aa_overall": 37.0,
         "aa_official_rank": 17,
-        "value_score": 59.4,
-        "speed_score": 71.4,
+        "value_score": 58.7,
+        "speed_score": 71.7,
         "sub_scores": {
           "arena": 65.0,
           "aa_intelligence": 50.8,
@@ -7468,8 +7485,8 @@
         "performance_index": 61.8,
         "aa_overall": 37.8,
         "aa_official_rank": null,
-        "value_score": 48.9,
-        "speed_score": 61.6,
+        "value_score": 48.5,
+        "speed_score": 62.1,
         "sub_scores": {
           "arena": 56.5,
           "aa_intelligence": 52.6,
@@ -7564,8 +7581,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3.5-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
-          "downloads_30d": 1427330,
-          "likes": 1095,
+          "downloads_30d": 1426303,
+          "likes": 1094,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-11-20",
@@ -7575,8 +7592,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3.5-27B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3.5-27B",
-          "downloads": 2063759,
-          "stars": 271,
+          "downloads": 2066206,
+          "stars": 273,
           "license": "apache-2.0",
           "last_modified": "2026-11-20",
           "download_cmd": "modelscope download --model Qwen/Qwen3.5-27B",
@@ -7599,12 +7616,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 59.8,
-        "dev_overall": 60.3,
+        "dev_overall": 60.4,
         "performance_index": 60.0,
         "aa_overall": 39.2,
         "aa_official_rank": null,
-        "value_score": 58.1,
-        "speed_score": 54.9,
+        "value_score": 57.6,
+        "speed_score": 55.6,
         "sub_scores": {
           "arena": 59.4,
           "aa_intelligence": 55.2,
@@ -7691,8 +7708,8 @@
         "modelscope": {
           "repo_id": "XingChen-AGI/Xing4.1-Preview",
           "url": "https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview",
-          "downloads": 48267,
-          "stars": 260,
+          "downloads": 48322,
+          "stars": 282,
           "license": null,
           "last_modified": "2026-12-09",
           "download_cmd": "modelscope download --model XingChen-AGI/Xing4.1-Preview",
@@ -7715,12 +7732,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 59.6,
-        "dev_overall": 61.0,
+        "dev_overall": 61.1,
         "performance_index": 60.9,
         "aa_overall": 37.2,
         "aa_official_rank": null,
         "value_score": 41.9,
-        "speed_score": 45.6,
+        "speed_score": 46.5,
         "sub_scores": {
           "arena": 58.5,
           "aa_intelligence": 51.3,
@@ -7824,12 +7841,12 @@
       "tier_column": "overseas_closed",
       "scores": {
         "public_overall": 59.5,
-        "dev_overall": 61.9,
+        "dev_overall": 62.0,
         "performance_index": 59.4,
         "aa_overall": 38.0,
         "aa_official_rank": 16,
-        "value_score": 43.8,
-        "speed_score": 55.8,
+        "value_score": 43.6,
+        "speed_score": 56.4,
         "sub_scores": {
           "arena": 68.3,
           "aa_intelligence": 53.1,
@@ -7918,8 +7935,8 @@
         "huggingface": {
           "repo_id": "Amazon-FMR/Ergo",
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "downloads_30d": 48112,
-          "likes": 3095,
+          "downloads_30d": 51784,
+          "likes": 3141,
           "gated": false,
           "license": "other",
           "last_modified": "2026-12-04",
@@ -7947,8 +7964,8 @@
         "performance_index": 63.2,
         "aa_overall": 40.8,
         "aa_official_rank": 42,
-        "value_score": 82.9,
-        "speed_score": 82.4,
+        "value_score": 84.6,
+        "speed_score": 82.6,
         "sub_scores": {
           "arena": 61.0,
           "aa_intelligence": 59.2,
@@ -8017,12 +8034,12 @@
         "params_active_b": 8,
         "context_window_k": 1048,
         "api_pricing_usd_per_1m": {
-          "input": 0.05,
-          "output": 0.16
+          "input": 0.02,
+          "output": 0.09
         },
         "speed_tps": 215,
         "ttft_sec": 0.16,
-        "blended_price_usd_per_1m": 0.078
+        "blended_price_usd_per_1m": 0.037
       },
       "local_deploy": {
         "can_run_local": true,
@@ -8048,12 +8065,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 58.6,
-        "dev_overall": 59.6,
+        "dev_overall": 59.7,
         "performance_index": 60.4,
         "aa_overall": 39.6,
         "aa_official_rank": null,
-        "value_score": 42.9,
-        "speed_score": 42.8,
+        "value_score": 42.8,
+        "speed_score": 43.7,
         "sub_scores": {
           "arena": 60.1,
           "aa_intelligence": 56.3,
@@ -8161,8 +8178,8 @@
         "performance_index": 59.5,
         "aa_overall": 38.6,
         "aa_official_rank": 27,
-        "value_score": 57.8,
-        "speed_score": 78.1,
+        "value_score": 57.2,
+        "speed_score": 78.3,
         "sub_scores": {
           "arena": 57.2,
           "aa_intelligence": 54.3,
@@ -8259,8 +8276,8 @@
         "huggingface": {
           "repo_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-          "downloads_30d": 47370,
-          "likes": 601,
+          "downloads_30d": 46512,
+          "likes": 602,
           "gated": false,
           "license": "mit",
           "last_modified": "2026-11-27",
@@ -8288,8 +8305,8 @@
         "performance_index": 60.4,
         "aa_overall": 39.4,
         "aa_official_rank": 42,
-        "value_score": 50.0,
-        "speed_score": 66.6,
+        "value_score": 53.4,
+        "speed_score": 67.0,
         "sub_scores": {
           "arena": 59.4,
           "aa_intelligence": 55.7,
@@ -8362,12 +8379,12 @@
         "params_active_b": 30,
         "context_window_k": 131,
         "api_pricing_usd_per_1m": {
-          "input": 0.3,
-          "output": 1.2
+          "input": 0.13,
+          "output": 0.9
         },
         "speed_tps": 140,
         "ttft_sec": 0.24,
-        "blended_price_usd_per_1m": 0.525
+        "blended_price_usd_per_1m": 0.323
       },
       "local_deploy": {
         "can_run_local": true,
@@ -8393,20 +8410,20 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 57.3,
-        "dev_overall": 60.6,
-        "performance_index": 62.1,
+        "dev_overall": 59.8,
+        "performance_index": 61.9,
         "aa_overall": 38.0,
         "aa_official_rank": null,
-        "value_score": 56.0,
-        "speed_score": 40.6,
+        "value_score": 55.1,
+        "speed_score": 41.6,
         "sub_scores": {
           "arena": 46.5,
           "aa_intelligence": 53.1,
-          "reasoning": 63.7,
-          "coding": 73.4,
-          "chinese": 58.1,
+          "reasoning": 77.1,
+          "coding": 57.6,
+          "chinese": 59.3,
           "multimodal": null,
-          "office": 54.6
+          "office": 55.0
         },
         "raw_benchmarks": {
           "arena": 1367.0,
@@ -8440,12 +8457,20 @@
           },
           "livebench_reasoning": {
             "value": 78.85,
-            "origin": "cache"
+            "reasoning": 80.58,
+            "math": 80.15,
+            "origin": "live",
+            "matched": "qwen3-235b-a22b-thinking"
           },
           "livecodebench_pass1": {
             "value": 80.38,
             "origin": "live",
             "matched": "Qwen/Qwen3-235B-A22B"
+          },
+          "livebench_coding": {
+            "value": 39.05,
+            "origin": "live",
+            "matched": "qwen3-235b-a22b-thinking"
           },
           "arena_chinese_elo": {
             "value": 1365.1,
@@ -8489,7 +8514,7 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-235B-A22B",
           "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B",
-          "downloads_30d": 186581,
+          "downloads_30d": 183116,
           "likes": 1122,
           "gated": false,
           "license": "apache-2.0",
@@ -8500,7 +8525,7 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-235B-A22B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-235B-A22B",
-          "downloads": 975057,
+          "downloads": 975609,
           "stars": 259,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
@@ -8527,8 +8552,8 @@
         "performance_index": 57.1,
         "aa_overall": 37.6,
         "aa_official_rank": null,
-        "value_score": 46.0,
-        "speed_score": 71.0,
+        "value_score": 45.8,
+        "speed_score": 71.4,
         "sub_scores": {
           "arena": 56.5,
           "aa_intelligence": 52.1,
@@ -8636,12 +8661,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 57.2,
-        "dev_overall": 57.9,
+        "dev_overall": 58.0,
         "performance_index": 57.2,
         "aa_overall": 37.8,
         "aa_official_rank": null,
-        "value_score": 52.1,
-        "speed_score": 74.2,
+        "value_score": 51.6,
+        "speed_score": 74.5,
         "sub_scores": {
           "arena": 57.2,
           "aa_intelligence": 52.6,
@@ -8751,8 +8776,8 @@
         "performance_index": 58.0,
         "aa_overall": 38.4,
         "aa_official_rank": 44,
-        "value_score": 50.4,
-        "speed_score": 60.5,
+        "value_score": 49.8,
+        "speed_score": 61.1,
         "sub_scores": {
           "arena": 57.8,
           "aa_intelligence": 53.8,
@@ -8853,8 +8878,8 @@
         "huggingface": {
           "repo_id": "google/gemma-4-31B-it",
           "url": "https://huggingface.co/google/gemma-4-31B-it",
-          "downloads_30d": 5185867,
-          "likes": 4477,
+          "downloads_30d": 5130229,
+          "likes": 4489,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-07-20",
@@ -8878,12 +8903,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 56.6,
-        "dev_overall": 60.5,
+        "dev_overall": 60.6,
         "performance_index": 58.3,
         "aa_overall": 38.6,
         "aa_official_rank": null,
-        "value_score": 50.8,
-        "speed_score": 74.2,
+        "value_score": 50.3,
+        "speed_score": 74.5,
         "sub_scores": {
           "arena": 57.2,
           "aa_intelligence": 54.3,
@@ -8971,8 +8996,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
           "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-          "downloads_30d": 1740361,
-          "likes": 1368,
+          "downloads_30d": 1717867,
+          "likes": 1372,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-12-03",
@@ -8982,8 +9007,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-          "downloads": 792327,
-          "stars": 207,
+          "downloads": 792627,
+          "stars": 211,
           "license": "apache-2.0",
           "last_modified": "2025-12-03",
           "download_cmd": "modelscope download --model Qwen/Qwen3-Coder-30B-A3B-Instruct",
@@ -9010,8 +9035,8 @@
         "performance_index": 56.6,
         "aa_overall": 37.2,
         "aa_official_rank": null,
-        "value_score": 49.4,
-        "speed_score": 78.4,
+        "value_score": 49.1,
+        "speed_score": 78.6,
         "sub_scores": {
           "arena": 55.6,
           "aa_intelligence": 51.3,
@@ -9113,12 +9138,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 56.1,
-        "dev_overall": 60.2,
+        "dev_overall": 60.3,
         "performance_index": 56.8,
         "aa_overall": 37.4,
         "aa_official_rank": null,
-        "value_score": 51.8,
-        "speed_score": 76.2,
+        "value_score": 51.1,
+        "speed_score": 76.5,
         "sub_scores": {
           "arena": 54.8,
           "aa_intelligence": 51.8,
@@ -9225,8 +9250,8 @@
         "performance_index": 56.2,
         "aa_overall": 42.6,
         "aa_official_rank": 44,
-        "value_score": 48.6,
-        "speed_score": 68.6,
+        "value_score": 48.3,
+        "speed_score": 69.0,
         "sub_scores": {
           "arena": 65.6,
           "aa_intelligence": 62.8,
@@ -9333,8 +9358,8 @@
         "huggingface": {
           "repo_id": "openai/gpt-oss-120b",
           "url": "https://huggingface.co/openai/gpt-oss-120b",
-          "downloads_30d": 1820930,
-          "likes": 5498,
+          "downloads_30d": 1804174,
+          "likes": 5508,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-08-26",
@@ -9344,8 +9369,8 @@
         "modelscope": {
           "repo_id": "openai-mirror/gpt-oss-120b",
           "url": "https://modelscope.cn/models/openai-mirror/gpt-oss-120b",
-          "downloads": 399152,
-          "stars": 104,
+          "downloads": 399846,
+          "stars": 105,
           "license": "apache-2.0",
           "last_modified": "2025-08-27",
           "download_cmd": "modelscope download --model openai-mirror/gpt-oss-120b",
@@ -9372,7 +9397,7 @@
         "performance_index": 55.7,
         "aa_overall": 36.4,
         "aa_official_rank": null,
-        "value_score": 52.4,
+        "value_score": 51.9,
         "speed_score": 85.5,
         "sub_scores": {
           "arena": 53.3,
@@ -9460,11 +9485,11 @@
         "huggingface": {
           "repo_id": "openbmb/MiniCPM5-15B-A2.5B",
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "downloads_30d": 42273,
-          "likes": 1292,
+          "downloads_30d": 48561,
+          "likes": 1331,
           "gated": false,
           "license": "apache-2.0",
-          "last_modified": "2026-12-03",
+          "last_modified": "2026-12-14",
           "download_cmd": "huggingface-cli download openbmb/MiniCPM5-15B-A2.5B",
           "origin": "live"
         }
@@ -9485,12 +9510,12 @@
       "tier_column": "domestic_closed",
       "scores": {
         "public_overall": 54.3,
-        "dev_overall": 56.5,
+        "dev_overall": 56.6,
         "performance_index": 54.7,
         "aa_overall": 33.4,
         "aa_official_rank": null,
-        "value_score": 45.8,
-        "speed_score": 58.7,
+        "value_score": 45.6,
+        "speed_score": 59.3,
         "sub_scores": {
           "arena": 49.9,
           "aa_intelligence": 46.5,
@@ -9586,8 +9611,8 @@
         "performance_index": 54.7,
         "aa_overall": 34.0,
         "aa_official_rank": null,
-        "value_score": 41.1,
-        "speed_score": 34.7,
+        "value_score": 41.0,
+        "speed_score": 35.5,
         "sub_scores": {
           "arena": 47.8,
           "aa_intelligence": 47.1,
@@ -9683,8 +9708,8 @@
         "performance_index": 56.5,
         "aa_overall": 36.8,
         "aa_official_rank": null,
-        "value_score": 54.9,
-        "speed_score": 81.8,
+        "value_score": 54.4,
+        "speed_score": 82.0,
         "sub_scores": {
           "arena": 54.3,
           "aa_intelligence": 50.6,
@@ -9771,8 +9796,8 @@
         "huggingface": {
           "repo_id": "openai/gpt-oss-20b",
           "url": "https://huggingface.co/openai/gpt-oss-20b",
-          "downloads_30d": 5498491,
-          "likes": 5320,
+          "downloads_30d": 5505292,
+          "likes": 5328,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-08-26",
@@ -9796,12 +9821,12 @@
       "tier_column": "edge_local",
       "scores": {
         "public_overall": 52.9,
-        "dev_overall": 57.5,
+        "dev_overall": 57.6,
         "performance_index": 54.7,
         "aa_overall": 36.0,
         "aa_official_rank": 44,
-        "value_score": 47.2,
-        "speed_score": 73.8,
+        "value_score": 46.2,
+        "speed_score": 74.1,
         "sub_scores": {
           "arena": 53.3,
           "aa_intelligence": 49.1,
@@ -9874,12 +9899,12 @@
         "params_active_b": 4,
         "context_window_k": 262,
         "api_pricing_usd_per_1m": {
-          "input": 0.068,
-          "output": 0.203
+          "input": 0.09,
+          "output": 0.27
         },
         "speed_tps": 176,
         "ttft_sec": 0.19,
-        "blended_price_usd_per_1m": 0.102
+        "blended_price_usd_per_1m": 0.135
       },
       "local_deploy": {
         "can_run_local": true,
@@ -9892,8 +9917,8 @@
         "huggingface": {
           "repo_id": "google/gemma-4-26B-A4B-it",
           "url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
-          "downloads_30d": 3377702,
-          "likes": 1908,
+          "downloads_30d": 3239369,
+          "likes": 1919,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-07-20",
@@ -9921,8 +9946,8 @@
         "performance_index": 54.8,
         "aa_overall": 36.0,
         "aa_official_rank": 18,
-        "value_score": 45.1,
-        "speed_score": 80.6,
+        "value_score": 44.9,
+        "speed_score": 80.8,
         "sub_scores": {
           "arena": 53.8,
           "aa_intelligence": 49.1,
@@ -10015,123 +10040,6 @@
       ]
     },
     {
-      "id": "cohere-command-a-plus",
-      "name": "Command A Plus",
-      "provider": "Cohere",
-      "region": "OTHER",
-      "release_date": "2026-09-22",
-      "is_archived": false,
-      "tier_column": "open_source",
-      "scores": {
-        "public_overall": 51.6,
-        "dev_overall": 51.4,
-        "performance_index": 50.9,
-        "aa_overall": 40.2,
-        "aa_official_rank": 42,
-        "value_score": 39.6,
-        "speed_score": 50.5,
-        "sub_scores": {
-          "arena": 61.0,
-          "aa_intelligence": 57.5,
-          "reasoning": 47.2,
-          "coding": 45.7,
-          "chinese": 50.2,
-          "multimodal": null,
-          "office": 56.3
-        },
-        "raw_benchmarks": {
-          "arena": 1432.0,
-          "aa_intelligence": 40.2,
-          "reasoning": 37.33,
-          "coding": 33.67,
-          "chinese": 85.6,
-          "multimodal": null,
-          "office": null
-        },
-        "benchmark_details": {
-          "arena_elo": {
-            "value": 1432.0,
-            "origin": "cache"
-          },
-          "aa_intelligence": {
-            "value": 40.2,
-            "origin": "live",
-            "matched": null
-          },
-          "livebench_reasoning": {
-            "value": 37.33,
-            "origin": "cache"
-          },
-          "coding_cached": {
-            "value": 33.67,
-            "origin": "cache"
-          },
-          "chinese_cached": {
-            "value": 85.6,
-            "origin": "cache"
-          },
-          "openrouter": {
-            "origin": "live",
-            "matched": "cohere/command-a-plus"
-          }
-        },
-        "is_preliminary": false
-      },
-      "consumer_meta": {
-        "one_liner": "Cohere 2026 企业级 RAG 与多语种检索开放权重旗舰，引用溯源与文档问答极其严谨。",
-        "access_type": "proxy_needed",
-        "has_free_tier": true,
-        "best_for": [
-          "企业级 RAG",
-          "多语种检索",
-          "严谨引用溯源"
-        ],
-        "not_for": [
-          "多模态看图任务"
-        ],
-        "official_url": "https://coral.cohere.com"
-      },
-      "dev_meta": {
-        "is_open_weights": true,
-        "license": "CC-BY-NC-4.0",
-        "params_total_b": 111,
-        "params_active_b": 111,
-        "context_window_k": 192,
-        "api_pricing_usd_per_1m": {
-          "input": 0.3,
-          "output": 1.5
-        },
-        "speed_tps": 94,
-        "ttft_sec": 0.45,
-        "blended_price_usd_per_1m": 0.6
-      },
-      "local_deploy": {
-        "can_run_local": true,
-        "min_vram_gb_q4": 62,
-        "ollama_cmd": "ollama run command-a:plus",
-        "vllm_cmd": "vllm serve CohereLabs/command-a-plus-05-2026-bf16 --tensor-parallel-size 2",
-        "distilled_variants": []
-      },
-      "hub_resources": {
-        "huggingface": {
-          "repo_id": "CohereLabs/command-a-plus-05-2026-bf16",
-          "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16",
-          "downloads_30d": 16774,
-          "likes": 142,
-          "gated": false,
-          "license": "apache-2.0",
-          "last_modified": "2026-06-15",
-          "download_cmd": "huggingface-cli download CohereLabs/command-a-plus-05-2026-bf16",
-          "origin": "live"
-        }
-      },
-      "badges": [
-        "企业RAG王者",
-        "64G显存可跑",
-        "开源可本地"
-      ]
-    },
-    {
       "id": "nvidia-nemotron-3-super",
       "name": "Nemotron 3 Super 120B",
       "provider": "NVIDIA",
@@ -10146,7 +10054,7 @@
         "aa_overall": 41.0,
         "aa_official_rank": null,
         "value_score": 39.8,
-        "speed_score": 65.7,
+        "speed_score": 66.1,
         "sub_scores": {
           "arena": 62.1,
           "aa_intelligence": 59.8,
@@ -10237,8 +10145,8 @@
         "huggingface": {
           "repo_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
-          "downloads_30d": 740097,
-          "likes": 431,
+          "downloads_30d": 742225,
+          "likes": 432,
           "gated": false,
           "license": "other",
           "last_modified": "2026-08-25",
@@ -10267,7 +10175,7 @@
         "aa_overall": 32.4,
         "aa_official_rank": null,
         "value_score": 40.6,
-        "speed_score": 83.0,
+        "speed_score": 83.1,
         "sub_scores": {
           "arena": 45.9,
           "aa_intelligence": 45.3,
@@ -10371,8 +10279,8 @@
         "performance_index": 55.0,
         "aa_overall": 36.2,
         "aa_official_rank": null,
-        "value_score": 44.5,
-        "speed_score": 70.5,
+        "value_score": 44.4,
+        "speed_score": 70.9,
         "sub_scores": {
           "arena": 40.6,
           "aa_intelligence": 49.6,
@@ -10478,12 +10386,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 49.5,
-        "dev_overall": 49.1,
+        "dev_overall": 49.2,
         "performance_index": 49.2,
         "aa_overall": 33.2,
         "aa_official_rank": null,
-        "value_score": 37.0,
-        "speed_score": 37.2,
+        "value_score": 37.2,
+        "speed_score": 38.3,
         "sub_scores": {
           "arena": 49.4,
           "aa_intelligence": 46.1,
@@ -10573,8 +10481,8 @@
         "huggingface": {
           "repo_id": "deepseek-ai/DeepSeek-V3-0324",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324",
-          "downloads_30d": 117876,
-          "likes": 3145,
+          "downloads_30d": 115412,
+          "likes": 3146,
           "gated": false,
           "license": "mit",
           "last_modified": "2025-03-27",
@@ -10584,7 +10492,7 @@
         "modelscope": {
           "repo_id": "deepseek-ai/DeepSeek-V3-0324",
           "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3-0324",
-          "downloads": 37242,
+          "downloads": 37493,
           "stars": 310,
           "license": "mit",
           "last_modified": "2025-03-25",
@@ -10611,8 +10519,8 @@
         "performance_index": 47.7,
         "aa_overall": 28.0,
         "aa_official_rank": 26,
-        "value_score": 37.7,
-        "speed_score": 79.2,
+        "value_score": 38.0,
+        "speed_score": 79.4,
         "sub_scores": {
           "arena": 52.0,
           "aa_intelligence": 40.6,
@@ -10725,8 +10633,8 @@
         "performance_index": 49.7,
         "aa_overall": 31.8,
         "aa_official_rank": null,
-        "value_score": 39.5,
-        "speed_score": 79.7,
+        "value_score": 39.6,
+        "speed_score": 79.9,
         "sub_scores": {
           "arena": 44.6,
           "aa_intelligence": 44.6,
@@ -10799,12 +10707,12 @@
         "params_active_b": 9,
         "context_window_k": 262,
         "api_pricing_usd_per_1m": {
-          "input": 0.085,
-          "output": 0.125
+          "input": 0.079,
+          "output": 0.116
         },
         "speed_tps": 196,
         "ttft_sec": 0.14,
-        "blended_price_usd_per_1m": 0.095
+        "blended_price_usd_per_1m": 0.088
       },
       "local_deploy": {
         "can_run_local": true,
@@ -10817,8 +10725,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3.5-9B",
           "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
-          "downloads_30d": 4448386,
-          "likes": 2478,
+          "downloads_30d": 4442813,
+          "likes": 2492,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-03-02",
@@ -10828,8 +10736,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3.5-9B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3.5-9B",
-          "downloads": 3589015,
-          "stars": 364,
+          "downloads": 3595954,
+          "stars": 369,
           "license": "apache-2.0",
           "last_modified": "2026-07-18",
           "download_cmd": "modelscope download --model Qwen/Qwen3.5-9B",
@@ -10840,6 +10748,127 @@
         "8G显存可跑",
         "开源可本地",
         "端侧神U"
+      ]
+    },
+    {
+      "id": "cohere-command-a-plus",
+      "name": "Command A Plus",
+      "provider": "Cohere",
+      "region": "OTHER",
+      "release_date": "2026-09-22",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 47.6,
+        "dev_overall": 46.2,
+        "performance_index": 45.2,
+        "aa_overall": 40.2,
+        "aa_official_rank": 42,
+        "value_score": 36.9,
+        "speed_score": 51.3,
+        "sub_scores": {
+          "arena": 61.0,
+          "aa_intelligence": 57.5,
+          "reasoning": 39.4,
+          "coding": 35.0,
+          "chinese": 49.4,
+          "multimodal": null,
+          "office": 56.0
+        },
+        "raw_benchmarks": {
+          "arena": 1432.0,
+          "aa_intelligence": 40.2,
+          "reasoning": 37.33,
+          "coding": 33.67,
+          "chinese": 85.6,
+          "multimodal": null,
+          "office": null
+        },
+        "benchmark_details": {
+          "arena_elo": {
+            "value": 1432.0,
+            "origin": "cache"
+          },
+          "aa_intelligence": {
+            "value": 40.2,
+            "origin": "live",
+            "matched": null
+          },
+          "livebench_reasoning": {
+            "value": 37.33,
+            "reasoning": 33.08,
+            "math": 45.54,
+            "origin": "live",
+            "matched": "command-a-03-2025"
+          },
+          "livebench_coding": {
+            "value": 33.67,
+            "origin": "live",
+            "matched": "command-a-03-2025"
+          },
+          "chinese_cached": {
+            "value": 85.6,
+            "origin": "cache"
+          },
+          "openrouter": {
+            "origin": "live",
+            "matched": "cohere/command-a-plus"
+          }
+        },
+        "is_preliminary": false
+      },
+      "consumer_meta": {
+        "one_liner": "Cohere 2026 企业级 RAG 与多语种检索开放权重旗舰，引用溯源与文档问答极其严谨。",
+        "access_type": "proxy_needed",
+        "has_free_tier": true,
+        "best_for": [
+          "企业级 RAG",
+          "多语种检索",
+          "严谨引用溯源"
+        ],
+        "not_for": [
+          "多模态看图任务"
+        ],
+        "official_url": "https://coral.cohere.com"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": "CC-BY-NC-4.0",
+        "params_total_b": 111,
+        "params_active_b": 111,
+        "context_window_k": 192,
+        "api_pricing_usd_per_1m": {
+          "input": 0.3,
+          "output": 1.5
+        },
+        "speed_tps": 94,
+        "ttft_sec": 0.45,
+        "blended_price_usd_per_1m": 0.6
+      },
+      "local_deploy": {
+        "can_run_local": true,
+        "min_vram_gb_q4": 62,
+        "ollama_cmd": "ollama run command-a:plus",
+        "vllm_cmd": "vllm serve CohereLabs/command-a-plus-05-2026-bf16 --tensor-parallel-size 2",
+        "distilled_variants": []
+      },
+      "hub_resources": {
+        "huggingface": {
+          "repo_id": "CohereLabs/command-a-plus-05-2026-bf16",
+          "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16",
+          "downloads_30d": 16389,
+          "likes": 142,
+          "gated": false,
+          "license": "apache-2.0",
+          "last_modified": "2026-06-15",
+          "download_cmd": "huggingface-cli download CohereLabs/command-a-plus-05-2026-bf16",
+          "origin": "live"
+        }
+      },
+      "badges": [
+        "企业RAG王者",
+        "64G显存可跑",
+        "开源可本地"
       ]
     },
     {
@@ -10856,8 +10885,8 @@
         "performance_index": 50.2,
         "aa_overall": 31.0,
         "aa_official_rank": null,
-        "value_score": 39.2,
-        "speed_score": 59.9,
+        "value_score": 39.4,
+        "speed_score": 60.5,
         "sub_scores": {
           "arena": 33.9,
           "aa_intelligence": 43.6,
@@ -10944,8 +10973,8 @@
         "huggingface": {
           "repo_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
           "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
-          "downloads_30d": 21604,
-          "likes": 535,
+          "downloads_30d": 21836,
+          "likes": 536,
           "gated": true,
           "license": "other",
           "last_modified": "2025-05-22",
@@ -10978,12 +11007,12 @@
       "tier_column": "edge_local",
       "scores": {
         "public_overall": 46.6,
-        "dev_overall": 48.3,
+        "dev_overall": 48.4,
         "performance_index": 47.7,
         "aa_overall": 31.5,
         "aa_official_rank": null,
-        "value_score": 37.4,
-        "speed_score": 56.5,
+        "value_score": 37.5,
+        "speed_score": 57.2,
         "sub_scores": {
           "arena": 42.1,
           "aa_intelligence": 44.2,
@@ -11076,8 +11105,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-32B",
           "url": "https://huggingface.co/Qwen/Qwen3-32B",
-          "downloads_30d": 4441665,
-          "likes": 767,
+          "downloads_30d": 4395397,
+          "likes": 769,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
@@ -11087,8 +11116,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-32B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-32B",
-          "downloads": 5221271,
-          "stars": 440,
+          "downloads": 5239101,
+          "stars": 448,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
           "download_cmd": "modelscope download --model Qwen/Qwen3-32B",
@@ -11110,12 +11139,12 @@
       "tier_column": "edge_local",
       "scores": {
         "public_overall": 45.8,
-        "dev_overall": 48.1,
+        "dev_overall": 48.2,
         "performance_index": 45.9,
         "aa_overall": 28.4,
         "aa_official_rank": null,
-        "value_score": 37.8,
-        "speed_score": 59.1,
+        "value_score": 38.1,
+        "speed_score": 59.7,
         "sub_scores": {
           "arena": 44.9,
           "aa_intelligence": 40.9,
@@ -11203,8 +11232,8 @@
         "huggingface": {
           "repo_id": "google/gemma-3-27b-it",
           "url": "https://huggingface.co/google/gemma-3-27b-it",
-          "downloads_30d": 200147,
-          "likes": 2087,
+          "downloads_30d": 208877,
+          "likes": 2090,
           "gated": true,
           "license": "gemma",
           "last_modified": "2025-03-21",
@@ -11214,7 +11243,7 @@
         "modelscope": {
           "repo_id": "LLM-Research/gemma-3-27b-it",
           "url": "https://modelscope.cn/models/LLM-Research/gemma-3-27b-it",
-          "downloads": 159837,
+          "downloads": 159855,
           "stars": 57,
           "license": "gemma",
           "last_modified": "2025-03-21",
@@ -11241,8 +11270,8 @@
         "performance_index": 48.0,
         "aa_overall": 30.2,
         "aa_official_rank": null,
-        "value_score": 38.2,
-        "speed_score": 83.6,
+        "value_score": 38.4,
+        "speed_score": 83.7,
         "sub_scores": {
           "arena": 42.5,
           "aa_intelligence": 42.6,
@@ -11342,12 +11371,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 43.7,
-        "dev_overall": 46.3,
+        "dev_overall": 46.4,
         "performance_index": 43.5,
         "aa_overall": 30.7,
         "aa_official_rank": null,
-        "value_score": 36.9,
-        "speed_score": 52.8,
+        "value_score": 37.0,
+        "speed_score": 53.5,
         "sub_scores": {
           "arena": null,
           "aa_intelligence": 43.1,
@@ -11429,8 +11458,8 @@
         "huggingface": {
           "repo_id": "thinkingmachines/Inkling-2-Small",
           "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-          "downloads_30d": 237976,
-          "likes": 737,
+          "downloads_30d": 238404,
+          "likes": 743,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-11-20",
@@ -11440,8 +11469,8 @@
         "modelscope": {
           "repo_id": "thinkingmachines/Inkling-2-Small",
           "url": "https://modelscope.cn/models/thinkingmachines/Inkling-2-Small",
-          "downloads": 1008,
-          "stars": 140,
+          "downloads": 1034,
+          "stars": 143,
           "license": "apache-2.0",
           "last_modified": "2026-11-21",
           "download_cmd": "modelscope download --model thinkingmachines/Inkling-2-Small",
@@ -11470,7 +11499,7 @@
         "performance_index": 46.4,
         "aa_overall": 28.6,
         "aa_official_rank": null,
-        "value_score": 38.7,
+        "value_score": 38.9,
         "speed_score": 86.5,
         "sub_scores": {
           "arena": 39.4,
@@ -11554,8 +11583,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
           "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
-          "downloads_30d": 16903175,
-          "likes": 1087,
+          "downloads_30d": 16865576,
+          "likes": 1093,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-09-17",
@@ -11565,8 +11594,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-4B-Instruct-2507",
-          "downloads": 824999,
-          "stars": 131,
+          "downloads": 825747,
+          "stars": 135,
           "license": "apache-2.0",
           "last_modified": "2025-09-17",
           "download_cmd": "modelscope download --model Qwen/Qwen3-4B-Instruct-2507",
@@ -11593,7 +11622,7 @@
         "performance_index": 45.3,
         "aa_overall": 27.8,
         "aa_official_rank": null,
-        "value_score": 38.9,
+        "value_score": 39.0,
         "speed_score": 86.8,
         "sub_scores": {
           "arena": 38.4,
@@ -11677,8 +11706,8 @@
         "huggingface": {
           "repo_id": "Nanbeige/Nanbeige4.3-3B",
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "downloads_30d": 8899,
-          "likes": 1218,
+          "downloads_30d": 10420,
+          "likes": 1479,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-12-11",
@@ -11688,8 +11717,8 @@
         "modelscope": {
           "repo_id": "nanbeige/Nanbeige4.3-3B",
           "url": "https://modelscope.cn/models/nanbeige/Nanbeige4.3-3B",
-          "downloads": 639,
-          "stars": 149,
+          "downloads": 742,
+          "stars": 184,
           "license": "apache-2.0",
           "last_modified": "2026-12-12",
           "download_cmd": "modelscope download --model nanbeige/Nanbeige4.3-3B",
@@ -11717,7 +11746,7 @@
         "aa_overall": 26.8,
         "aa_official_rank": null,
         "value_score": 30.2,
-        "speed_score": 49.9,
+        "speed_score": 50.7,
         "sub_scores": {
           "arena": 33.7,
           "aa_intelligence": 38.9,
@@ -11826,8 +11855,8 @@
         "performance_index": 44.9,
         "aa_overall": 26.5,
         "aa_official_rank": null,
-        "value_score": 37.2,
-        "speed_score": 67.9,
+        "value_score": 37.4,
+        "speed_score": 68.3,
         "sub_scores": {
           "arena": 34.5,
           "aa_intelligence": 38.5,
@@ -11914,8 +11943,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-14B",
           "url": "https://huggingface.co/Qwen/Qwen3-14B",
-          "downloads_30d": 12745537,
-          "likes": 575,
+          "downloads_30d": 12686084,
+          "likes": 577,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
@@ -11925,8 +11954,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-14B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-14B",
-          "downloads": 1284782,
-          "stars": 139,
+          "downloads": 1286681,
+          "stars": 142,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
           "download_cmd": "modelscope download --model Qwen/Qwen3-14B",
@@ -11952,7 +11981,7 @@
         "performance_index": 44.7,
         "aa_overall": 27.4,
         "aa_official_rank": null,
-        "value_score": 38.6,
+        "value_score": 38.7,
         "speed_score": 86.3,
         "sub_scores": {
           "arena": 37.7,
@@ -12040,8 +12069,8 @@
         "huggingface": {
           "repo_id": "google/cellgemma-e4b",
           "url": "https://huggingface.co/google/cellgemma-e4b",
-          "downloads_30d": 24367,
-          "likes": 943,
+          "downloads_30d": 25406,
+          "likes": 978,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-12-01",
@@ -12051,8 +12080,8 @@
         "modelscope": {
           "repo_id": "google/cellgemma-e4b",
           "url": "https://modelscope.cn/models/google/cellgemma-e4b",
-          "downloads": 4025,
-          "stars": 122,
+          "downloads": 4149,
+          "stars": 132,
           "license": "apache-2.0",
           "last_modified": "2026-12-01",
           "download_cmd": "modelscope download --model google/cellgemma-e4b",
@@ -12079,8 +12108,8 @@
         "performance_index": 44.0,
         "aa_overall": 25.4,
         "aa_official_rank": null,
-        "value_score": 38.1,
-        "speed_score": 69.6,
+        "value_score": 38.2,
+        "speed_score": 70.0,
         "sub_scores": {
           "arena": 27.7,
           "aa_intelligence": 37.7,
@@ -12164,8 +12193,8 @@
         "huggingface": {
           "repo_id": "microsoft/phi-4",
           "url": "https://huggingface.co/microsoft/phi-4",
-          "downloads_30d": 225248,
-          "likes": 2336,
+          "downloads_30d": 232124,
+          "likes": 2337,
           "gated": false,
           "license": "mit",
           "last_modified": "2026-07-14",
@@ -12175,7 +12204,7 @@
         "modelscope": {
           "repo_id": "LLM-Research/phi-4",
           "url": "https://modelscope.cn/models/LLM-Research/phi-4",
-          "downloads": 8440,
+          "downloads": 8448,
           "stars": 27,
           "license": "mit",
           "last_modified": "2026-07-21",
@@ -12203,7 +12232,7 @@
         "aa_overall": 27.6,
         "aa_official_rank": null,
         "value_score": 34.3,
-        "speed_score": 53.4,
+        "speed_score": 54.1,
         "sub_scores": {
           "arena": 29.2,
           "aa_intelligence": 39.8,
@@ -12287,8 +12316,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
           "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
-          "downloads_30d": 417751,
-          "likes": 2218,
+          "downloads_30d": 418933,
+          "likes": 2220,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-01-12",
@@ -12298,8 +12327,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
           "url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-32B-Instruct",
-          "downloads": 326141,
-          "stars": 166,
+          "downloads": 326595,
+          "stars": 167,
           "license": "apache-2.0",
           "last_modified": "2025-03-07",
           "download_cmd": "modelscope download --model Qwen/Qwen2.5-Coder-32B-Instruct",
@@ -12321,12 +12350,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 37.9,
-        "dev_overall": 40.3,
+        "dev_overall": 40.4,
         "performance_index": 40.2,
         "aa_overall": 23.2,
         "aa_official_rank": null,
-        "value_score": 31.5,
-        "speed_score": 31.7,
+        "value_score": 31.6,
+        "speed_score": 33.1,
         "sub_scores": {
           "arena": 32.4,
           "aa_intelligence": 36.2,
@@ -12406,7 +12435,7 @@
         "huggingface": {
           "repo_id": "mistralai/Mistral-Large-Instruct-2407",
           "url": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2407",
-          "downloads_30d": 3462,
+          "downloads_30d": 3473,
           "likes": 874,
           "gated": true,
           "license": "other",
@@ -12417,7 +12446,7 @@
         "modelscope": {
           "repo_id": "mistralai/Mistral-Large-Instruct-2407",
           "url": "https://modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407",
-          "downloads": 76835,
+          "downloads": 76836,
           "stars": 33,
           "license": "other",
           "last_modified": "2025-07-28",
@@ -12444,7 +12473,7 @@
         "performance_index": 40.1,
         "aa_overall": 22.8,
         "aa_official_rank": null,
-        "value_score": 39.0,
+        "value_score": 39.2,
         "speed_score": 87.2,
         "sub_scores": {
           "arena": 33.5,
@@ -12528,8 +12557,8 @@
         "huggingface": {
           "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-          "downloads_30d": 35541,
-          "likes": 104,
+          "downloads_30d": 41537,
+          "likes": 112,
           "gated": false,
           "license": "other",
           "last_modified": "2026-12-04",
@@ -12553,12 +12582,12 @@
       "tier_column": "edge_local",
       "scores": {
         "public_overall": 36.3,
-        "dev_overall": 43.1,
+        "dev_overall": 43.2,
         "performance_index": 39.4,
         "aa_overall": 22.0,
         "aa_official_rank": null,
-        "value_score": 38.4,
-        "speed_score": 77.1,
+        "value_score": 38.5,
+        "speed_score": 77.4,
         "sub_scores": {
           "arena": 30.8,
           "aa_intelligence": 34.6,
@@ -12636,8 +12665,8 @@
         "huggingface": {
           "repo_id": "Qwen/Qwen3-8B",
           "url": "https://huggingface.co/Qwen/Qwen3-8B",
-          "downloads_30d": 5301858,
-          "likes": 1568,
+          "downloads_30d": 5334320,
+          "likes": 1571,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
@@ -12647,8 +12676,8 @@
         "modelscope": {
           "repo_id": "Qwen/Qwen3-8B",
           "url": "https://modelscope.cn/models/Qwen/Qwen3-8B",
-          "downloads": 9323911,
-          "stars": 540,
+          "downloads": 9326873,
+          "stars": 548,
           "license": "apache-2.0",
           "last_modified": "2025-07-26",
           "download_cmd": "modelscope download --model Qwen/Qwen3-8B",
@@ -12674,8 +12703,8 @@
         "performance_index": 32.2,
         "aa_overall": 20.1,
         "aa_official_rank": null,
-        "value_score": 38.0,
-        "speed_score": 73.3,
+        "value_score": 37.7,
+        "speed_score": 73.7,
         "sub_scores": {
           "arena": null,
           "aa_intelligence": 33.1,
@@ -12738,12 +12767,12 @@
         "params_active_b": 3.4,
         "context_window_k": 1048,
         "api_pricing_usd_per_1m": {
-          "input": 0.06,
-          "output": 0.24
+          "input": 0.075,
+          "output": 0.3
         },
         "speed_tps": 178,
         "ttft_sec": 0.21,
-        "blended_price_usd_per_1m": 0.105
+        "blended_price_usd_per_1m": 0.131
       },
       "local_deploy": {
         "can_run_local": true,
@@ -12756,8 +12785,8 @@
         "huggingface": {
           "repo_id": "thinkingmachines/Inkling-2-Mini",
           "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "downloads_30d": 451582,
-          "likes": 4321,
+          "downloads_30d": 468384,
+          "likes": 4391,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-12-11",
@@ -12786,7 +12815,7 @@
         "performance_index": 31.7,
         "aa_overall": 14.2,
         "aa_official_rank": null,
-        "value_score": 37.5,
+        "value_score": 37.8,
         "speed_score": 86.0,
         "sub_scores": {
           "arena": 26.1,
@@ -12871,8 +12900,8 @@
         "huggingface": {
           "repo_id": "meta-llama/Llama-3.2-3B-Instruct",
           "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
-          "downloads_30d": 578382,
-          "likes": 3202,
+          "downloads_30d": 577929,
+          "likes": 3206,
           "gated": true,
           "license": "llama3.2",
           "last_modified": "2024-10-24",
@@ -12882,8 +12911,8 @@
         "modelscope": {
           "repo_id": "LLM-Research/Llama-3.2-3B-Instruct",
           "url": "https://modelscope.cn/models/LLM-Research/Llama-3.2-3B-Instruct",
-          "downloads": 74485,
-          "stars": 48,
+          "downloads": 74573,
+          "stars": 53,
           "license": "llama3.2",
           "last_modified": "2025-02-26",
           "download_cmd": "modelscope download --model LLM-Research/Llama-3.2-3B-Instruct",
@@ -12910,7 +12939,7 @@
         "aa_overall": 12.9,
         "aa_official_rank": null,
         "value_score": 35.6,
-        "speed_score": 45.3,
+        "speed_score": 46.2,
         "sub_scores": {
           "arena": null,
           "aa_intelligence": 30.3,
@@ -12992,8 +13021,8 @@
         "huggingface": {
           "repo_id": "thinkingmachines/Inkling-Small",
           "url": "https://huggingface.co/thinkingmachines/Inkling-Small",
-          "downloads_30d": 113993,
-          "likes": 435,
+          "downloads_30d": 104494,
+          "likes": 438,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-07-31",
@@ -13017,12 +13046,12 @@
       "tier_column": "open_source",
       "scores": {
         "public_overall": 28.3,
-        "dev_overall": 30.8,
+        "dev_overall": 30.9,
         "performance_index": 27.9,
         "aa_overall": 12.5,
         "aa_official_rank": null,
         "value_score": 32.9,
-        "speed_score": 33.2,
+        "speed_score": 34.6,
         "sub_scores": {
           "arena": null,
           "aa_intelligence": 28.9,
@@ -13103,8 +13132,8 @@
         "huggingface": {
           "repo_id": "thinkingmachines/Inkling",
           "url": "https://huggingface.co/thinkingmachines/Inkling",
-          "downloads_30d": 140686,
-          "likes": 1893,
+          "downloads_30d": 128593,
+          "likes": 1894,
           "gated": false,
           "license": "apache-2.0",
           "last_modified": "2026-07-23",
@@ -13117,6 +13146,88 @@
         "Apache 2.0",
         "原生多模态",
         "可调思考强度"
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek-V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "region": "CN",
+      "release_date": "2026-12-14",
+      "is_archived": false,
+      "tier_column": "open_source",
+      "scores": {
+        "public_overall": 5.0,
+        "dev_overall": 6.0,
+        "performance_index": 0.0,
+        "aa_overall": 0.0,
+        "aa_official_rank": null,
+        "value_score": 0.0,
+        "speed_score": 30.7,
+        "sub_scores": {
+          "arena": null,
+          "aa_intelligence": null,
+          "reasoning": null,
+          "coding": null,
+          "chinese": null,
+          "multimodal": null,
+          "office": null
+        },
+        "raw_benchmarks": {
+          "arena": null,
+          "aa_intelligence": null,
+          "reasoning": null,
+          "coding": null,
+          "chinese": null,
+          "multimodal": null,
+          "office": null
+        },
+        "benchmark_details": {
+          "openrouter": {
+            "origin": "live",
+            "matched": "deepseek/deepseek-v4.1-flash-1214"
+          }
+        },
+        "is_preliminary": true
+      },
+      "consumer_meta": {
+        "one_liner": "DeepSeek 2026-12-14 更新的 V4.1 Flash 快照，面向编程智能体与 computer use，支持并行工具调用，手动入榜文案待复核。",
+        "access_type": "direct_cn",
+        "has_free_tier": true,
+        "best_for": [
+          "编程智能体",
+          "工具调用",
+          "国内直连",
+          "极致性价比"
+        ],
+        "not_for": [
+          "旗舰级深度推理"
+        ],
+        "official_url": "https://chat.deepseek.com"
+      },
+      "dev_meta": {
+        "is_open_weights": true,
+        "license": null,
+        "params_total_b": null,
+        "params_active_b": null,
+        "context_window_k": 1048,
+        "api_pricing_usd_per_1m": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "speed_tps": null,
+        "ttft_sec": null,
+        "blended_price_usd_per_1m": 0.262
+      },
+      "local_deploy": {
+        "can_run_local": false,
+        "min_vram_gb_q4": null,
+        "distilled_variants": []
+      },
+      "hub_resources": {},
+      "badges": [
+        "新入榜待复核",
+        "国内直连"
       ]
     }
   ]

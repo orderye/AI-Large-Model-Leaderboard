@@ -6139,3 +6139,58 @@ models:
     distilled_variants: []
   badges:
   - 新入榜待复核
+- id: deepseek-v4.1-flash-1214
+  name: DeepSeek-V4.1 Flash 1214
+  provider: DeepSeek
+  release_date: '2026-12-14'
+  tier_column: open_source
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - deepseek-v4.1-flash-1214
+    openrouter:
+    - deepseek/deepseek-v4.1-flash-1214
+    aa:
+    - deepseek-v4.1-flash-1214
+    arena:
+    - deepseek-v4.1-flash-1214
+    livebench:
+    - deepseek-v4.1-flash-1214
+    swebench:
+    - deepseek-v4.1-flash-1214
+    livecodebench:
+    - deepseek-v4.1-flash-1214
+    chinese:
+    - deepseek-v4.1-flash-1214
+    multimodal:
+    - deepseek-v4.1-flash-1214
+  consumer_meta:
+    one_liner: DeepSeek 2026-12-14 更新的 V4.1 Flash 快照，面向编程智能体与 computer use，支持并行工具调用，手动入榜文案待复核。
+    access_type: direct_cn
+    has_free_tier: true
+    best_for:
+    - 编程智能体
+    - 工具调用
+    - 国内直连
+    - 极致性价比
+    not_for:
+    - 旗舰级深度推理
+    official_url: https://chat.deepseek.com
+  dev_meta:
+    is_open_weights: true
+    license: null
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.15
+      output: 0.6
+    speed_tps: null
+    ttft_sec: null
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 新入榜待复核
+  - 国内直连
