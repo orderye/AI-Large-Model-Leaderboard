@@ -210,6 +210,14 @@
 
 /* 玻璃材质：只用于顶栏浮岛 / 工具栏 / 弹窗浮层，不用于普通卡片 */
 @layer components {
+.glass-header {
+  background: rgba(247, 247, 245, 0.94);
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+}
+.dark .glass-header {
+  background: rgba(17, 17, 16, 0.94);
+}
 .glass {
   background: var(--glass-bg);
   backdrop-filter: blur(16px) saturate(1.4);

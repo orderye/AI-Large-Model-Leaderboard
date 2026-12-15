@@ -42,8 +42,8 @@ interface HeaderBarProps {
 const VIEW_TABS: Array<{ key: ViewLayout; label: string; icon: ReactNode }> = [
   { key: 'ladder', label: '四列天梯', icon: <LayoutGrid className="h-3.5 w-3.5" /> },
   { key: 'ranking', label: 'AA 综合榜', icon: <Trophy className="h-3.5 w-3.5" /> },
-  { key: 'us_ranking', label: '美国榜', icon: <span aria-hidden="true">🇺🇸</span> },
-  { key: 'cn_ranking', label: '中国榜', icon: <span aria-hidden="true">🇨🇳</span> },
+  { key: 'us_ranking', label: '美国榜', icon: <span aria-hidden="true" className="rounded-sm bg-surface-4 px-1 font-mono text-xs leading-4 font-semibold text-ink-3">US</span> },
+  { key: 'cn_ranking', label: '中国榜', icon: <span aria-hidden="true" className="rounded-sm bg-surface-4 px-1 font-mono text-xs leading-4 font-semibold text-ink-3">CN</span> },
 ];
 
 export function HeaderBar({
@@ -76,7 +76,7 @@ export function HeaderBar({
 
   return (
     <header
-      className={`glass sticky top-0 z-30 border-b border-line-2 transition-shadow duration-160 ${
+      className={`glass-header sticky top-0 z-30 border-b border-line-2 transition-shadow duration-160 ${
         scrolled ? 'shadow-sm' : 'shadow-none'
       }`}
     >
@@ -214,10 +214,11 @@ export function HeaderBar({
           <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
             {viewLayout === 'ladder' ? (
               <div className="relative min-w-0 flex-1">
-                <div className="no-scrollbar -mx-1 flex min-w-[200px] items-center gap-1 overflow-x-auto px-1 py-0.5">
-                  <span className="mr-1 shrink-0 text-xs font-medium text-ink-3">
+                <div className="flex min-w-[200px] items-center gap-2 py-0.5">
+                  <span className="shrink-0 text-xs font-medium text-ink-3">
                     评测维度
                   </span>
+                  <div className="no-scrollbar inline-flex max-w-full flex-nowrap items-center gap-0.5 overflow-x-auto rounded-full border border-line-1 bg-surface-3 p-1">
                   {DIMENSIONS.map((dim) => {
                     const active = dim.key === dimension;
                     return (
@@ -228,14 +229,14 @@ export function HeaderBar({
                         aria-pressed={active}
                         className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap ${
                           active
-                            ? 'bg-ink-1 text-surface-1 shadow-2xs'
-                            : 'text-ink-2 hover:bg-hover-soft hover:text-ink-1'
+                            ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                            : 'text-ink-3 hover:bg-hover-soft hover:text-ink-1'
                         }`}
                       >
                         {dim.key === 'aa_intelligence' && (
                           <span
                             className={`h-1.5 w-1.5 rounded-full ${
-                              active ? 'bg-surface-1/70' : 'bg-ai'
+                              active ? 'bg-ink-1' : 'bg-slate-400'
                             }`}
                           />
                         )}
@@ -243,6 +244,7 @@ export function HeaderBar({
                       </button>
                     );
                   })}
+                  </div>
                 </div>
                 <div className="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-surface-1 to-transparent sm:hidden" />
               </div>
