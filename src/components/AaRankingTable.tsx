@@ -103,7 +103,7 @@ export function AaRankingTable({
   const scopeMeta =
     scope === 'US'
       ? {
-          title: '🇺🇸 美国大模型综合排行榜',
+          title: '美国大模型综合排行榜',
           subtitle:
             '覆盖 OpenAI · Anthropic · Google · xAI · Meta · NVIDIA · Amazon · IBM 现行模型',
           bannerGradient: 'bg-surface-2',
@@ -112,7 +112,7 @@ export function AaRankingTable({
         }
       : scope === 'CN'
         ? {
-            title: '🇨🇳 中国大模型综合排行榜',
+            title: '中国大模型综合排行榜',
             subtitle:
               '覆盖 阿里云通义 · DeepSeek · 智谱 · Kimi · 豆包 · 腾讯混元 · MiniMax · 阶跃 · 百度 · 小米 · 蚂蚁百灵 · 讯飞 · 商汤 · 面壁 · 美团',
             bannerGradient: 'bg-surface-2',
@@ -198,19 +198,19 @@ export function AaRankingTable({
 
   const podiumStyles = [
     {
-      medal: '🥇',
+      medal: '1',
       label: 'NO.1 领跑旗舰',
       ring: 'border-ink-1/35 bg-surface-card shadow-sm',
       scoreCls: 'text-ink-1',
     },
     {
-      medal: '🥈',
+      medal: '2',
       label: 'NO.2 顶尖主力',
       ring: 'border-line-strong bg-surface-card',
       scoreCls: 'text-ink-1',
     },
     {
-      medal: '🥉',
+      medal: '3',
       label: 'NO.3 梯队前三',
       ring: 'border-line-1 bg-surface-2',
       scoreCls: 'text-ink-1',
@@ -336,10 +336,10 @@ export function AaRankingTable({
                         </div>
                         <div className="mt-0.5 text-xs text-ink-3">
                           {model.region === 'US'
-                            ? '🇺🇸 '
+                            ? 'US · '
                             : model.region === 'CN'
-                              ? '🇨🇳 '
-                              : '🌍 '}
+                              ? 'CN · '
+                              : '全球 · '}
                           {model.provider} ·{' '}
                           <span className="font-mono tabular-nums">
                             {formatPriceCompact(getBlendedPrice(model))}
@@ -560,10 +560,10 @@ export function AaRankingTable({
                       <div className="mt-0.5 flex items-center gap-2 text-xs text-ink-3">
                         <span>
                           {model.region === 'US'
-                            ? '🇺🇸 '
+                            ? 'US · '
                             : model.region === 'CN'
-                              ? '🇨🇳 '
-                              : '🌍 '}
+                              ? 'CN · '
+                              : '全球 · '}
                           {model.provider}
                         </span>
                         <span className="text-stone-300 dark:text-slate-600">·</span>
@@ -733,7 +733,7 @@ export function AaRankingTable({
           {/* 底部水印栏 */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line-1 bg-surface-2 px-6 py-2.5 text-xs text-ink-3">
             <span>
-              点击表头可按任意指标升降序重排 · 点击模型行查看六维雷达图与 HF / 魔搭下载命令 · 🟢 表示来自 Artificial Analysis 实时抓取
+              点击表头可按任意指标升降序重排 · 点击模型行查看六维雷达图与 HF / 魔搭下载命令 · 圆点表示来自 Artificial Analysis 实时抓取
             </span>
             <span className="font-mono text-xs tabular-nums text-ink-3">
               AI 大模型天梯榜 · {scopeMeta.watermark} · {updatedDate}

@@ -68,7 +68,7 @@ export function FilterToolbar({
         </div>
       )}
 
-      <div className="relative max-sm:min-w-0 max-sm:flex-1">
+      <div className="relative max-sm:min-w-[168px] max-sm:flex-1">
         <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-ink-3" />
         <input
           type="search"
@@ -76,7 +76,7 @@ export function FilterToolbar({
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="搜索模型或厂商"
           aria-label="搜索模型、厂商或标签"
-          className="h-9 w-full min-w-0 flex-1 rounded-md border border-line-control bg-surface-card py-1 pr-7 pl-8 text-xs text-ink-1 placeholder:text-ink-4 outline-none transition-[width,border-color] duration-160 hover:border-line-hover focus:border-ink-1 sm:w-44 sm:flex-none sm:focus:w-56 [&::-webkit-search-cancel-button]:appearance-none"
+          className="h-9 w-full min-w-0 flex-1 rounded-md border border-line-control bg-surface-card py-1 pr-7 pl-8 text-xs text-ink-1 placeholder:text-ink-4 outline-none transition-[width,border-color] duration-160 hover:border-line-hover focus:border-ink-1 sm:w-52 sm:flex-none sm:focus:w-64 [&::-webkit-search-cancel-button]:appearance-none"
         />
         {searchQuery && (
           <button

@@ -54,13 +54,13 @@ export function OverviewBar({
 }: OverviewBarProps) {
   const [updatedDate, ...updatedRest] = updatedAt.split(' ');
   const auditLabel =
-    auditPassed === true ? 'audit 通过' : auditPassed === false ? 'audit 未通过' : 'audit 未知';
+    auditPassed === true ? '通过' : auditPassed === false ? '未通过' : '未知';
   return (
     <section
       aria-label="榜单概览"
       className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8"
     >
-      <div className="grid grid-cols-2 gap-4 lg:gap-6">
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
         <StatCard
           dotClass="bg-slate-400"
           label="在册模型"
@@ -94,17 +94,11 @@ export function OverviewBar({
         <StatCard
           dotClass={auditPassed ? 'bg-success' : 'bg-danger'}
           label="审核状态"
-          sub={scoringVersion ? `评分版本 ${scoringVersion}` : '评分版本未标注'}
+          sub={scoringVersion ? `audit · 评分版本 ${scoringVersion}` : 'audit · 评分版本未标注'}
         >
-          <span
-            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 align-middle text-base font-semibold ${
-              auditPassed
-                ? 'bg-success-soft text-emerald-700 dark:text-emerald-300'
-                : 'bg-danger-soft text-rose-700 dark:text-rose-300'
-            }`}
-          >
+          <span className="inline-flex items-center gap-2.5">
             <span
-              className={`h-2 w-2 rounded-full ${auditPassed ? 'bg-success' : 'bg-danger'}`}
+              className={`h-2.5 w-2.5 shrink-0 rounded-full ${auditPassed ? 'bg-success' : 'bg-danger'}`}
               aria-hidden="true"
             />
             {auditLabel}
