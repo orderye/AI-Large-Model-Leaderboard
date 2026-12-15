@@ -94,42 +94,42 @@ export interface TierBandConfig {
   textClass: string;
 }
 
-/** 天梯色带：色相与 getTierGrade 徽标保持一致（S+ 琥珀 / S 玫红 / A+ 紫 / A 天蓝 / B 翠绿） */
+/** 天梯色带（Tone）：中性墨色明度阶，分数越高底色越深，不靠色相 */
 export const TIER_BANDS: TierBandConfig[] = [
   {
     from: 100,
     to: GRADE_THRESHOLDS.sPlus,
     label: 'S+ 旗舰',
-    bgClass: 'bg-amber-500/[0.055] dark:bg-amber-400/[0.065]',
-    textClass: 'text-amber-700 dark:text-amber-300',
+    bgClass: 'bg-slate-900/[0.05] dark:bg-white/[0.055]',
+    textClass: 'text-ink-1',
   },
   {
     from: GRADE_THRESHOLDS.sPlus,
     to: GRADE_THRESHOLDS.s,
     label: 'S 顶尖',
-    bgClass: 'bg-rose-500/[0.045] dark:bg-rose-400/[0.05]',
-    textClass: 'text-rose-700 dark:text-rose-300',
+    bgClass: 'bg-slate-900/[0.035] dark:bg-white/[0.04]',
+    textClass: 'text-ink-2',
   },
   {
     from: GRADE_THRESHOLDS.s,
     to: GRADE_THRESHOLDS.aPlus,
     label: 'A+ 优秀',
-    bgClass: 'bg-violet-500/[0.04] dark:bg-violet-400/[0.05]',
-    textClass: 'text-violet-700 dark:text-violet-300',
+    bgClass: 'bg-slate-900/[0.025] dark:bg-white/[0.03]',
+    textClass: 'text-ink-2',
   },
   {
     from: GRADE_THRESHOLDS.aPlus,
     to: GRADE_THRESHOLDS.a,
     label: 'A 主流',
     bgClass: 'bg-transparent',
-    textClass: 'text-sky-700 dark:text-sky-300',
+    textClass: 'text-ink-3',
   },
   {
     from: GRADE_THRESHOLDS.a,
     to: GRADE_THRESHOLDS.b,
     label: 'B 甜点',
-    bgClass: 'bg-emerald-500/[0.035] dark:bg-emerald-400/[0.04]',
-    textClass: 'text-emerald-700 dark:text-emerald-300',
+    bgClass: 'bg-slate-900/[0.018] dark:bg-white/[0.022]',
+    textClass: 'text-ink-3',
   },
 ];
 
@@ -141,31 +141,31 @@ export function getTierGrade(score: number): {
     return {
       grade: 'S+',
       colorClass:
-        'text-amber-700 bg-amber-50 border-amber-300 dark:text-amber-300 dark:bg-amber-500/15 dark:border-amber-400/35',
+        'text-surface-1 bg-ink-1 border-transparent',
     };
   if (score >= GRADE_THRESHOLDS.s)
     return {
       grade: 'S',
       colorClass:
-        'text-rose-700 bg-rose-50 border-rose-300 dark:text-rose-300 dark:bg-rose-500/15 dark:border-rose-400/35',
+        'text-ink-1 bg-surface-4 border-line-strong',
     };
   if (score >= GRADE_THRESHOLDS.aPlus)
     return {
       grade: 'A+',
       colorClass:
-        'text-violet-700 bg-violet-50 border-violet-300 dark:text-violet-300 dark:bg-violet-500/15 dark:border-violet-400/35',
+        'text-ink-1 bg-surface-3 border-line-strong',
     };
   if (score >= GRADE_THRESHOLDS.a)
     return {
       grade: 'A',
       colorClass:
-        'text-sky-700 bg-sky-50 border-sky-300 dark:text-sky-300 dark:bg-sky-500/15 dark:border-sky-400/35',
+        'text-ink-2 bg-surface-3 border-line-1',
     };
   if (score >= GRADE_THRESHOLDS.b)
     return {
       grade: 'B',
       colorClass:
-        'text-emerald-700 bg-emerald-50 border-emerald-300 dark:text-emerald-300 dark:bg-emerald-500/15 dark:border-emerald-400/35',
+        'text-ink-2 bg-surface-2 border-line-1',
     };
   return {
     grade: 'C',

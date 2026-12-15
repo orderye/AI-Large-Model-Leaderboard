@@ -76,27 +76,25 @@ export function HeaderBar({
 
   return (
     <header
-      className={`sticky top-0 z-30 border-b border-line-1 bg-surface-2/95 supports-[backdrop-filter]:bg-surface-2/90 backdrop-blur-xl transition-shadow duration-300 ${
-        scrolled
-          ? 'shadow-[0_10px_28px_-20px_rgba(74,64,44,0.45)] dark:shadow-[0_12px_30px_-18px_rgba(0,0,0,0.9)]'
-          : 'shadow-none'
+      className={`glass sticky top-0 z-30 border-b border-line-2 transition-shadow duration-160 ${
+        scrolled ? 'shadow-sm' : 'shadow-none'
       }`}
     >
-      <div className="mx-auto max-w-[1440px] px-3 py-2 sm:px-6 sm:py-2.5">
+      <div className="mx-auto max-w-[1440px] px-4 py-2 sm:px-8 sm:py-3">
         {/* 第一行：品牌 + 主导航视图切换 + 模式/主题/工具栏 */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           {/* 左侧：品牌标识 */}
           <div className="flex items-center gap-2.5">
             <div className="leading-tight">
               <div className="flex items-center gap-1.5">
-                <h1 className="text-[16px] font-extrabold tracking-tight text-ink-1">
+                <h1 className="text-[16px] font-semibold tracking-tight text-ink-1">
                   AI 大模型天梯榜
                 </h1>
-                <span className="rounded-full bg-rust-soft px-2 py-0.5 font-mono text-[10px] font-bold text-rust">
+                <span className="rounded-full bg-accent-soft px-2 py-0.5 font-mono text-xs font-semibold text-ink-2">
                   2026
                 </span>
               </div>
-              <p className="hidden text-[11px] text-ink-3 sm:block">
+              <p className="hidden text-xs text-ink-3 sm:block">
                 实时多源评测 · 同步于{' '}
                 <span className="font-mono tabular-nums text-ink-2">
                   {updatedDate}
@@ -120,8 +118,8 @@ export function HeaderBar({
                   aria-current={active ? 'page' : undefined}
                   className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ${
                     active
-                      ? 'bg-surface-1 text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-white/12 dark:text-white dark:ring-white/10'
-                      : 'text-ink-3 hover:text-ink-1 dark:hover:text-white'
+                      ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                      : 'text-ink-3 hover:bg-hover-soft hover:text-ink-1'
                   }`}
                 >
                   {tab.icon}
@@ -146,7 +144,7 @@ export function HeaderBar({
                 onClick={() => onModeChange('consumer')}
                 className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'consumer'
-                    ? 'bg-surface-1 text-emerald-700 shadow-2xs ring-1 ring-emerald-500/25 dark:bg-emerald-500/20 dark:text-emerald-300 dark:ring-emerald-400/30'
+                    ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
                     : 'text-ink-3 hover:text-ink-1'
                 }`}
               >
@@ -161,7 +159,7 @@ export function HeaderBar({
                 onClick={() => onModeChange('dev')}
                 className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'dev'
-                    ? 'bg-surface-1 text-sky-700 shadow-2xs ring-1 ring-sky-500/25 dark:bg-sky-500/20 dark:text-sky-300 dark:ring-sky-400/30'
+                    ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
                     : 'text-ink-3 hover:text-ink-1'
                 }`}
               >
@@ -175,19 +173,19 @@ export function HeaderBar({
               onClick={onToggleTheme}
               aria-label={theme === 'dark' ? '切换为日间模式' : '切换为夜间模式'}
               title={theme === 'dark' ? '切换为日间模式' : '切换为夜间模式'}
-              className="pressable inline-flex h-8 w-8 items-center justify-center rounded-full border border-line-1 bg-surface-1 text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
+              className="pressable inline-flex h-9 w-9 items-center justify-center rounded-full border border-line-1 bg-surface-card text-ink-2 shadow-xs hover:bg-hover-soft hover:text-ink-1"
             >
               {theme === 'dark' ? (
-                <Sun className="h-3.5 w-3.5 text-amber-400" />
+                <Sun className="h-4 w-4" />
               ) : (
-                <Moon className="h-3.5 w-3.5 text-indigo-600" />
+                <Moon className="h-4 w-4" />
               )}
             </button>
 
             <button
               type="button"
               onClick={onOpenMethodology}
-              className="pressable inline-flex h-8 items-center gap-1.5 rounded-full border border-line-1 bg-surface-1 px-3 text-xs font-medium text-ink-2 shadow-2xs hover:text-ink-1 dark:hover:bg-white/[0.08] dark:hover:text-white"
+              className="pressable inline-flex h-9 items-center gap-1.5 rounded-full border border-line-1 bg-surface-card px-3 text-xs font-medium text-ink-2 shadow-xs hover:bg-hover-soft hover:text-ink-1"
             >
               <BookOpen className="h-3.5 w-3.5 opacity-75" />
               <span className="hidden lg:inline">算法</span>
@@ -197,7 +195,7 @@ export function HeaderBar({
               type="button"
               onClick={onExportImage}
               disabled={isExporting}
-              className="pressable inline-flex h-8 items-center gap-1.5 rounded-full bg-ink-1 px-3.5 text-xs font-semibold text-surface-1 shadow-xs hover:opacity-85 disabled:cursor-wait disabled:opacity-60"
+              className="pressable inline-flex h-9 items-center gap-1.5 rounded-full bg-ink-1 px-4 text-xs font-semibold text-surface-1 shadow-xs hover:opacity-85 disabled:cursor-wait disabled:opacity-60"
             >
               {isExporting ? (
                 <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -217,7 +215,7 @@ export function HeaderBar({
             {viewLayout === 'ladder' ? (
               <div className="relative min-w-0 flex-1">
                 <div className="no-scrollbar -mx-1 flex min-w-[200px] items-center gap-1 overflow-x-auto px-1 py-0.5">
-                  <span className="mr-1 shrink-0 text-[11px] font-medium text-ink-3">
+                  <span className="mr-1 shrink-0 text-xs font-medium text-ink-3">
                     评测维度
                   </span>
                   {DIMENSIONS.map((dim) => {
@@ -231,13 +229,13 @@ export function HeaderBar({
                         className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap ${
                           active
                             ? 'bg-ink-1 text-surface-1 shadow-2xs'
-                            : 'text-ink-2 hover:bg-surface-3 hover:text-ink-1'
+                            : 'text-ink-2 hover:bg-hover-soft hover:text-ink-1'
                         }`}
                       >
                         {dim.key === 'aa_intelligence' && (
                           <span
                             className={`h-1.5 w-1.5 rounded-full ${
-                              active ? 'bg-indigo-400 dark:bg-indigo-600' : 'bg-indigo-500'
+                              active ? 'bg-surface-1/70' : 'bg-ai'
                             }`}
                           />
                         )}
@@ -246,7 +244,7 @@ export function HeaderBar({
                     );
                   })}
                 </div>
-                <div className="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-surface-2 to-transparent sm:hidden" />
+                <div className="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-surface-1 to-transparent sm:hidden" />
               </div>
             ) : (
               <div className="flex-1" />
@@ -274,7 +272,7 @@ export function HeaderBar({
             </div>
           </div>
           {!anchorModel && (
-            <p className="mt-1.5 hidden max-w-[92%] truncate text-[10.5px] text-ink-3/90 xl:block">
+            <p className="mt-1.5 hidden max-w-[92%] truncate text-xs text-ink-3/90 xl:block">
               {activeDimConfig?.description}
             </p>
           )}

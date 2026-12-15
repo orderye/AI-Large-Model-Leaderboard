@@ -6,6 +6,7 @@ interface RadarSeries {
   stroke: string;
   fill: string;
   dotColor: string;
+  dashed?: boolean;
 }
 
 interface RadarChartProps {
@@ -56,8 +57,8 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
               key={lvl}
               points={pts}
               fill="none"
-              className="stroke-slate-300 dark:stroke-slate-700/80"
-              strokeWidth={lvl === 100 ? 1.2 : 0.85}
+              className="stroke-slate-200 dark:stroke-slate-800"
+              strokeWidth={1}
               strokeDasharray={lvl === 100 ? undefined : '3 3'}
             />
           );
@@ -79,7 +80,7 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
                 y1={cy}
                 x2={end.x}
                 y2={end.y}
-                className="stroke-slate-300/90 dark:stroke-slate-700/80"
+                className="stroke-slate-200 dark:stroke-slate-800"
                 strokeWidth={1}
               />
               <text
@@ -87,7 +88,7 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
                 y={labelPos.y}
                 textAnchor={anchor}
                 dominantBaseline="middle"
-                className="fill-slate-700 text-[11px] font-semibold dark:fill-slate-300"
+                className="text-xs font-medium [fill:var(--ink-3)]"
               >
                 {axis.label}
               </text>
@@ -101,7 +102,7 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
             key={lvl}
             x={cx + 4}
             y={cy - (lvl / 100) * radius + 3}
-            className="fill-slate-400 text-[9px] font-mono dark:fill-slate-500"
+            className="text-xs font-mono tabular-nums [fill:var(--ink-4)]"
           >
             {lvl}
           </text>
@@ -121,7 +122,8 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
                 points={pts}
                 fill={s.fill}
                 stroke={s.stroke}
-                strokeWidth={2}
+                strokeWidth={s.dashed ? 1.5 : 2}
+                strokeDasharray={s.dashed ? '5 4' : undefined}
                 strokeLinejoin="round"
               />
               {AXES.map((axis, idx) => {
@@ -133,8 +135,8 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
                     cx={p.x}
                     cy={p.y}
                     r={rawVal === null ? 2.5 : 3.5}
-                    fill={rawVal === null ? '#716854' : s.dotColor}
-                    className="stroke-white dark:stroke-slate-900"
+                    fill={rawVal === null ? '#a1a09a' : s.dotColor}
+                    className="[stroke:var(--surface-card)]"
                     strokeWidth={1.3}
                   />
                 );
@@ -149,7 +151,7 @@ export function RadarChart({ series, size = 260 }: RadarChartProps) {
           {series.map((s) => (
             <div
               key={s.label}
-              className="flex items-center gap-1.5 text-slate-700 dark:text-slate-200"
+              className="flex items-center gap-1.5 text-ink-2"
             >
               <span
                 className="inline-block h-2.5 w-2.5 rounded-full"

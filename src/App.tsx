@@ -140,7 +140,7 @@ export default function App() {
       const dataUrl = await toPng(exportRef.current, {
         cacheBust: true,
         pixelRatio: 2,
-        backgroundColor: theme === 'dark' ? '#161a11' : '#f3efe4',
+        backgroundColor: theme === 'dark' ? '#111110' : '#f7f7f5',
       });
       const link = document.createElement('a');
       const exportTag = viewLayout === 'ladder' ? dimension : viewLayout;
@@ -161,14 +161,14 @@ export default function App() {
       <div className="min-h-screen" role="status" aria-label="正在加载天梯榜数据">
         {/* 顶栏骨架 */}
         <div className="border-b border-line-1 bg-surface-2/85">
-          <div className="mx-auto max-w-[1440px] px-3 py-2 sm:px-6 sm:py-2.5">
+          <div className="mx-auto max-w-[1440px] px-4 py-2 sm:px-8 sm:py-3">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="space-y-2">
-                <div className="skeleton h-4 w-40 rounded" />
-                <div className="skeleton h-3 w-56 rounded" />
+                <div className="skeleton h-4 w-40 rounded-sm" />
+                <div className="skeleton h-3 w-56 rounded-sm" />
               </div>
-              <div className="skeleton h-8 w-64 rounded-xl" />
-              <div className="skeleton h-8 w-44 rounded-xl" />
+              <div className="skeleton h-8 w-64 rounded-md" />
+              <div className="skeleton h-8 w-44 rounded-md" />
             </div>
             <div className="mt-3 flex gap-2 overflow-hidden">
               {Array.from({ length: 7 }).map((_, i) => (
@@ -183,20 +183,20 @@ export default function App() {
         </div>
 
         {/* 天梯画布骨架 */}
-        <div className="mx-auto max-w-[1440px] px-4 py-4 sm:px-6">
-          <div className="rounded-2xl border border-line-1 bg-surface-1 p-4">
+        <div className="mx-auto max-w-[1440px] px-4 py-6 sm:px-8">
+          <div className="rounded-xl border border-line-1 bg-surface-1 p-5">
             <div className="mb-4 flex items-center justify-between">
-              <div className="skeleton h-6 w-56 rounded" />
-              <div className="skeleton h-4 w-28 rounded" />
+              <div className="skeleton h-6 w-56 rounded-sm" />
+              <div className="skeleton h-4 w-28 rounded-sm" />
             </div>
             <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {Array.from({ length: 4 }).map((_, c) => (
                 <div key={c} className="space-y-3">
-                  <div className="skeleton h-5 w-24 rounded" />
+                  <div className="skeleton h-5 w-24 rounded-sm" />
                   {Array.from({ length: c === 0 ? 5 : 4 }).map((_, i) => (
                     <div
                       key={i}
-                      className="skeleton h-[84px] rounded-xl"
+                      className="skeleton h-[84px] rounded-md"
                       style={{ animationDelay: `${(c * 4 + i) * 50}ms` }}
                     />
                   ))}
@@ -213,7 +213,7 @@ export default function App() {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-3 p-6 text-center">
         <AlertTriangle className="h-10 w-10 text-amber-500 dark:text-amber-400" />
-        <h1 className="text-lg font-bold text-slate-900 dark:text-white">
+        <h1 className="text-lg font-semibold text-ink-1">
           数据加载失败
         </h1>
         <p className="max-w-md text-sm text-ink-3">
