@@ -86,11 +86,11 @@ export function LadderBoard({
   const isDark = theme === 'dark';
 
   return (
-    <main className="mx-auto max-w-[1440px] px-4 py-4 pb-28 sm:px-6">
+    <main className="mx-auto max-w-[1440px] px-4 py-6 pb-28 sm:px-8">
       <div className="relative">
         {/* 移动端横向滚动提示：右缘渐隐，滑动后不再压住卡片 */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-8 rounded-r-2xl bg-gradient-to-l from-surface-1/95 to-transparent lg:hidden" />
-        <div className="animate-fade-in overflow-x-auto rounded-[24px] border border-line-1 bg-surface-1 shadow-[0_6px_24px_rgba(74,64,44,0.05)] transition-colors dark:shadow-[0_14px_44px_rgba(0,0,0,0.5)]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-8 rounded-r-xl bg-gradient-to-l from-surface-1/95 to-transparent lg:hidden" />
+        <div className="animate-fade-in overflow-x-auto rounded-xl border border-line-1 bg-surface-1 shadow-xs transition-colors">
         {/* 可导出的完整一图流容器 */}
         <div
           ref={exportRef}
@@ -99,10 +99,10 @@ export function LadderBoard({
           {/* 海报顶部信息带 */}
           <div className="flex items-center justify-between border-b border-line-1 bg-surface-2 px-6 py-3.5">
             <div className="flex items-center gap-3">
-              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 font-mono text-[11px] font-bold text-accent ring-1 ring-indigo-500/20 dark:ring-indigo-400/25">
+              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 font-mono text-xs font-semibold text-ink-2 ring-1 ring-line-1">
                 LLM LADDER 2026
               </span>
-              <span className="text-[15px] font-extrabold tracking-tight text-ink-1">
+              <span className="text-base font-semibold tracking-tight text-ink-1">
                 {dimConfig?.label}天梯图
               </span>
               <span className="text-xs text-ink-3">
@@ -114,7 +114,7 @@ export function LadderBoard({
             </div>
             <div className="flex items-center gap-3 text-xs text-ink-3">
               {anchorModel && (
-                <span className="text-amber-700 dark:text-amber-300">
+                <span className="font-medium text-ink-1">
                   100% 基准: <strong>{anchorModel.name}</strong>
                 </span>
               )}
@@ -127,10 +127,10 @@ export function LadderBoard({
           {/* 列头：左侧刻度尺头 + 4 大阵营列头 */}
           <div className="grid grid-cols-[92px_repeat(4,minmax(0,1fr))] border-b border-line-1 bg-surface-2">
             <div className="flex flex-col items-center justify-center gap-0.5 border-r border-line-1 py-3">
-              <span className="font-mono text-[10px] font-bold tracking-[0.12em] text-ink-3">
+              <span className="font-mono text-xs font-semibold tracking-[0.12em] text-ink-3">
                 SCORE
               </span>
-              <span className="font-mono text-[10px] tabular-nums text-ink-3/80">
+              <span className="font-mono text-xs tabular-nums text-ink-3/80">
                 0–100
               </span>
             </div>
@@ -146,16 +146,16 @@ export function LadderBoard({
                   className={`pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r ${col.glowClass}`}
                 />
                 <div className="flex items-center justify-between gap-2">
-                  <h2 className={`text-[13.5px] font-extrabold tracking-tight ${col.accentClass}`}>
+                  <h2 className={`text-sm font-semibold tracking-tight ${col.accentClass}`}>
                     {col.label}
                   </h2>
                   <span
-                    className={`rounded-full border px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums ${col.badgeClass}`}
+                    className={`rounded-full border px-1.5 py-0.5 font-mono text-xs font-semibold tabular-nums ${col.badgeClass}`}
                   >
                     {layout.columns[col.key].length}
                   </span>
                 </div>
-                <p className="mt-0.5 truncate text-[11px] text-ink-3">
+                <p className="mt-0.5 truncate text-xs text-ink-3">
                   {col.subtitle}
                 </p>
               </div>
@@ -214,9 +214,9 @@ export function LadderBoard({
               {anchorModel && anchorY !== null && (
                 <div
                   style={{ top: `${anchorY}px` }}
-                  className="animate-fade-in absolute inset-x-0 z-20 border-t-2 border-dashed border-amber-500/90 dark:border-amber-400/80"
+                  className="animate-fade-in absolute inset-x-0 z-20 border-t border-dashed border-ink-1/60"
                 >
-                  <span className="absolute -top-5 right-3 rounded-md bg-amber-500 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow dark:bg-amber-400 dark:text-slate-950">
+                  <span className="absolute -top-5 right-3 rounded-sm bg-ink-1 px-2 py-0.5 font-mono text-xs font-semibold text-surface-1 shadow-xs">
                     ⚓ 100% 基准线 · {anchorModel.name} ({anchorScore?.toFixed(1)})
                   </span>
                 </div>
@@ -226,7 +226,7 @@ export function LadderBoard({
               {hoveredPositioned && (
                 <div
                   style={{ top: `${hoveredPositioned.idealY}px` }}
-                  className="absolute inset-x-0 z-20 border-t border-indigo-500/75 transition-[top] duration-150 dark:border-indigo-400/70 motion-reduce:transition-none"
+                  className="absolute inset-x-0 z-20 border-t border-ink-1/50 transition-[top] duration-110 motion-reduce:transition-none"
                 />
               )}
             </div>
@@ -246,7 +246,7 @@ export function LadderBoard({
                     className="absolute inset-x-0 -translate-y-1/2 flex items-center justify-end pr-2.5"
                   >
                     {isMajor ? (
-                      <span className="font-mono text-[11px] font-semibold tabular-nums text-ink-3">
+                      <span className="font-mono text-xs font-semibold tabular-nums text-ink-3">
                         {scoreTick}
                       </span>
                     ) : (
@@ -273,7 +273,7 @@ export function LadderBoard({
                   <span
                     key={band.label}
                     style={{ top: `${y}px` }}
-                    className={`absolute left-1.5 -translate-y-1/2 text-[9.5px] font-bold tracking-tight ${band.textClass}`}
+                    className={`absolute left-1.5 -translate-y-1/2 text-xs font-semibold tracking-tight ${band.textClass}`}
                   >
                     {band.label}
                   </span>
@@ -284,7 +284,7 @@ export function LadderBoard({
               {hoveredPositioned && (
                 <div
                   style={{ top: `${hoveredPositioned.idealY}px` }}
-                  className="absolute right-0.5 z-30 -translate-y-1/2 rounded-md bg-indigo-600 px-1.5 py-0.5 font-mono text-[10px] font-extrabold tabular-nums text-white shadow-md transition-[top] duration-150 dark:bg-indigo-400 dark:text-slate-950 motion-reduce:transition-none"
+                  className="absolute right-0.5 z-30 -translate-y-1/2 rounded-sm bg-ink-1 px-1.5 py-0.5 font-mono text-xs font-semibold tabular-nums text-surface-1 shadow-sm transition-[top] duration-110 motion-reduce:transition-none"
                 >
                   {hoveredPositioned.score.toFixed(1)}
                 </div>
@@ -297,7 +297,7 @@ export function LadderBoard({
               return (
                 <div
                   key={col.key}
-                  className={`relative transition-colors duration-300 ${
+                  className={`relative transition-colors duration-160 ${
                     idx < TIER_COLUMNS.length - 1 ? 'border-r border-line-2' : ''
                   } ${hoveredColumn === col.key ? 'bg-surface-4/35' : ''}`}
                 >
@@ -320,11 +320,11 @@ export function LadderBoard({
                             stroke={
                               isHov
                                 ? isDark
-                                  ? 'rgba(183, 196, 126, 0.95)'
-                                  : 'rgba(85, 102, 42, 0.9)'
+                                  ? 'rgba(238, 238, 236, 0.95)'
+                                  : 'rgba(26, 26, 23, 0.9)'
                                 : isDark
-                                  ? 'rgba(163, 154, 130, 0.25)'
-                                  : 'rgba(163, 154, 130, 0.45)'
+                                  ? 'rgba(161, 160, 154, 0.3)'
+                                  : 'rgba(112, 111, 108, 0.45)'
                             }
                             strokeWidth={isHov ? 1.6 : 1}
                             strokeDasharray="2 2"
@@ -336,11 +336,11 @@ export function LadderBoard({
                             fill={
                               isHov
                                 ? isDark
-                                  ? '#b7c47e'
-                                  : '#55662a'
+                                  ? '#eeeeec'
+                                  : '#1a1a17'
                                 : isDark
-                                  ? '#6f6752'
-                                  : '#a39a82'
+                                  ? '#706f6c'
+                                  : '#a1a09a'
                             }
                           />
                         </g>
@@ -390,19 +390,19 @@ export function LadderBoard({
           </div>
 
           {/* 底部说明 & 长图水印栏 */}
-          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line-1 bg-surface-2 px-6 py-2.5 text-[11px] text-ink-3">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line-1 bg-surface-2 px-6 py-2.5 text-xs text-ink-3">
             <div className="flex flex-wrap items-center gap-2">
-              <Info className="h-3.5 w-3.5 text-accent" />
+              <Info className="h-4 w-4 text-ink-3" />
               <span>
                 点击卡片查看六维雷达与 HF/魔搭下载命令 · 悬停卡片查看左侧精确分数 · 支持设为 100% 基准线
               </span>
               {layout.excludedCount > 0 && (
-                <span className="rounded bg-surface-4 px-1.5 py-0.5 text-[10px] text-ink-2">
+                <span className="rounded-sm bg-surface-4 px-1.5 py-0.5 text-xs text-ink-2">
                   已隐藏 {layout.excludedCount} 款缺少「{dimConfig?.shortLabel}」数据的模型
                 </span>
               )}
             </div>
-            <div className="font-mono text-[10px] tabular-nums text-ink-3">
+            <div className="font-mono text-xs tabular-nums text-ink-3">
               AI 大模型天梯榜 (LLM Ladder 2026) · {updatedDate}
             </div>
           </div>

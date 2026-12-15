@@ -4,54 +4,93 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ------------------------------------------------------------------
-   设计令牌（Design Tokens）
+   Tone UI 设计令牌（tonenote.chendahuang.com/zh）
+   静默优先 · 90/9/1 配色 · 纯墨单强调 · 深度而非边框 · 状态永远可见
    亮/暗两套值只在这里定义，组件用 bg-surface-1 / text-ink-2 /
    border-line-1 等语义类，不再各自硬编码十六进制色值。
    ------------------------------------------------------------------ */
 :root {
-  /* 首尔空间风格：浅米纸底 + 近白暖卡 + 橄榄绿/铁锈红克制点缀 */
-  --page-bg: #f3efe4;
-  --surface-1: #fffdf7;   /* 画布 */
-  --surface-card: #fffdf7;/* 卡片 */
-  --surface-2: #faf6ea;   /* 列头、信息带、输入底色 */
-  --surface-3: #f1ebdb;   /* 刻度尺、弱化区块 */
-  --surface-4: #e6ddc8;   /* 悬停、进度条槽 */
-  --line-1: rgba(74, 64, 44, 0.16);
-  --line-2: rgba(74, 64, 44, 0.09);
-  --ink-1: #29241a;
-  --ink-2: #554e3d;
-  --ink-3: #716854;
-  --accent: #55662a;      /* 橄榄绿 */
-  --accent-soft: rgba(95, 111, 46, 0.12);
-  --rust: #a84a26;        /* 铁锈红：名次/警示/第二点缀 */
-  --rust-soft: rgba(168, 74, 38, 0.11);
-  --page-glow: rgba(150, 138, 92, 0.05);
-  --scroll-track: rgba(230, 221, 200, 0.55);
-  --scroll-thumb: rgba(150, 138, 105, 0.65);
-  --scroll-thumb-hover: rgba(113, 104, 84, 0.9);
+  --tone-bg: #f7f7f5;
+  --tone-ink: #1a1a17;
+  --tone-radius: 12px;
+  --tone-motion-duration: 160ms;
+  --tone-motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --page-bg: #f7f7f5;
+  --surface-1: #ffffff;    /* 画布 / 大容器 */
+  --surface-card: #ffffff; /* 卡片 */
+  --surface-2: #f2f2ef;    /* 侧栏 / 列头 / 信息带 */
+  --surface-3: #eeeeea;    /* 凹陷区 / 分段控制器槽 / 弱化区块 */
+  --surface-4: #e3e3e0;    /* 悬停 / 进度条槽 */
+  --line-1: #e6e6e1;       /* 默认边框 */
+  --line-2: rgba(18, 18, 18, 0.05); /* 发丝边框：墨 5% */
+  --line-control: #d2d1cb; /* 控件边框 */
+  --line-strong: #d8d8d3;
+  --line-hover: #6f6d67;
+  --ink-1: #1a1a17;
+  --ink-2: #383733;
+  --ink-3: #504f4a;
+  --ink-4: #63625d;
+  --accent: #1a1a17;       /* 纯墨单强调 */
+  --accent-soft: rgba(26, 26, 23, 0.09); /* selected：强调 9% */
+  --hover-soft: rgba(26, 26, 23, 0.04);  /* hover：中性 4% */
+  /* 状态色仅语义使用 */
+  --success: #1a7e64;
+  --success-soft: rgba(26, 126, 100, 0.1);
+  --warning: #ffc53d;
+  --warning-soft: rgba(255, 197, 61, 0.16);
+  --danger: #ce2d32;
+  --danger-soft: rgba(206, 45, 50, 0.09);
+  --info: #006fca;
+  --info-soft: rgba(0, 111, 202, 0.09);
+  --ai: #5b5bd6;
+  --ai-soft: rgba(91, 91, 214, 0.09);
+  /* 阴影四档：极淡、带墨色调 */
+  --tone-shadow-xs: 0 1px 2px rgba(26, 26, 23, 0.05);
+  --tone-shadow-sm: 0 2px 8px rgba(26, 26, 23, 0.06);
+  --tone-shadow-md: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --tone-shadow-lg: 0 16px 48px rgba(26, 26, 23, 0.14);
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --scroll-track: transparent;
+  --scroll-thumb: rgba(112, 111, 108, 0.45);
+  --scroll-thumb-hover: rgba(80, 79, 74, 0.75);
 }
 
 .dark {
-  /* 暖炭橄榄暗底，不再是冷藏蓝黑 */
-  --page-bg: #161a11;
-  --surface-1: #1d2116;
-  --surface-card: #232819;
-  --surface-2: #20251a;
-  --surface-3: #181c12;
-  --surface-4: #2c3222;
-  --line-1: rgba(240, 234, 214, 0.11);
-  --line-2: rgba(240, 234, 214, 0.065);
-  --ink-1: #f0ead6;
-  --ink-2: #cbc3ab;
-  --ink-3: #a29a81;
-  --accent: #b7c47e;
-  --accent-soft: rgba(183, 196, 126, 0.16);
-  --rust: #e08a63;
-  --rust-soft: rgba(224, 138, 99, 0.16);
-  --page-glow: rgba(150, 165, 95, 0.06);
-  --scroll-track: rgba(32, 37, 26, 0.5);
-  --scroll-thumb: rgba(113, 120, 92, 0.55);
-  --scroll-thumb-hover: rgba(150, 158, 120, 0.85);
+  --tone-bg: #111110;
+  --tone-ink: #eeeeec;
+
+  --page-bg: #111110;
+  --surface-1: #151514;
+  --surface-card: #151514;
+  --surface-2: #1a1a17;
+  --surface-3: #222220;    /* 抬升表面 / 分段槽 */
+  --surface-4: #2e2d2a;    /* 悬停 */
+  --line-1: rgba(238, 238, 236, 0.1);
+  --line-2: rgba(238, 238, 236, 0.055);
+  --line-control: #3e3d39;
+  --line-strong: #3e3d39;
+  --line-hover: #a1a09a;
+  --ink-1: #eeeeec;
+  --ink-2: #d8d8d3;
+  --ink-3: #a1a09a;
+  --ink-4: #706f6c;
+  --accent: #eeeeec;
+  --accent-soft: rgba(238, 238, 236, 0.14); /* selected 深色 14% */
+  --hover-soft: rgba(238, 238, 236, 0.05);
+  --success-soft: rgba(26, 126, 100, 0.2);
+  --warning-soft: rgba(255, 197, 61, 0.16);
+  --danger-soft: rgba(206, 45, 50, 0.18);
+  --info-soft: rgba(0, 111, 202, 0.2);
+  --ai-soft: rgba(91, 91, 214, 0.2);
+  /* 深色阴影弱化，改用 1px 顶部高光表达边缘 */
+  --tone-shadow-xs: inset 0 1px 0 rgba(238, 238, 236, 0.06), 0 1px 2px rgba(0, 0, 0, 0.35);
+  --tone-shadow-sm: inset 0 1px 0 rgba(238, 238, 236, 0.07), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --tone-shadow-md: inset 0 1px 0 rgba(238, 238, 236, 0.08), 0 8px 32px rgba(0, 0, 0, 0.45);
+  --tone-shadow-lg: inset 0 1px 0 rgba(238, 238, 236, 0.09), 0 16px 48px rgba(0, 0, 0, 0.55);
+  --glass-bg: rgba(21, 21, 20, 0.82);
+  --scroll-thumb: rgba(161, 160, 154, 0.4);
+  --scroll-thumb-hover: rgba(216, 216, 211, 0.65);
 }
 
 @theme inline {
@@ -62,73 +101,133 @@
   --color-surface-4: var(--surface-4);
   --color-line-1: var(--line-1);
   --color-line-2: var(--line-2);
+  --color-line-control: var(--line-control);
+  --color-line-strong: var(--line-strong);
   --color-ink-1: var(--ink-1);
   --color-ink-2: var(--ink-2);
   --color-ink-3: var(--ink-3);
+  --color-ink-4: var(--ink-4);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
-  --color-rust: var(--rust);
-  --color-rust-soft: var(--rust-soft);
+  --color-hover-soft: var(--hover-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-ai: var(--ai);
+  --color-ai-soft: var(--ai-soft);
+  --shadow-2xs: var(--tone-shadow-xs);
+  --shadow-xs: var(--tone-shadow-xs);
+  --shadow-sm: var(--tone-shadow-sm);
+  --shadow-md: var(--tone-shadow-md);
+  --shadow-lg: var(--tone-shadow-lg);
+  --shadow-xl: var(--tone-shadow-lg);
+  --shadow-2xl: var(--tone-shadow-lg);
 }
 
-/* 色板重映射：组件里的 slate/indigo/cyan/amber 等色族类统一落到
-   暖灰/橄榄/鼠尾草/赭石铁锈，保持原明度阶梯与语义区分 */
+/* 色板重映射：组件里的 slate/amber/emerald 等色族类统一落到 Tone
+   中性阶 + 五个状态色（成功/警告/危险/信息/AI）的低饱和阶梯，
+   保持原明度梯度，tier 徽章与状态仍可区分，但不抢注意力 */
 @theme {
-  /* slate */ --color-slate-50:#f7f6f5; --color-slate-100:#efeeec; --color-slate-200:#e0deda; --color-slate-300:#cdc9be; --color-slate-400:#b4ab97; --color-slate-500:#9b9075; --color-slate-600:#84795f; --color-slate-700:#6c634e; --color-slate-800:#544d3d; --color-slate-900:#3e392d; --color-slate-950:#2b271f;
-  /* stone */ --color-stone-50:#f7f6f5; --color-stone-100:#efeeec; --color-stone-200:#dfdeda; --color-stone-300:#cdc8bf; --color-stone-400:#b3aa98; --color-stone-500:#9a8e77; --color-stone-600:#827760; --color-stone-700:#6b624f; --color-stone-800:#544c3e; --color-stone-900:#3e382e; --color-stone-950:#2b271f;
-  /* indigo */ --color-indigo-50:#f7f8f4; --color-indigo-100:#eff0ea; --color-indigo-200:#e0e3d6; --color-indigo-300:#ced5b6; --color-indigo-400:#b6c487; --color-indigo-500:#9eb160; --color-indigo-600:#86984b; --color-indigo-700:#6e7d3d; --color-indigo-800:#566130; --color-indigo-900:#3f4823; --color-indigo-950:#2c3218;
-  /* violet */ --color-violet-50:#f7f8f5; --color-violet-100:#eff0ea; --color-violet-200:#e0e2d7; --color-violet-300:#cfd3b8; --color-violet-400:#b8c18b; --color-violet-500:#a0ac65; --color-violet-600:#88944f; --color-violet-700:#707941; --color-violet-800:#575e33; --color-violet-900:#404625; --color-violet-950:#2c301a;
-  /* purple */ --color-purple-50:#f7f8f5; --color-purple-100:#eff0ea; --color-purple-200:#e1e2d7; --color-purple-300:#d0d3b8; --color-purple-400:#b9c18b; --color-purple-500:#a3ac65; --color-purple-600:#8a944f; --color-purple-700:#727941; --color-purple-800:#595e33; --color-purple-900:#414625; --color-purple-950:#2d301a;
-  /* emerald */ --color-emerald-50:#f7f8f4; --color-emerald-100:#eef1ea; --color-emerald-200:#dee3d6; --color-emerald-300:#cad6b5; --color-emerald-400:#aec686; --color-emerald-500:#94b35e; --color-emerald-600:#7c9a49; --color-emerald-700:#667f3c; --color-emerald-800:#50632f; --color-emerald-900:#3b4922; --color-emerald-950:#293218;
-  /* green */ --color-green-50:#f6f8f4; --color-green-100:#eef0ea; --color-green-200:#dee3d6; --color-green-300:#c9d5b6; --color-green-400:#acc487; --color-green-500:#90b160; --color-green-600:#79984b; --color-green-700:#637d3d; --color-green-800:#4e6130; --color-green-900:#394823; --color-green-950:#273218;
-  /* lime */ --color-lime-50:#f7f8f4; --color-lime-100:#eef1e9; --color-lime-200:#dfe4d5; --color-lime-300:#cbd7b4; --color-lime-400:#b1c884; --color-lime-500:#97b55b; --color-lime-600:#809d46; --color-lime-700:#69803a; --color-lime-800:#52642d; --color-lime-900:#3c4a21; --color-lime-950:#2a3317;
-  /* teal */ --color-teal-50:#f5f7f5; --color-teal-100:#ebf0ea; --color-teal-200:#d9e2d7; --color-teal-300:#bdd2b9; --color-teal-400:#95bf8d; --color-teal-500:#72aa67; --color-teal-600:#5c9152; --color-teal-700:#4c7743; --color-teal-800:#3b5d34; --color-teal-900:#2c4527; --color-teal-950:#1e2f1b;
-  /* sky */ --color-sky-50:#f5f7f5; --color-sky-100:#ebf0eb; --color-sky-200:#d8e1d9; --color-sky-300:#bbd1be; --color-sky-400:#90bb96; --color-sky-500:#6ca574; --color-sky-600:#568d5e; --color-sky-700:#47734d; --color-sky-800:#375a3c; --color-sky-900:#29422c; --color-sky-950:#1c2e1e;
-  /* cyan */ --color-cyan-50:#f5f7f6; --color-cyan-100:#ebf0ec; --color-cyan-200:#d8e1db; --color-cyan-300:#bad2c2; --color-cyan-400:#8fbd9e; --color-cyan-500:#6aa77e; --color-cyan-600:#548f68; --color-cyan-700:#457555; --color-cyan-800:#365c42; --color-cyan-900:#284331; --color-cyan-950:#1b2f22;
-  /* blue */ --color-blue-50:#f5f7f5; --color-blue-100:#ebf0eb; --color-blue-200:#d8e1d8; --color-blue-300:#bbd1bb; --color-blue-400:#90bb90; --color-blue-500:#6ca56c; --color-blue-600:#568d56; --color-blue-700:#477347; --color-blue-800:#375a37; --color-blue-900:#294229; --color-blue-950:#1c2e1c;
-  /* amber */ --color-amber-50:#f9f7f3; --color-amber-100:#f3eee7; --color-amber-200:#e8dfd1; --color-amber-300:#e2cba9; --color-amber-400:#ddb16e; --color-amber-500:#d2973f; --color-amber-600:#b8802b; --color-amber-700:#976923; --color-amber-800:#76521c; --color-amber-900:#573c14; --color-amber-950:#3c2a0e;
-  /* yellow */ --color-yellow-50:#f9f7f3; --color-yellow-100:#f3f0e7; --color-yellow-200:#e8e1d1; --color-yellow-300:#e1d1aa; --color-yellow-400:#dbbb70; --color-yellow-500:#d0a541; --color-yellow-600:#b68d2d; --color-yellow-700:#957325; --color-yellow-800:#745a1d; --color-yellow-900:#564215; --color-yellow-950:#3b2e0f;
-  /* orange */ --color-orange-50:#f9f5f3; --color-orange-100:#f3ebe7; --color-orange-200:#e8d9d1; --color-orange-300:#e2bca9; --color-orange-400:#dd936e; --color-orange-500:#d2703f; --color-orange-600:#b85a2b; --color-orange-700:#974a23; --color-orange-800:#763a1c; --color-orange-900:#572a14; --color-orange-950:#3c1d0e;
-  /* rose */ --color-rose-50:#f9f4f3; --color-rose-100:#f2eae8; --color-rose-200:#e7d6d2; --color-rose-300:#deb7ad; --color-rose-400:#d68976; --color-rose-500:#c86248; --color-rose-600:#af4d34; --color-rose-700:#8f3f2b; --color-rose-800:#703121; --color-rose-900:#522419; --color-rose-950:#391911;
-  /* red */ --color-red-50:#f9f4f3; --color-red-100:#f3e9e8; --color-red-200:#e7d6d2; --color-red-300:#dfb4ac; --color-red-400:#d88474; --color-red-500:#cb5c46; --color-red-600:#b14732; --color-red-700:#913a29; --color-red-800:#712e20; --color-red-900:#542218; --color-red-950:#3a1710;
-  /* pink */ --color-pink-50:#f8f5f4; --color-pink-100:#f2ebe9; --color-pink-200:#e5d8d4; --color-pink-300:#dbbab1; --color-pink-400:#cf907d; --color-pink-500:#bf6b52; --color-pink-600:#a6563d; --color-pink-700:#884632; --color-pink-800:#6a3727; --color-pink-900:#4e281d; --color-pink-950:#361c14;
-  /* fuchsia */ --color-fuchsia-50:#f8f5f4; --color-fuchsia-100:#f1ebe9; --color-fuchsia-200:#e4d9d5; --color-fuchsia-300:#d8bdb3; --color-fuchsia-400:#c99582; --color-fuchsia-500:#b87259; --color-fuchsia-600:#9f5c44; --color-fuchsia-700:#824c38; --color-fuchsia-800:#663b2c; --color-fuchsia-900:#4b2c20; --color-fuchsia-950:#341e16;
+  --font-sans: "Inter", "MiSans VF", "HarmonyOS Sans", "OPPO Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* 字号阶梯：正文 15 / caption 14 / sm 13 / xs 12（最小 12） */
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 15px;
+  --text-base--line-height: 1.72;
+  /* 圆角阶梯：sm 6 / md 10 / lg 16 / xl 22 / pill 全圆 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-2xl: 22px;
+  --radius-3xl: 22px;
+  /* slate/stone/gray/zinc/neutral = Tone 中性阶 */
+  --color-slate-50:#fdfdfc; --color-slate-100:#f9f9f8; --color-slate-200:#e3e3e0; --color-slate-300:#d8d8d3; --color-slate-400:#a1a09a; --color-slate-500:#706f6c; --color-slate-600:#65645f; --color-slate-700:#494844; --color-slate-800:#2e2d2a; --color-slate-900:#1a1a17; --color-slate-950:#111110;
+  --color-stone-50:#fdfdfc; --color-stone-100:#f9f9f8; --color-stone-200:#e3e3e0; --color-stone-300:#d8d8d3; --color-stone-400:#a1a09a; --color-stone-500:#706f6c; --color-stone-600:#65645f; --color-stone-700:#494844; --color-stone-800:#2e2d2a; --color-stone-900:#1a1a17; --color-stone-950:#111110;
+  --color-gray-50:#fdfdfc; --color-gray-100:#f9f9f8; --color-gray-200:#e3e3e0; --color-gray-300:#d8d8d3; --color-gray-400:#a1a09a; --color-gray-500:#706f6c; --color-gray-600:#65645f; --color-gray-700:#494844; --color-gray-800:#2e2d2a; --color-gray-900:#1a1a17; --color-gray-950:#111110;
+  --color-zinc-50:#fdfdfc; --color-zinc-100:#f9f9f8; --color-zinc-200:#e3e3e0; --color-zinc-300:#d8d8d3; --color-zinc-400:#a1a09a; --color-zinc-500:#706f6c; --color-zinc-600:#65645f; --color-zinc-700:#494844; --color-zinc-800:#2e2d2a; --color-zinc-900:#1a1a17; --color-zinc-950:#111110;
+  --color-neutral-50:#fdfdfc; --color-neutral-100:#f9f9f8; --color-neutral-200:#e3e3e0; --color-neutral-300:#d8d8d3; --color-neutral-400:#a1a09a; --color-neutral-500:#706f6c; --color-neutral-600:#65645f; --color-neutral-700:#494844; --color-neutral-800:#2e2d2a; --color-neutral-900:#1a1a17; --color-neutral-950:#111110;
+  /* emerald/green/teal/lime = 成功 #1A7E64 */
+  --color-emerald-50:#f3f8f6; --color-emerald-100:#e8f1ef; --color-emerald-200:#cddfda; --color-emerald-300:#abcbc1; --color-emerald-400:#79a799; --color-emerald-500:#4e8878; --color-emerald-600:#307662; --color-emerald-700:#284f43; --color-emerald-800:#203e34; --color-emerald-900:#1a3028; --color-emerald-950:#172620;
+  --color-green-50:#f3f8f6; --color-green-100:#e8f1ef; --color-green-200:#cddfda; --color-green-300:#abcbc1; --color-green-400:#79a799; --color-green-500:#4e8878; --color-green-600:#307662; --color-green-700:#284f43; --color-green-800:#203e34; --color-green-900:#1a3028; --color-green-950:#172620;
+  --color-teal-50:#f3f8f6; --color-teal-100:#e8f1ef; --color-teal-200:#cddfda; --color-teal-300:#abcbc1; --color-teal-400:#79a799; --color-teal-500:#4e8878; --color-teal-600:#307662; --color-teal-700:#284f43; --color-teal-800:#203e34; --color-teal-900:#1a3028; --color-teal-950:#172620;
+  --color-lime-50:#f3f8f6; --color-lime-100:#e8f1ef; --color-lime-200:#cddfda; --color-lime-300:#abcbc1; --color-lime-400:#79a799; --color-lime-500:#4e8878; --color-lime-600:#307662; --color-lime-700:#284f43; --color-lime-800:#203e34; --color-lime-900:#1a3028; --color-lime-950:#172620;
+  /* amber/yellow/orange = 警告 #FFC53D */
+  --color-amber-50:#fefcf4; --color-amber-100:#fdf8eb; --color-amber-200:#f7ecd3; --color-amber-300:#f3e1b5; --color-amber-400:#e3ba59; --color-amber-500:#ba9847; --color-amber-600:#a08440; --color-amber-700:#826b33; --color-amber-800:#655428; --color-amber-900:#4c3f1f; --color-amber-950:#39301a;
+  --color-yellow-50:#fefcf4; --color-yellow-100:#fdf8eb; --color-yellow-200:#f7ecd3; --color-yellow-300:#f3e1b5; --color-yellow-400:#e3ba59; --color-yellow-500:#ba9847; --color-yellow-600:#a08440; --color-yellow-700:#826b33; --color-yellow-800:#655428; --color-yellow-900:#4c3f1f; --color-yellow-950:#39301a;
+  --color-orange-50:#fefcf4; --color-orange-100:#fdf8eb; --color-orange-200:#f7ecd3; --color-orange-300:#f3e1b5; --color-orange-400:#e3ba59; --color-orange-500:#ba9847; --color-orange-600:#a08440; --color-orange-700:#826b33; --color-orange-800:#655428; --color-orange-900:#4c3f1f; --color-orange-950:#39301a;
+  /* rose/red/pink = 危险 #CE2D32 */
+  --color-rose-50:#fcf4f4; --color-rose-100:#f9eaea; --color-rose-200:#edd0d1; --color-rose-300:#e4b1b1; --color-rose-400:#cc8182; --color-rose-500:#b7595a; --color-rose-600:#ae3e40; --color-rose-700:#6f302f; --color-rose-800:#562525; --color-rose-900:#411e1d; --color-rose-950:#321a19;
+  --color-red-50:#fcf4f4; --color-red-100:#f9eaea; --color-red-200:#edd0d1; --color-red-300:#e4b1b1; --color-red-400:#cc8182; --color-red-500:#b7595a; --color-red-600:#ae3e40; --color-red-700:#6f302f; --color-red-800:#562525; --color-red-900:#411e1d; --color-red-950:#321a19;
+  --color-pink-50:#fcf4f4; --color-pink-100:#f9eaea; --color-pink-200:#edd0d1; --color-pink-300:#e4b1b1; --color-pink-400:#cc8182; --color-pink-500:#b7595a; --color-pink-600:#ae3e40; --color-pink-700:#6f302f; --color-pink-800:#562525; --color-pink-900:#411e1d; --color-pink-950:#321a19;
+  /* sky/cyan/blue = 信息 #006FCA */
+  --color-sky-50:#f2f7fb; --color-sky-100:#e6f0f8; --color-sky-200:#c8ddec; --color-sky-300:#a3c6e1; --color-sky-400:#6da0c8; --color-sky-500:#3e7fb3; --color-sky-600:#1e6caa; --color-sky-700:#1e496a; --color-sky-800:#183a53; --color-sky-900:#142c3d; --color-sky-950:#14242f;
+  --color-cyan-50:#f2f7fb; --color-cyan-100:#e6f0f8; --color-cyan-200:#c8ddec; --color-cyan-300:#a3c6e1; --color-cyan-400:#6da0c8; --color-cyan-500:#3e7fb3; --color-cyan-600:#1e6caa; --color-cyan-700:#1e496a; --color-cyan-800:#183a53; --color-cyan-900:#142c3d; --color-cyan-950:#14242f;
+  --color-blue-50:#f2f7fb; --color-blue-100:#e6f0f8; --color-blue-200:#c8ddec; --color-blue-300:#a3c6e1; --color-blue-400:#6da0c8; --color-blue-500:#3e7fb3; --color-blue-600:#1e6caa; --color-blue-700:#1e496a; --color-blue-800:#183a53; --color-blue-900:#142c3d; --color-blue-950:#14242f;
+  /* indigo/violet/purple/fuchsia = AI #5B5BD6 */
+  --color-indigo-50:#f7f7fc; --color-indigo-100:#eeeef9; --color-indigo-200:#d8d8ee; --color-indigo-300:#c0c0e5; --color-indigo-400:#9797ce; --color-indigo-500:#7473bb; --color-indigo-600:#5e5eb2; --color-indigo-700:#41416f; --color-indigo-800:#343356; --color-indigo-900:#282840; --color-indigo-950:#212131;
+  --color-violet-50:#f7f7fc; --color-violet-100:#eeeef9; --color-violet-200:#d8d8ee; --color-violet-300:#c0c0e5; --color-violet-400:#9797ce; --color-violet-500:#7473bb; --color-violet-600:#5e5eb2; --color-violet-700:#41416f; --color-violet-800:#343356; --color-violet-900:#282840; --color-violet-950:#212131;
+  --color-purple-50:#f7f7fc; --color-purple-100:#eeeef9; --color-purple-200:#d8d8ee; --color-purple-300:#c0c0e5; --color-purple-400:#9797ce; --color-purple-500:#7473bb; --color-purple-600:#5e5eb2; --color-purple-700:#41416f; --color-purple-800:#343356; --color-purple-900:#282840; --color-purple-950:#212131;
+  --color-fuchsia-50:#f7f7fc; --color-fuchsia-100:#eeeef9; --color-fuchsia-200:#d8d8ee; --color-fuchsia-300:#c0c0e5; --color-fuchsia-400:#9797ce; --color-fuchsia-500:#7473bb; --color-fuchsia-600:#5e5eb2; --color-fuchsia-700:#41416f; --color-fuchsia-800:#343356; --color-fuchsia-900:#282840; --color-fuchsia-950:#212131;
 }
 
 @layer base {
   html {
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   body {
     background-color: var(--page-bg);
-    background-image: radial-gradient(ellipse 76% 38% at 50% -16%, var(--page-glow), transparent);
     color: var(--ink-1);
+    font-size: 15px;
+    line-height: 1.72; /* 中文行高 */
+    font-variant-numeric: tabular-nums lining-nums;
     min-height: 100vh;
-    transition: background-color 240ms ease, color 240ms ease;
+    transition: background-color 160ms var(--tone-motion-ease), color 160ms var(--tone-motion-ease);
   }
 
-  /* 键盘可达性：所有可交互元素共享同一套焦点环 */
+  /* 状态永远可见：焦点 2px 环 + 2px 间隔，纯墨 */
   :where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--ink-1);
     outline-offset: 2px;
   }
 
   ::selection {
-    background: var(--accent-soft);
+    background: var(--surface-4);
+    color: var(--ink-1);
   }
 }
 
+/* 玻璃材质：只用于顶栏浮岛 / 工具栏 / 弹窗浮层，不用于普通卡片 */
+@layer components {
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  box-shadow: var(--tone-shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.dark .glass {
+  box-shadow: var(--tone-shadow-md);
+}
+}
+
 /* ------------------------------------------------------------------
-   动效原语（全部尊重 prefers-reduced-motion，见文件末尾）
+   动效原语：110–160ms + easeOutQuint（全部尊重 prefers-reduced-motion）
    ------------------------------------------------------------------ */
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -148,7 +247,7 @@
 @keyframes pop-in {
   from {
     opacity: 0;
-    transform: translateY(6px) scale(0.97);
+    transform: translateY(6px) scale(0.98);
   }
   to {
     opacity: 1;
@@ -170,7 +269,7 @@
 @keyframes toast-in {
   from {
     opacity: 0;
-    transform: translate(-50%, 10px) scale(0.96);
+    transform: translate(-50%, 8px) scale(0.98);
   }
   to {
     opacity: 1;
@@ -207,31 +306,31 @@
 }
 
 .animate-card-in {
-  animation: fade-up 460ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation: fade-up 180ms var(--tone-motion-ease) backwards;
 }
 
 .animate-dialog-in {
-  animation: pop-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: pop-in 160ms var(--tone-motion-ease) both;
 }
 
 .animate-fade-in {
-  animation: fade-in 200ms ease-out both;
+  animation: fade-in 160ms var(--tone-motion-ease) both;
 }
 
 .animate-slide-up {
-  animation: slide-up 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: slide-up 220ms var(--tone-motion-ease) both;
 }
 
 .animate-bar-grow {
   transform-origin: left center;
-  animation: bar-grow 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation: bar-grow 220ms var(--tone-motion-ease) backwards;
 }
 
 .animate-toast-in {
-  animation: toast-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: toast-in 160ms var(--tone-motion-ease) both;
 }
 
-/* 骨架屏微光 */
+/* 骨架屏微光（与最终布局同构） */
 .skeleton {
   background-color: var(--surface-3);
   background-image: linear-gradient(
@@ -245,17 +344,17 @@
   animation: shimmer 1.6s ease-in-out infinite;
 }
 
-/* 硬件天梯图精细网格背景 */
+/* 天梯图发丝网格背景 */
 .ladder-grid-bg {
   background-image:
     linear-gradient(to right, var(--line-2) 1px, transparent 1px),
     linear-gradient(to bottom, var(--line-2) 1px, transparent 1px);
-  background-size: 36px 36px;
+  background-size: 32px 32px;
 }
 
 /* 数字等宽对齐 */
 .tabular-nums {
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 /* 横向筛选条不留滚动条痕迹 */
@@ -286,17 +385,18 @@
   background: var(--scroll-thumb-hover);
 }
 
-/* 触控/交互细节：按压反馈统一走 transform，不改变布局 */
+/* 按压反馈：pressed scale 0.98，不改变布局 */
 .pressable {
   transition:
-    transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 160ms ease,
-    color 160ms ease,
-    border-color 160ms ease;
+    transform 110ms var(--tone-motion-ease),
+    background-color 160ms var(--tone-motion-ease),
+    color 160ms var(--tone-motion-ease),
+    border-color 160ms var(--tone-motion-ease),
+    box-shadow 160ms var(--tone-motion-ease);
 }
 
 .pressable:active {
-  transform: scale(0.97);
+  transform: scale(0.98);
 }
 
 /* 尊重系统「减少动态效果」偏好 */
