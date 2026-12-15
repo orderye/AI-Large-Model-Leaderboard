@@ -190,9 +190,9 @@ export function AaRankingTable({
       return <ArrowUpDown className="h-3 w-3 opacity-35" />;
     }
     return sortAsc ? (
-      <ArrowUp className="h-3 w-3 text-ink-1" />
+      <ArrowUp className="h-3 w-3 text-accent" />
     ) : (
-      <ArrowDown className="h-3 w-3 text-ink-1" />
+      <ArrowDown className="h-3 w-3 text-rust" />
     );
   };
 
@@ -200,20 +200,20 @@ export function AaRankingTable({
     {
       medal: '1',
       label: 'NO.1 领跑旗舰',
-      ring: 'border-ink-1/35 bg-surface-card shadow-sm',
-      scoreCls: 'text-ink-1',
+      ring: 'border-rust/45 bg-rust-soft shadow-sm',
+      scoreCls: 'text-rust',
     },
     {
       medal: '2',
       label: 'NO.2 顶尖主力',
-      ring: 'border-line-strong bg-surface-card',
-      scoreCls: 'text-ink-1',
+      ring: 'border-accent/40 bg-accent-soft',
+      scoreCls: 'text-accent',
     },
     {
       medal: '3',
       label: 'NO.3 梯队前三',
-      ring: 'border-line-1 bg-surface-2',
-      scoreCls: 'text-ink-1',
+      ring: 'border-amber-400/50 bg-amber-50 dark:bg-amber-950/30',
+      scoreCls: 'text-amber-700 dark:text-amber-300',
     },
   ];
 
@@ -260,7 +260,7 @@ export function AaRankingTable({
                 onClick={() => setColumnFilter('all')}
                 className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
                   columnFilter === 'all'
-                    ? 'bg-ink-1 text-surface-1 shadow-xs'
+                    ? 'bg-accent text-surface-1 shadow-xs'
                     : 'border border-line-1 bg-surface-card text-ink-2 shadow-xs hover:bg-hover-soft hover:text-ink-1'
                 }`}
               >
@@ -509,11 +509,11 @@ export function AaRankingTable({
                         <span
                           className={`inline-flex h-6 w-7 items-center justify-center rounded-sm font-mono text-xs font-semibold tabular-nums ${
                             rank === 1
-                              ? 'bg-ink-1 text-surface-1'
+                              ? 'bg-rust text-surface-1'
                               : rank === 2
-                                ? 'bg-surface-4 text-ink-1'
+                                ? 'bg-accent-soft text-accent'
                                 : rank === 3
-                                  ? 'bg-surface-4 text-ink-2'
+                                  ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300'
                                   : 'text-ink-3'
                           }`}
                         >
@@ -638,7 +638,7 @@ export function AaRankingTable({
                       </div>
                       <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-stone-200/80 dark:bg-white/[0.07]">
                         <div
-                          className="animate-bar-grow h-full rounded-full bg-ink-1 transition-[width] duration-220"
+                          className="animate-bar-grow h-full rounded-full bg-accent transition-[width] duration-220"
                           style={{
                             width: `${Math.min(100, (aaRaw / maxAaRaw) * 100)}%`,
                           }}
@@ -687,7 +687,7 @@ export function AaRankingTable({
                           title={isAnchor ? '取消 100% 基准线' : '设为 100% 基准'}
                           className={`rounded-sm p-1 transition ${
                             isAnchor
-                              ? 'bg-ink-1 text-surface-1'
+                              ? 'bg-rust text-surface-1'
                               : 'bg-surface-3 text-ink-3 hover:bg-hover-soft hover:text-ink-1'
                           }`}
                         >
@@ -702,7 +702,7 @@ export function AaRankingTable({
                           title={isPkSelected ? '移出双模型 PK' : '加入双模型 PK'}
                           className={`inline-flex items-center gap-0.5 rounded-sm px-1.5 py-0.5 text-xs font-semibold transition ${
                             isPkSelected
-                              ? 'bg-ink-1 text-surface-1'
+                              ? 'bg-rust text-surface-1'
                               : 'bg-surface-3 text-ink-2 hover:bg-hover-soft hover:text-ink-1'
                           }`}
                         >

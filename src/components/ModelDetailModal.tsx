@@ -295,7 +295,7 @@ export function ModelDetailModal({
                     href={model.consumer_meta.official_url}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-ink-1 px-4 py-2 text-xs font-semibold text-surface-1 shadow-xs transition hover:opacity-85"
+                    className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-accent px-4 py-2 text-xs font-semibold text-surface-1 shadow-xs transition hover:opacity-85"
                   >
                     <span>立即体验</span>
                     <ExternalLink className="h-3.5 w-3.5" />
@@ -351,11 +351,11 @@ export function ModelDetailModal({
                       {
                         label: model.name,
                         scores: model.scores.sub_scores,
-                        stroke: isDark ? '#eeeeec' : '#1a1a17',
+                        stroke: isDark ? '#b7c47e' : '#55662a',
                         fill: isDark
                           ? 'rgba(238, 238, 236, 0.1)'
                           : 'rgba(26, 26, 23, 0.08)',
-                        dotColor: isDark ? '#eeeeec' : '#1a1a17',
+                        dotColor: isDark ? '#b7c47e' : '#55662a',
                       },
                     ]}
                   />
@@ -430,7 +430,7 @@ export function ModelDetailModal({
                         </div>
                         <div className="h-1.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                           <div
-                            className="h-full rounded-full bg-ink-1"
+                            className="h-full rounded-full bg-accent"
                             style={{ width: `${norm ?? 0}%` }}
                           />
                         </div>
@@ -786,7 +786,7 @@ export function ModelDetailModal({
               onClick={() => onToggleAnchor(model)}
               className={`pressable inline-flex h-9 items-center gap-1.5 rounded-md border px-4 text-xs font-semibold transition ${
                 isAnchor
-                  ? 'border-transparent bg-ink-1 text-surface-1 shadow-xs'
+                  ? 'border-transparent bg-accent text-surface-1 shadow-xs'
                   : 'border-line-1 bg-surface-card text-ink-2 shadow-xs hover:border-line-hover hover:text-ink-1'
               }`}
             >
@@ -799,7 +799,7 @@ export function ModelDetailModal({
               onClick={() => onTogglePk(model)}
               className={`pressable inline-flex h-9 items-center gap-1.5 rounded-md border px-4 text-xs font-semibold transition ${
                 isPkSelected
-                  ? 'border-transparent bg-ink-1 text-surface-1 shadow-xs'
+                  ? 'border-transparent bg-accent text-surface-1 shadow-xs'
                   : 'border-line-1 bg-surface-card text-ink-2 shadow-xs hover:border-line-hover hover:text-ink-1'
               }`}
             >

@@ -94,9 +94,9 @@ export function ModelCard({
         isVramDimmed
           ? 'border-line-2 bg-surface-3/50 opacity-25 grayscale hover:opacity-65'
           : isAnchor
-            ? 'border-ink-1 bg-accent-soft shadow-sm ring-1 ring-ink-1/25'
+            ? 'border-accent bg-accent-soft shadow-sm ring-1 ring-accent/30'
             : isPkSelected
-              ? 'border-ink-1 bg-surface-card shadow-sm ring-1 ring-ink-1/40 dark:bg-surface-3'
+              ? 'border-rust bg-rust-soft shadow-sm ring-1 ring-rust/40 dark:bg-surface-3'
               : isVramHighlighted
                 ? 'border-emerald-400/80 bg-emerald-50/60 shadow-sm ring-1 ring-emerald-400/30 dark:border-emerald-400/50 dark:bg-emerald-500/[0.1]'
                 : isHovered
@@ -108,9 +108,9 @@ export function ModelCard({
       <span
         className={`pointer-events-none absolute inset-y-2 left-1 w-[3px] rounded-full transition-all ${
           isAnchor
-            ? 'bg-ink-1 opacity-100'
+            ? 'bg-accent opacity-100'
             : isPkSelected
-              ? 'bg-ink-1 opacity-100'
+              ? 'bg-rust opacity-100'
               : `${columnConfig.stripClass} ${isHovered ? 'opacity-100' : 'opacity-40 dark:opacity-45'}`
         }`}
       />
@@ -119,7 +119,7 @@ export function ModelCard({
       <span
         className={`pointer-events-none absolute top-1/2 -left-[3px] h-1.5 w-1.5 -translate-y-1/2 rounded-full transition-transform ${
           isHovered
-            ? 'scale-125 bg-ink-1'
+            ? 'scale-125 bg-rust'
             : displaced
               ? 'bg-stone-400 dark:bg-slate-600'
               : 'bg-transparent'
@@ -178,7 +178,7 @@ export function ModelCard({
             <AnimatedNumber
               value={relPercent ?? score}
               suffix={relPercent !== null ? '%' : ''}
-              className="font-mono text-[16px] font-semibold leading-none tracking-tight text-ink-1"
+              className="font-mono text-[16px] font-semibold leading-none tracking-tight text-accent"
             />
           </div>
           {relPercent !== null && (
@@ -272,7 +272,7 @@ export function ModelCard({
           aria-label={isAnchor ? '取消 100% 基准线' : '设为 100% 锚点基准线'}
           className={`pressable rounded-sm p-1 ${
             isAnchor
-              ? 'bg-ink-1 text-surface-1'
+              ? 'bg-accent text-surface-1'
               : 'text-ink-3 hover:bg-hover-soft hover:text-ink-1'
           }`}
         >
@@ -288,7 +288,7 @@ export function ModelCard({
           aria-label={isPkSelected ? '移出双模型 PK' : '加入双模型 PK'}
           className={`pressable inline-flex items-center gap-0.5 rounded-sm px-1.5 py-0.5 text-xs font-semibold ${
             isPkSelected
-              ? 'bg-ink-1 text-surface-1'
+              ? 'bg-accent text-surface-1'
               : 'text-ink-2 hover:bg-hover-soft hover:text-ink-1'
           }`}
         >
