@@ -94,27 +94,27 @@ export interface TierBandConfig {
   textClass: string;
 }
 
-/** 天梯色带（Tone）：中性墨色明度阶，分数越高底色越深，不靠色相 */
+/** 天梯色带（首尔双彩）：S+ 铁锈、S/A+ 橄榄渐淡，分数越高色越浓 */
 export const TIER_BANDS: TierBandConfig[] = [
   {
     from: 100,
     to: GRADE_THRESHOLDS.sPlus,
     label: 'S+ 旗舰',
-    bgClass: 'bg-slate-900/[0.05] dark:bg-white/[0.055]',
-    textClass: 'text-ink-1',
+    bgClass: 'bg-rust/[0.07] dark:bg-rust/[0.09]',
+    textClass: 'text-rust',
   },
   {
     from: GRADE_THRESHOLDS.sPlus,
     to: GRADE_THRESHOLDS.s,
     label: 'S 顶尖',
-    bgClass: 'bg-slate-900/[0.035] dark:bg-white/[0.04]',
-    textClass: 'text-ink-2',
+    bgClass: 'bg-accent/[0.08] dark:bg-accent/[0.09]',
+    textClass: 'text-accent',
   },
   {
     from: GRADE_THRESHOLDS.s,
     to: GRADE_THRESHOLDS.aPlus,
     label: 'A+ 优秀',
-    bgClass: 'bg-slate-900/[0.025] dark:bg-white/[0.03]',
+    bgClass: 'bg-accent/[0.045] dark:bg-accent/[0.05]',
     textClass: 'text-ink-2',
   },
   {
@@ -128,7 +128,7 @@ export const TIER_BANDS: TierBandConfig[] = [
     from: GRADE_THRESHOLDS.a,
     to: GRADE_THRESHOLDS.b,
     label: 'B 甜点',
-    bgClass: 'bg-slate-900/[0.018] dark:bg-white/[0.022]',
+    bgClass: 'bg-amber-500/[0.05] dark:bg-amber-400/[0.05]',
     textClass: 'text-ink-3',
   },
 ];
@@ -141,19 +141,19 @@ export function getTierGrade(score: number): {
     return {
       grade: 'S+',
       colorClass:
-        'text-surface-1 bg-ink-1 border-transparent',
+        'text-surface-1 bg-rust border-transparent',
     };
   if (score >= GRADE_THRESHOLDS.s)
     return {
       grade: 'S',
       colorClass:
-        'text-ink-1 bg-surface-4 border-line-strong',
+        'text-surface-1 bg-accent border-transparent',
     };
   if (score >= GRADE_THRESHOLDS.aPlus)
     return {
       grade: 'A+',
       colorClass:
-        'text-ink-1 bg-surface-3 border-line-strong',
+        'text-accent bg-accent-soft border-accent/40',
     };
   if (score >= GRADE_THRESHOLDS.a)
     return {

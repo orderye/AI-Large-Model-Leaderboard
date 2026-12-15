@@ -216,7 +216,7 @@ export function LadderBoard({
                   style={{ top: `${anchorY}px` }}
                   className="animate-fade-in absolute inset-x-0 z-20 border-t border-dashed border-ink-1/60"
                 >
-                  <span className="absolute -top-5 right-3 rounded-sm bg-ink-1 px-2 py-0.5 font-mono text-xs font-semibold text-surface-1 shadow-xs">
+                  <span className="absolute -top-5 right-3 rounded-sm bg-rust px-2 py-0.5 font-mono text-xs font-semibold text-surface-1 shadow-xs">
                     ⚓ 100% 基准线 · {anchorModel.name} ({anchorScore?.toFixed(1)})
                   </span>
                 </div>
@@ -284,7 +284,7 @@ export function LadderBoard({
               {hoveredPositioned && (
                 <div
                   style={{ top: `${hoveredPositioned.idealY}px` }}
-                  className="absolute right-0.5 z-30 -translate-y-1/2 rounded-sm bg-ink-1 px-1.5 py-0.5 font-mono text-xs font-semibold tabular-nums text-surface-1 shadow-sm transition-[top] duration-110 motion-reduce:transition-none"
+                  className="absolute right-0.5 z-30 -translate-y-1/2 rounded-sm bg-accent px-1.5 py-0.5 font-mono text-xs font-semibold tabular-nums text-surface-1 shadow-sm transition-[top] duration-110 motion-reduce:transition-none"
                 >
                   {hoveredPositioned.score.toFixed(1)}
                 </div>
@@ -336,11 +336,11 @@ export function LadderBoard({
                             fill={
                               isHov
                                 ? isDark
-                                  ? '#eeeeec'
-                                  : '#1a1a17'
+                                  ? '#f0ead6'
+                                 : '#29241a'
                                 : isDark
-                                  ? '#706f6c'
-                                  : '#a1a09a'
+                                  ? '#9b9075'
+                                 : '#84795f'
                             }
                           />
                         </g>

@@ -69,7 +69,7 @@ export function OverviewBar({
           {modelCount}
         </StatCard>
         <StatCard
-          dotClass="bg-ink-1"
+          dotClass="bg-rust"
           label={`榜首 · ${modeLabel}`}
           sub={
             topName ? (

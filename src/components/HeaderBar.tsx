@@ -90,7 +90,7 @@ export function HeaderBar({
                 <h1 className="text-[16px] font-semibold tracking-tight text-ink-1">
                   AI 大模型天梯榜
                 </h1>
-                <span className="rounded-full bg-accent-soft px-2 py-0.5 font-mono text-xs font-semibold text-ink-2">
+                <span className="rounded-full bg-accent-soft px-2 py-0.5 font-mono text-xs font-semibold text-accent">
                   2026
                 </span>
               </div>
@@ -118,7 +118,7 @@ export function HeaderBar({
                   aria-current={active ? 'page' : undefined}
                   className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ${
                     active
-                      ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                      ? 'bg-accent text-surface-1 shadow-xs'
                       : 'text-ink-3 hover:bg-hover-soft hover:text-ink-1'
                   }`}
                 >
@@ -144,7 +144,7 @@ export function HeaderBar({
                 onClick={() => onModeChange('consumer')}
                 className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'consumer'
-                    ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                    ? 'bg-accent text-surface-1 shadow-xs'
                     : 'text-ink-3 hover:text-ink-1'
                 }`}
               >
@@ -159,7 +159,7 @@ export function HeaderBar({
                 onClick={() => onModeChange('dev')}
                 className={`pressable inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                   mode === 'dev'
-                    ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                    ? 'bg-accent text-surface-1 shadow-xs'
                     : 'text-ink-3 hover:text-ink-1'
                 }`}
               >
@@ -195,7 +195,7 @@ export function HeaderBar({
               type="button"
               onClick={onExportImage}
               disabled={isExporting}
-              className="pressable inline-flex h-9 items-center gap-1.5 rounded-full bg-ink-1 px-4 text-xs font-semibold text-surface-1 shadow-xs hover:opacity-85 disabled:cursor-wait disabled:opacity-60"
+              className="pressable inline-flex h-9 items-center gap-1.5 rounded-full bg-accent px-4 text-xs font-semibold text-surface-1 shadow-xs hover:opacity-85 disabled:cursor-wait disabled:opacity-60"
             >
               {isExporting ? (
                 <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -229,14 +229,14 @@ export function HeaderBar({
                         aria-pressed={active}
                         className={`pressable inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap ${
                           active
-                            ? 'bg-surface-card text-ink-1 shadow-xs ring-1 ring-black/5 dark:bg-surface-4 dark:ring-white/10'
+                            ? 'bg-accent text-surface-1 shadow-xs'
                             : 'text-ink-3 hover:bg-hover-soft hover:text-ink-1'
                         }`}
                       >
                         {dim.key === 'aa_intelligence' && (
                           <span
                             className={`h-1.5 w-1.5 rounded-full ${
-                              active ? 'bg-ink-1' : 'bg-slate-400'
+                              active ? 'bg-rust' : 'bg-slate-400'
                             }`}
                           />
                         )}

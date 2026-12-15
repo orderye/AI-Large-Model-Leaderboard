@@ -140,7 +140,7 @@ export default function App() {
       const dataUrl = await toPng(exportRef.current, {
         cacheBust: true,
         pixelRatio: 2,
-        backgroundColor: theme === 'dark' ? '#111110' : '#f7f7f5',
+        backgroundColor: theme === 'dark' ? '#161a11' : '#f3efe4',
       });
       const link = document.createElement('a');
       const exportTag = viewLayout === 'ladder' ? dimension : viewLayout;

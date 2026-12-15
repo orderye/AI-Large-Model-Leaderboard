@@ -96,7 +96,7 @@ export function FilterToolbar({
         aria-pressed={showArchived}
         className={`pressable inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium ${
           showArchived
-            ? 'border-transparent bg-ink-1 text-surface-1 shadow-xs'
+            ? 'border-transparent bg-accent text-surface-1 shadow-xs'
             : 'border-line-1 bg-surface-card text-ink-2 shadow-xs hover:bg-hover-soft hover:text-ink-1'
         }`}
         title="超过 12 个月未更新的早期经典模型默认归档折叠，点击可展开作跨代对比"
