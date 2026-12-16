@@ -166,8 +166,8 @@
       "id": "upstage/solar-mini-4-5",
       "context_window_k": 524,
       "pricing": {
-        "input": 0.01,
-        "output": 0.04
+        "input": 0.03,
+        "output": 0.12
       },
       "created": 1795562304
     },
@@ -400,8 +400,8 @@
       "id": "thinkingmachines/inkling-2-small",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.3,
-        "output": 1.0
+        "input": 0.15,
+        "output": 0.5
       },
       "created": 1794261847
     },
@@ -823,8 +823,8 @@
       "id": "inclusionai/ling-3.1-flash",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.3,
-        "output": 0.9
+        "input": 0.075,
+        "output": 0.225
       },
       "created": 1790950024
     },
@@ -1111,8 +1111,8 @@
       "id": "~deepseek/deepseek-pro-latest",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.55,
-        "output": 2.0
+        "input": 1.32,
+        "output": 3.96
       },
       "created": 1789399174
     },
@@ -1120,8 +1120,8 @@
       "id": "~deepseek/deepseek-flash-latest",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.1,
-        "output": 0.4
+        "input": 0.3,
+        "output": 1.2
       },
       "created": 1789399150
     },
@@ -1354,8 +1354,8 @@
       "id": "~z-ai/glm-flash-latest",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.042,
-        "output": 0.184
+        "input": 0.074,
+        "output": 0.24
       },
       "created": 1787817633
     },
@@ -1381,8 +1381,8 @@
       "id": "z-ai/glm-5.3-flash",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.042,
-        "output": 0.184
+        "input": 0.074,
+        "output": 0.24
       },
       "created": 1787752741
     },
@@ -1543,8 +1543,8 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.55,
-        "output": 2.0
+        "input": 1.32,
+        "output": 3.96
       },
       "created": 1786549364
     },
@@ -1759,8 +1759,8 @@
       "id": "moonshotai/kimi-k3",
       "context_window_k": 1048,
       "pricing": {
-        "input": 1.5,
-        "output": 7.5
+        "input": 0.192,
+        "output": 15.9
       },
       "created": 1784215858
     },
@@ -2047,8 +2047,8 @@
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "context_window_k": 262,
       "pricing": {
-        "input": 0.3,
-        "output": 1.2
+        "input": 0.5,
+        "output": 2.2
       },
       "created": 1780551208
     },
@@ -2263,8 +2263,8 @@
       "id": "~moonshotai/kimi-latest",
       "context_window_k": 1048,
       "pricing": {
-        "input": 1.5,
-        "output": 7.5
+        "input": 0.192,
+        "output": 15.9
       },
       "created": 1777318428
     },
@@ -2308,8 +2308,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "context_window_k": 262,
       "pricing": {
-        "input": 0.117,
-        "output": 0.878
+        "input": 0.12,
+        "output": 0.9
       },
       "created": 1777260255
     },
@@ -2371,8 +2371,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.7082,
-        "output": 1.5013
+        "input": 0.5409,
+        "output": 1.5604
       },
       "created": 1777000679
     },
@@ -2434,8 +2434,8 @@
       "id": "z-ai/glm-5.1",
       "context_window_k": 204,
       "pricing": {
-        "input": 1.4,
-        "output": 4.4
+        "input": 0.9394,
+        "output": 2.9524
       },
       "created": 1775578025
     },
@@ -2659,8 +2659,8 @@
       "id": "qwen/qwen3.5-9b",
       "context_window_k": 262,
       "pricing": {
-        "input": 0.085,
-        "output": 0.125
+        "input": 0.071,
+        "output": 0.104
       },
       "created": 1773152396
     },
@@ -2731,7 +2731,7 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "context_window_k": 262,
       "pricing": {
-        "input": 0.14,
+        "input": 0.15,
         "output": 1.0
       },
       "created": 1772053822
@@ -2956,8 +2956,8 @@
       "id": "z-ai/glm-4.7",
       "context_window_k": 202,
       "pricing": {
-        "input": 0.6,
-        "output": 2.2
+        "input": 0.4,
+        "output": 1.75
       },
       "created": 1766378014
     },
@@ -3964,8 +3964,8 @@
       "id": "deepseek/deepseek-chat",
       "context_window_k": 163,
       "pricing": {
-        "input": 0.32,
-        "output": 0.89
+        "input": 0.2574,
+        "output": 1.0287
       },
       "created": 1735241320
     },
@@ -4297,8 +4297,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "context_window_k": 1048,
       "pricing": {
-        "input": 0.1,
-        "output": 0.4
+        "input": 0.3,
+        "output": 1.2
       },
       "created": 1797250980
     },
@@ -4319,6 +4319,51 @@
         "output": 0.0
       },
       "created": 1787086655
+    },
+    "google/lyria-4": {
+      "id": "google/lyria-4",
+      "context_window_k": 1048,
+      "pricing": {
+        "input": 0.0,
+        "output": 0.0
+      },
+      "created": 1797376078
+    },
+    "juice/juice-1": {
+      "id": "juice/juice-1",
+      "context_window_k": 32,
+      "pricing": {
+        "input": 4.0,
+        "output": 22.0
+      },
+      "created": 1797368414
+    },
+    "qwen/qwen3.8-flash-next": {
+      "id": "qwen/qwen3.8-flash-next",
+      "context_window_k": 262,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.5
+      },
+      "created": 1797366751
+    },
+    "scaledown/toolcall-fast:free": {
+      "id": "scaledown/toolcall-fast:free",
+      "context_window_k": 100,
+      "pricing": {
+        "input": 0.0,
+        "output": 0.0
+      },
+      "created": 1797356898
+    },
+    "deepseek/deepseek-v4.1-flash-1214:batch": {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "context_window_k": 1048,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.2
+      },
+      "created": 1797250980
     }
   },
   "benchmarks": {
@@ -4543,7 +4588,8 @@
       "thinkingmachines-inkling-small": 12.9,
       "thinkingmachines-inkling-2-small": 30.7,
       "thinkingmachines-inkling-2-mini": 20.1,
-      "gpt-6.3-astra": 64.0
+      "gpt-6.3-astra": 64.0,
+      "deepseek-v4.1-flash-1214": 41.0
     },
     "reasoning": {
       "gpt-5": 88.4,
@@ -5006,7 +5052,7 @@
       "Qwen/Qwen3-14B": {
         "repo_id": "Qwen/Qwen3-14B",
         "url": "https://huggingface.co/Qwen/Qwen3-14B",
-        "downloads_30d": 12686084,
+        "downloads_30d": 12553906,
         "likes": 578,
         "gated": false,
         "license": "apache-2.0",
@@ -5017,8 +5063,8 @@
       "Qwen/Qwen3-32B": {
         "repo_id": "Qwen/Qwen3-32B",
         "url": "https://huggingface.co/Qwen/Qwen3-32B",
-        "downloads_30d": 4395397,
-        "likes": 769,
+        "downloads_30d": 4256902,
+        "likes": 770,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-07-26",
@@ -5028,8 +5074,8 @@
       "Qwen/Qwen2.5-Coder-32B-Instruct": {
         "repo_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
         "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
-        "downloads_30d": 418933,
-        "likes": 2220,
+        "downloads_30d": 417764,
+        "likes": 2221,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-01-12",
@@ -5039,8 +5085,8 @@
       "deepseek-ai/DeepSeek-R1": {
         "repo_id": "deepseek-ai/DeepSeek-R1",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-        "downloads_30d": 2127265,
-        "likes": 13727,
+        "downloads_30d": 2144372,
+        "likes": 13726,
         "gated": false,
         "license": "mit",
         "last_modified": "2025-03-27",
@@ -5050,7 +5096,7 @@
       "Qwen/Qwen3-235B-A22B": {
         "repo_id": "Qwen/Qwen3-235B-A22B",
         "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B",
-        "downloads_30d": 183116,
+        "downloads_30d": 173409,
         "likes": 1122,
         "gated": false,
         "license": "apache-2.0",
@@ -5061,7 +5107,7 @@
       "Qwen/Qwen3-8B": {
         "repo_id": "Qwen/Qwen3-8B",
         "url": "https://huggingface.co/Qwen/Qwen3-8B",
-        "downloads_30d": 5334320,
+        "downloads_30d": 5340120,
         "likes": 1572,
         "gated": false,
         "license": "apache-2.0",
@@ -5072,7 +5118,7 @@
       "google/gemma-3-27b-it": {
         "repo_id": "google/gemma-3-27b-it",
         "url": "https://huggingface.co/google/gemma-3-27b-it",
-        "downloads_30d": 208877,
+        "downloads_30d": 214660,
         "likes": 2090,
         "gated": true,
         "license": "gemma",
@@ -5083,7 +5129,7 @@
       "deepseek-ai/DeepSeek-V3-0324": {
         "repo_id": "deepseek-ai/DeepSeek-V3-0324",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324",
-        "downloads_30d": 115412,
+        "downloads_30d": 113646,
         "likes": 3147,
         "gated": false,
         "license": "mit",
@@ -5094,7 +5140,7 @@
       "meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
         "repo_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
         "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
-        "downloads_30d": 21836,
+        "downloads_30d": 21297,
         "likes": 536,
         "gated": true,
         "license": "other",
@@ -5105,7 +5151,7 @@
       "mistralai/Mistral-Large-Instruct-2407": {
         "repo_id": "mistralai/Mistral-Large-Instruct-2407",
         "url": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2407",
-        "downloads_30d": 3473,
+        "downloads_30d": 3457,
         "likes": 874,
         "gated": true,
         "license": "other",
@@ -5116,8 +5162,8 @@
       "meta-llama/Llama-3.2-3B-Instruct": {
         "repo_id": "meta-llama/Llama-3.2-3B-Instruct",
         "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
-        "downloads_30d": 577929,
-        "likes": 3213,
+        "downloads_30d": 583391,
+        "likes": 3218,
         "gated": true,
         "license": "llama3.2",
         "last_modified": "2024-10-24",
@@ -5127,7 +5173,7 @@
       "microsoft/phi-4": {
         "repo_id": "microsoft/phi-4",
         "url": "https://huggingface.co/microsoft/phi-4",
-        "downloads_30d": 232124,
+        "downloads_30d": 236694,
         "likes": 2337,
         "gated": false,
         "license": "mit",
@@ -5138,7 +5184,7 @@
       "MiniMaxAI/MiniMax-M2.5": {
         "repo_id": "MiniMaxAI/MiniMax-M2.5",
         "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
-        "downloads_30d": 120137,
+        "downloads_30d": 120085,
         "likes": 1396,
         "gated": false,
         "license": "other",
@@ -5149,7 +5195,7 @@
       "Qwen/Qwen3.5-27B": {
         "repo_id": "Qwen/Qwen3.5-27B",
         "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
-        "downloads_30d": 1426303,
+        "downloads_30d": 1417636,
         "likes": 1094,
         "gated": false,
         "license": "apache-2.0",
@@ -5160,8 +5206,8 @@
       "Qwen/Qwen3.5-9B": {
         "repo_id": "Qwen/Qwen3.5-9B",
         "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
-        "downloads_30d": 4442813,
-        "likes": 2497,
+        "downloads_30d": 4417132,
+        "likes": 2509,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-03-02",
@@ -5171,8 +5217,8 @@
       "Qwen/Qwen3.5-122B-A10B": {
         "repo_id": "Qwen/Qwen3.5-122B-A10B",
         "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
-        "downloads_30d": 112179,
-        "likes": 611,
+        "downloads_30d": 117649,
+        "likes": 612,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-04-24",
@@ -5182,8 +5228,8 @@
       "Qwen/Qwen3.6-35B-A3B": {
         "repo_id": "Qwen/Qwen3.6-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-        "downloads_30d": 3226960,
-        "likes": 3244,
+        "downloads_30d": 3273377,
+        "likes": 3248,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-11-07",
@@ -5193,8 +5239,8 @@
       "deepseek-ai/DeepSeek-V3.2": {
         "repo_id": "deepseek-ai/DeepSeek-V3.2",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-        "downloads_30d": 15044822,
-        "likes": 1544,
+        "downloads_30d": 14817982,
+        "likes": 1543,
         "gated": false,
         "license": "mit",
         "last_modified": "2025-12-01",
@@ -5204,8 +5250,8 @@
       "google/gemma-4-26B-A4B-it": {
         "repo_id": "google/gemma-4-26B-A4B-it",
         "url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
-        "downloads_30d": 3239369,
-        "likes": 1922,
+        "downloads_30d": 3165307,
+        "likes": 1927,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-07-20",
@@ -5215,8 +5261,8 @@
       "google/gemma-4-31B-it": {
         "repo_id": "google/gemma-4-31B-it",
         "url": "https://huggingface.co/google/gemma-4-31B-it",
-        "downloads_30d": 5130229,
-        "likes": 4491,
+        "downloads_30d": 5090216,
+        "likes": 4495,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-07-20",
@@ -5226,7 +5272,7 @@
       "zai-org/GLM-5": {
         "repo_id": "zai-org/GLM-5",
         "url": "https://huggingface.co/zai-org/GLM-5",
-        "downloads_30d": 115815,
+        "downloads_30d": 116777,
         "likes": 2016,
         "gated": false,
         "license": "mit",
@@ -5237,7 +5283,7 @@
       "moonshotai/Kimi-K2.5": {
         "repo_id": "moonshotai/Kimi-K2.5",
         "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
-        "downloads_30d": 255714,
+        "downloads_30d": 252878,
         "likes": 2580,
         "gated": false,
         "license": "other",
@@ -5248,7 +5294,7 @@
       "CohereLabs/command-a-plus-05-2026-bf16": {
         "repo_id": "CohereLabs/command-a-plus-05-2026-bf16",
         "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16",
-        "downloads_30d": 16389,
+        "downloads_30d": 16664,
         "likes": 141,
         "gated": false,
         "license": "apache-2.0",
@@ -5259,8 +5305,8 @@
       "Qwen/Qwen3.8-27B-FP8": {
         "repo_id": "Qwen/Qwen3.8-27B-FP8",
         "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
-        "downloads_30d": 4804922,
-        "likes": 989,
+        "downloads_30d": 4589368,
+        "likes": 991,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-11-07",
@@ -5270,7 +5316,7 @@
       "XiaomiMiMo/MiMo-V2.6-Flash-RL": {
         "repo_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
         "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-        "downloads_30d": 46412,
+        "downloads_30d": 46851,
         "likes": 602,
         "gated": false,
         "license": "mit",
@@ -5281,7 +5327,7 @@
       "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16": {
         "repo_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
         "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
-        "downloads_30d": 742225,
+        "downloads_30d": 736551,
         "likes": 432,
         "gated": false,
         "license": "other",
@@ -5292,8 +5338,8 @@
       "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
         "repo_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-        "downloads_30d": 371266,
-        "likes": 430,
+        "downloads_30d": 356621,
+        "likes": 433,
         "gated": false,
         "license": "other",
         "last_modified": "2026-08-24",
@@ -5303,8 +5349,8 @@
       "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4": {
         "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
         "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
-        "downloads_30d": 98117,
-        "likes": 336,
+        "downloads_30d": 91138,
+        "likes": 337,
         "gated": false,
         "license": "other",
         "last_modified": "2026-11-16",
@@ -5314,8 +5360,8 @@
       "Nanbeige/Nanbeige4.3-3B": {
         "repo_id": "Nanbeige/Nanbeige4.3-3B",
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-        "downloads_30d": 12974,
-        "likes": 1515,
+        "downloads_30d": 14787,
+        "likes": 1604,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-12-11",
@@ -5325,8 +5371,8 @@
       "Amazon-FMR/Ergo": {
         "repo_id": "Amazon-FMR/Ergo",
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "downloads_30d": 54345,
-        "likes": 3167,
+        "downloads_30d": 58692,
+        "likes": 3268,
         "gated": false,
         "license": "other",
         "last_modified": "2026-12-04",
@@ -5336,8 +5382,8 @@
       "Qwen/Qwen3-4B-Instruct-2507": {
         "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
         "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
-        "downloads_30d": 16865576,
-        "likes": 1093,
+        "downloads_30d": 16814418,
+        "likes": 1095,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-09-17",
@@ -5347,8 +5393,8 @@
       "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
         "repo_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-        "downloads_30d": 1717867,
-        "likes": 1373,
+        "downloads_30d": 1675487,
+        "likes": 1375,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-12-03",
@@ -5358,8 +5404,8 @@
       "google/cellgemma-e4b": {
         "repo_id": "google/cellgemma-e4b",
         "url": "https://huggingface.co/google/cellgemma-e4b",
-        "downloads_30d": 26741,
-        "likes": 982,
+        "downloads_30d": 27908,
+        "likes": 988,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-12-01",
@@ -5369,8 +5415,8 @@
       "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB": {
         "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
         "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-        "downloads_30d": 48052,
-        "likes": 116,
+        "downloads_30d": 51625,
+        "likes": 119,
         "gated": false,
         "license": "other",
         "last_modified": "2026-12-04",
@@ -5380,8 +5426,8 @@
       "openai/gpt-oss-120b": {
         "repo_id": "openai/gpt-oss-120b",
         "url": "https://huggingface.co/openai/gpt-oss-120b",
-        "downloads_30d": 1804174,
-        "likes": 5509,
+        "downloads_30d": 1790644,
+        "likes": 5513,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-08-26",
@@ -5391,8 +5437,8 @@
       "openai/gpt-oss-20b": {
         "repo_id": "openai/gpt-oss-20b",
         "url": "https://huggingface.co/openai/gpt-oss-20b",
-        "downloads_30d": 5505292,
-        "likes": 5333,
+        "downloads_30d": 5500059,
+        "likes": 5338,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2025-08-26",
@@ -5402,8 +5448,8 @@
       "openbmb/MiniCPM5-15B-A2.5B": {
         "repo_id": "openbmb/MiniCPM5-15B-A2.5B",
         "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-        "downloads_30d": 55167,
-        "likes": 1367,
+        "downloads_30d": 61401,
+        "likes": 1411,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-12-14",
@@ -5413,8 +5459,8 @@
       "zai-org/GLM-5.3": {
         "repo_id": "zai-org/GLM-5.3",
         "url": "https://huggingface.co/zai-org/GLM-5.3",
-        "downloads_30d": 586260,
-        "likes": 2607,
+        "downloads_30d": 615351,
+        "likes": 2623,
         "gated": false,
         "license": "other",
         "last_modified": "2026-10-14",
@@ -5424,8 +5470,8 @@
       "thinkingmachines/Inkling": {
         "repo_id": "thinkingmachines/Inkling",
         "url": "https://huggingface.co/thinkingmachines/Inkling",
-        "downloads_30d": 128593,
-        "likes": 1893,
+        "downloads_30d": 129049,
+        "likes": 1894,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-07-23",
@@ -5435,8 +5481,8 @@
       "thinkingmachines/Inkling-2-Mini": {
         "repo_id": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "downloads_30d": 486022,
-        "likes": 4438,
+        "downloads_30d": 499565,
+        "likes": 4515,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-12-11",
@@ -5446,8 +5492,8 @@
       "thinkingmachines/Inkling-2-Small": {
         "repo_id": "thinkingmachines/Inkling-2-Small",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-        "downloads_30d": 240551,
-        "likes": 746,
+        "downloads_30d": 232258,
+        "likes": 751,
         "gated": false,
         "license": "apache-2.0",
         "last_modified": "2026-11-20",
@@ -5457,7 +5503,7 @@
       "thinkingmachines/Inkling-Small": {
         "repo_id": "thinkingmachines/Inkling-Small",
         "url": "https://huggingface.co/thinkingmachines/Inkling-Small",
-        "downloads_30d": 104574,
+        "downloads_30d": 104718,
         "likes": 438,
         "gated": false,
         "license": "apache-2.0",
@@ -5470,7 +5516,7 @@
       "LLM-Research/gemma-3-27b-it": {
         "repo_id": "LLM-Research/gemma-3-27b-it",
         "url": "https://modelscope.cn/models/LLM-Research/gemma-3-27b-it",
-        "downloads": 159866,
+        "downloads": 159886,
         "stars": 57,
         "license": "gemma",
         "last_modified": "2025-03-21",
@@ -5480,7 +5526,7 @@
       "LLM-Research/Llama-3.2-3B-Instruct": {
         "repo_id": "LLM-Research/Llama-3.2-3B-Instruct",
         "url": "https://modelscope.cn/models/LLM-Research/Llama-3.2-3B-Instruct",
-        "downloads": 74599,
+        "downloads": 74669,
         "stars": 53,
         "license": "llama3.2",
         "last_modified": "2025-02-26",
@@ -5490,8 +5536,8 @@
       "Qwen/Qwen3-32B": {
         "repo_id": "Qwen/Qwen3-32B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-32B",
-        "downloads": 5246665,
-        "stars": 448,
+        "downloads": 5262605,
+        "stars": 451,
         "license": "apache-2.0",
         "last_modified": "2025-07-26",
         "download_cmd": "modelscope download --model Qwen/Qwen3-32B",
@@ -5500,7 +5546,7 @@
       "LLM-Research/Llama-4-Maverick-17B-128E-Instruct": {
         "repo_id": "LLM-Research/Llama-4-Maverick-17B-128E-Instruct",
         "url": "https://modelscope.cn/models/LLM-Research/Llama-4-Maverick-17B-128E-Instruct",
-        "downloads": 16978,
+        "downloads": 16980,
         "stars": 8,
         "license": "other",
         "last_modified": "2025-04-11",
@@ -5510,7 +5556,7 @@
       "LLM-Research/phi-4": {
         "repo_id": "LLM-Research/phi-4",
         "url": "https://modelscope.cn/models/LLM-Research/phi-4",
-        "downloads": 8455,
+        "downloads": 8463,
         "stars": 27,
         "license": "mit",
         "last_modified": "2026-07-21",
@@ -5520,7 +5566,7 @@
       "Qwen/Qwen3-14B": {
         "repo_id": "Qwen/Qwen3-14B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-14B",
-        "downloads": 1287764,
+        "downloads": 1289864,
         "stars": 143,
         "license": "apache-2.0",
         "last_modified": "2025-07-26",
@@ -5530,8 +5576,8 @@
       "Qwen/Qwen3-8B": {
         "repo_id": "Qwen/Qwen3-8B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-8B",
-        "downloads": 9328757,
-        "stars": 550,
+        "downloads": 9332183,
+        "stars": 556,
         "license": "apache-2.0",
         "last_modified": "2025-07-26",
         "download_cmd": "modelscope download --model Qwen/Qwen3-8B",
@@ -5540,8 +5586,8 @@
       "Qwen/Qwen3-235B-A22B": {
         "repo_id": "Qwen/Qwen3-235B-A22B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-235B-A22B",
-        "downloads": 975916,
-        "stars": 260,
+        "downloads": 976531,
+        "stars": 261,
         "license": "apache-2.0",
         "last_modified": "2025-07-26",
         "download_cmd": "modelscope download --model Qwen/Qwen3-235B-A22B",
@@ -5550,8 +5596,8 @@
       "Qwen/Qwen2.5-Coder-32B-Instruct": {
         "repo_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
         "url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-32B-Instruct",
-        "downloads": 326863,
-        "stars": 167,
+        "downloads": 327366,
+        "stars": 169,
         "license": "apache-2.0",
         "last_modified": "2025-03-07",
         "download_cmd": "modelscope download --model Qwen/Qwen2.5-Coder-32B-Instruct",
@@ -5560,8 +5606,8 @@
       "mistralai/Mistral-Large-Instruct-2407": {
         "repo_id": "mistralai/Mistral-Large-Instruct-2407",
         "url": "https://modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407",
-        "downloads": 76836,
-        "stars": 33,
+        "downloads": 76838,
+        "stars": 34,
         "license": "other",
         "last_modified": "2025-07-28",
         "download_cmd": "modelscope download --model mistralai/Mistral-Large-Instruct-2407",
@@ -5570,8 +5616,8 @@
       "deepseek-ai/DeepSeek-R1": {
         "repo_id": "deepseek-ai/DeepSeek-R1",
         "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1",
-        "downloads": 932687,
-        "stars": 1482,
+        "downloads": 932941,
+        "stars": 1486,
         "license": "mit",
         "last_modified": "2025-03-07",
         "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-R1",
@@ -5580,7 +5626,7 @@
       "deepseek-ai/DeepSeek-V3-0324": {
         "repo_id": "deepseek-ai/DeepSeek-V3-0324",
         "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3-0324",
-        "downloads": 37713,
+        "downloads": 37964,
         "stars": 310,
         "license": "mit",
         "last_modified": "2025-03-25",
@@ -5590,7 +5636,7 @@
       "MiniMax/MiniMax-M2.5": {
         "repo_id": "MiniMax/MiniMax-M2.5",
         "url": "https://modelscope.cn/models/MiniMax/MiniMax-M2.5",
-        "downloads": 377878,
+        "downloads": 378244,
         "stars": 246,
         "license": "other",
         "last_modified": "2026-11-25",
@@ -5600,8 +5646,8 @@
       "Qwen/Qwen3.5-9B": {
         "repo_id": "Qwen/Qwen3.5-9B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3.5-9B",
-        "downloads": 3598684,
-        "stars": 372,
+        "downloads": 3606479,
+        "stars": 376,
         "license": "apache-2.0",
         "last_modified": "2026-07-18",
         "download_cmd": "modelscope download --model Qwen/Qwen3.5-9B",
@@ -5610,8 +5656,8 @@
       "Qwen/Qwen3.5-122B-A10B": {
         "repo_id": "Qwen/Qwen3.5-122B-A10B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3.5-122B-A10B",
-        "downloads": 420905,
-        "stars": 130,
+        "downloads": 422315,
+        "stars": 131,
         "license": "apache-2.0",
         "last_modified": "2026-04-24",
         "download_cmd": "modelscope download --model Qwen/Qwen3.5-122B-A10B",
@@ -5620,8 +5666,8 @@
       "ZhipuAI/GLM-5": {
         "repo_id": "ZhipuAI/GLM-5",
         "url": "https://modelscope.cn/models/ZhipuAI/GLM-5",
-        "downloads": 1024904,
-        "stars": 425,
+        "downloads": 1026424,
+        "stars": 427,
         "license": "mit",
         "last_modified": "2026-08-11",
         "download_cmd": "modelscope download --model ZhipuAI/GLM-5",
@@ -5630,8 +5676,8 @@
       "Qwen/Qwen3.5-27B": {
         "repo_id": "Qwen/Qwen3.5-27B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3.5-27B",
-        "downloads": 2066552,
-        "stars": 274,
+        "downloads": 2067116,
+        "stars": 278,
         "license": "apache-2.0",
         "last_modified": "2026-11-20",
         "download_cmd": "modelscope download --model Qwen/Qwen3.5-27B",
@@ -5640,8 +5686,8 @@
       "Qwen/Qwen3.6-35B-A3B": {
         "repo_id": "Qwen/Qwen3.6-35B-A3B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3.6-35B-A3B",
-        "downloads": 730281,
-        "stars": 311,
+        "downloads": 733101,
+        "stars": 313,
         "license": "apache-2.0",
         "last_modified": "2026-11-07",
         "download_cmd": "modelscope download --model Qwen/Qwen3.6-35B-A3B",
@@ -5650,7 +5696,7 @@
       "deepseek-ai/DeepSeek-V3.2": {
         "repo_id": "deepseek-ai/DeepSeek-V3.2",
         "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3.2",
-        "downloads": 524026,
+        "downloads": 525275,
         "stars": 512,
         "license": null,
         "last_modified": "2025-12-01",
@@ -5660,7 +5706,7 @@
       "moonshotai/Kimi-K2.5": {
         "repo_id": "moonshotai/Kimi-K2.5",
         "url": "https://modelscope.cn/models/moonshotai/Kimi-K2.5",
-        "downloads": 273017,
+        "downloads": 274288,
         "stars": 307,
         "license": "other",
         "last_modified": "2026-11-25",
@@ -5670,8 +5716,8 @@
       "MiniMax/MiniMax-M3.1-Flash": {
         "repo_id": "MiniMax/MiniMax-M3.1-Flash",
         "url": "https://modelscope.cn/models/MiniMax/MiniMax-M3.1-Flash",
-        "downloads": 12151,
-        "stars": 426,
+        "downloads": 12596,
+        "stars": 433,
         "license": "other",
         "last_modified": "2026-11-05",
         "download_cmd": "modelscope download --model MiniMax/MiniMax-M3.1-Flash",
@@ -5680,8 +5726,8 @@
       "Qwen/Qwen3-4B-Instruct-2507": {
         "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-4B-Instruct-2507",
-        "downloads": 826199,
-        "stars": 137,
+        "downloads": 827046,
+        "stars": 140,
         "license": "apache-2.0",
         "last_modified": "2025-09-17",
         "download_cmd": "modelscope download --model Qwen/Qwen3-4B-Instruct-2507",
@@ -5690,8 +5736,8 @@
       "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
         "repo_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "url": "https://modelscope.cn/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-        "downloads": 792883,
-        "stars": 211,
+        "downloads": 793201,
+        "stars": 213,
         "license": "apache-2.0",
         "last_modified": "2025-12-03",
         "download_cmd": "modelscope download --model Qwen/Qwen3-Coder-30B-A3B-Instruct",
@@ -5700,8 +5746,8 @@
       "XingChen-AGI/Xing4.1-Preview": {
         "repo_id": "XingChen-AGI/Xing4.1-Preview",
         "url": "https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview",
-        "downloads": 48348,
-        "stars": 295,
+        "downloads": 48447,
+        "stars": 308,
         "license": null,
         "last_modified": "2026-12-09",
         "download_cmd": "modelscope download --model XingChen-AGI/Xing4.1-Preview",
@@ -5710,8 +5756,8 @@
       "Qwen/Qwen3.8-27B": {
         "repo_id": "Qwen/Qwen3.8-27B",
         "url": "https://modelscope.cn/models/Qwen/Qwen3.8-27B",
-        "downloads": 1162499,
-        "stars": 1983,
+        "downloads": 1166038,
+        "stars": 1987,
         "license": "apache-2.0",
         "last_modified": "2026-11-07",
         "download_cmd": "modelscope download --model Qwen/Qwen3.8-27B",
@@ -5720,8 +5766,8 @@
       "baidu/ERNIE-5.5-Flash-Preview": {
         "repo_id": "baidu/ERNIE-5.5-Flash-Preview",
         "url": "https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview",
-        "downloads": 1605,
-        "stars": 200,
+        "downloads": 1626,
+        "stars": 213,
         "license": "apache-2.0",
         "last_modified": "2026-12-07",
         "download_cmd": "modelscope download --model baidu/ERNIE-5.5-Flash-Preview",
@@ -5730,8 +5776,8 @@
       "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
         "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "downloads": 67605,
-        "stars": 1523,
+        "downloads": 68045,
+        "stars": 1528,
         "license": "mit",
         "last_modified": "2026-11-10",
         "download_cmd": "modelscope download --model deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -5740,8 +5786,8 @@
       "google/cellgemma-e4b": {
         "repo_id": "google/cellgemma-e4b",
         "url": "https://modelscope.cn/models/google/cellgemma-e4b",
-        "downloads": 4156,
-        "stars": 138,
+        "downloads": 4336,
+        "stars": 150,
         "license": "apache-2.0",
         "last_modified": "2026-12-01",
         "download_cmd": "modelscope download --model google/cellgemma-e4b",
@@ -5750,8 +5796,8 @@
       "meituan-longcat/LongCat-2.5": {
         "repo_id": "meituan-longcat/LongCat-2.5",
         "url": "https://modelscope.cn/models/meituan-longcat/LongCat-2.5",
-        "downloads": 1005,
-        "stars": 179,
+        "downloads": 1015,
+        "stars": 183,
         "license": "mit",
         "last_modified": "2026-11-10",
         "download_cmd": "modelscope download --model meituan-longcat/LongCat-2.5",
@@ -5760,8 +5806,8 @@
       "moonshotai/Kimi-K3.1-Pro": {
         "repo_id": "moonshotai/Kimi-K3.1-Pro",
         "url": "https://modelscope.cn/models/moonshotai/Kimi-K3.1-Pro",
-        "downloads": 24782,
-        "stars": 588,
+        "downloads": 25086,
+        "stars": 603,
         "license": "other",
         "last_modified": "2026-11-25",
         "download_cmd": "modelscope download --model moonshotai/Kimi-K3.1-Pro",
@@ -5770,8 +5816,8 @@
       "mistralai/Mistral-Large-4-1T-A52B": {
         "repo_id": "mistralai/Mistral-Large-4-1T-A52B",
         "url": "https://modelscope.cn/models/mistralai/Mistral-Large-4-1T-A52B",
-        "downloads": 1893,
-        "stars": 261,
+        "downloads": 1899,
+        "stars": 267,
         "license": "other",
         "last_modified": "2026-11-24",
         "download_cmd": "modelscope download --model mistralai/Mistral-Large-4-1T-A52B",
@@ -5780,8 +5826,8 @@
       "nanbeige/Nanbeige4.3-3B": {
         "repo_id": "nanbeige/Nanbeige4.3-3B",
         "url": "https://modelscope.cn/models/nanbeige/Nanbeige4.3-3B",
-        "downloads": 779,
-        "stars": 193,
+        "downloads": 949,
+        "stars": 214,
         "license": "apache-2.0",
         "last_modified": "2026-12-12",
         "download_cmd": "modelscope download --model nanbeige/Nanbeige4.3-3B",
@@ -5790,8 +5836,8 @@
       "openai-mirror/gpt-oss-120b": {
         "repo_id": "openai-mirror/gpt-oss-120b",
         "url": "https://modelscope.cn/models/openai-mirror/gpt-oss-120b",
-        "downloads": 400115,
-        "stars": 105,
+        "downloads": 400651,
+        "stars": 106,
         "license": "apache-2.0",
         "last_modified": "2025-08-27",
         "download_cmd": "modelscope download --model openai-mirror/gpt-oss-120b",
@@ -5800,8 +5846,8 @@
       "thinkingmachines/Inkling-2-Small": {
         "repo_id": "thinkingmachines/Inkling-2-Small",
         "url": "https://modelscope.cn/models/thinkingmachines/Inkling-2-Small",
-        "downloads": 1040,
-        "stars": 147,
+        "downloads": 1065,
+        "stars": 151,
         "license": "apache-2.0",
         "last_modified": "2026-11-21",
         "download_cmd": "modelscope download --model thinkingmachines/Inkling-2-Small",
