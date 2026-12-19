@@ -1,10 +1,10 @@
 name: Daily Sync LLM Ladder Data
 
 on:
-  schedule:
-    # 每天 UTC 02:00 运行（即北京时间每天上午 10:00）
-    - cron: '0 2 * * *'
-  # 支持随时在 GitHub 网页端手动点击 "Run workflow" 立即更新
+  # 每日定时已停用（2026-12-19）：仓库未开启「Allow GitHub Actions to
+  # create and approve pull requests」，定时运行每天在建 PR 一步失败；
+  # 日常数据同步由首尔服务器每小时流水线负责。此处只留手动触发，
+  # 手动运行前请先在仓库 Settings → Actions → General 打开上述开关。
   workflow_dispatch:
 
 permissions:
