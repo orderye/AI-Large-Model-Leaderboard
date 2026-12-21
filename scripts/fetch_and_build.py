@@ -75,6 +75,7 @@ FLAGSHIP_PREFIXES = (
     "qwen/",
     "x-ai/",
     "meta-llama/",
+    "meta/",
     "z-ai/",
     "moonshotai/",
     "bytedance/",
