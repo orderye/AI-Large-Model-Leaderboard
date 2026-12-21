@@ -6246,3 +6246,61 @@ models:
     distilled_variants: []
   badges:
   - 新入榜待复核
+- id: meta-muse-glimmer-1-5
+  name: Meta Muse Glimmer 1.5 30B
+  provider: Meta
+  release_date: '2026-12-18'
+  tier_column: edge_local
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - muse-glimmer-1.5
+    openrouter:
+    - meta/muse-glimmer-1.5
+    aa:
+    - muse-glimmer-1.5
+    arena:
+    - muse-glimmer-1.5
+    livebench:
+    - muse-glimmer-1.5
+    swebench:
+    - muse-glimmer-1.5
+    livecodebench:
+    - muse-glimmer-1.5
+    chinese:
+    - muse-glimmer-1.5
+    multimodal:
+    - muse-glimmer-1.5
+  consumer_meta:
+    one_liner: Meta 2026-12-18 发布 30B 稠密开源多模态模型，文本、图像、视频输入，单张消费级 GPU 可本地运行，手动入榜文案待复核。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 24G显卡本地跑
+    - 本地多模态
+    - 编程智能体
+    not_for:
+    - 旗舰级深度推理
+    official_url: https://meta.ai
+  dev_meta:
+    is_open_weights: true
+    license: Apache 2.0
+    params_total_b: 30
+    params_active_b: 30
+    context_window_k: 1048
+    api_pricing_usd_per_1m:
+      input: 0.3
+      output: 1.2
+    speed_tps: null
+    ttft_sec: null
+  local_deploy:
+    can_run_local: true
+    min_vram_gb_q4: 24
+    ollama_cmd: null
+    vllm_cmd: null
+    distilled_variants: []
+  badges:
+  - 新入榜待复核
+  - 24G显存可跑
+  - 本地多模态
+  - 开源可本地
