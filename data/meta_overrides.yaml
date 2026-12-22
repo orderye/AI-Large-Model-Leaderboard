@@ -6356,3 +6356,58 @@ models:
     distilled_variants: []
   badges:
   - 新入榜待复核
+- id: claude-sonnet-5.6
+  name: Claude Sonnet 5.6
+  provider: Anthropic
+  release_date: '2026-12-21'
+  tier_column: overseas_closed
+  supports_multimodal: true
+  aliases:
+    commandcode:
+    - claude-sonnet-5.6
+    openrouter:
+    - anthropic/claude-sonnet-5.6
+    aa:
+    - claude-sonnet-5.6
+    arena:
+    - claude-sonnet-5.6
+    livebench:
+    - claude-sonnet-5.6
+    swebench:
+    - claude-sonnet-5.6
+    livecodebench:
+    - claude-sonnet-5.6
+    chinese:
+    - claude-sonnet-5.6
+    multimodal:
+    - claude-sonnet-5.6
+  consumer_meta:
+    one_liner: Anthropic 2026-12-21 发布新一代 Sonnet 主力，已是多数套餐与提供商上的默认 Sonnet 模型，手动入榜文案待复核。
+    access_type: proxy_needed
+    has_free_tier: true
+    best_for:
+    - 日常编程
+    - Agent 编排
+    - 自然写作
+    - 长文档分析
+    not_for:
+    - 国内免代理直连
+    official_url: https://claude.ai
+  dev_meta:
+    is_open_weights: false
+    license: Proprietary
+    params_total_b: null
+    params_active_b: null
+    context_window_k: 1000
+    api_pricing_usd_per_1m:
+      input: 2.0
+      output: 10.0
+    speed_tps: null
+    ttft_sec: null
+  local_deploy:
+    can_run_local: false
+    min_vram_gb_q4: null
+    distilled_variants: []
+  badges:
+  - 新入榜待复核
+  - 百万上下文
