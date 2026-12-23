@@ -223,9 +223,18 @@ P_perf = 85% · Σ wᵢ·sᵢ  +  15% · exp( Σ wᵢ·ln sᵢ )
 │   ├── sync_report.md            # [脚本生成] 数据源状态 + 分布审核 + 稳健性审核
 │   └── new_models_radar.md       # [脚本生成] 近 14 天未收录旗舰模型
 ├── docs/评分基线与审核流程.md      # 基线 / 准则 / 审核 / 流程
-├── public/data/models.json        # 前端读取镜像（与 data/ 同源）
+├── public/
+│   ├── data/models.json           # 前端读取镜像（与 data/ 同源）
+│   ├── leaderboard-data.json      # [脚本生成] 精简结构化副本（SEO / AI 搜索）
+│   ├── og-image.png               # [脚本生成] Open Graph 分享图 1200×630
+│   ├── favicon.svg                # 站点图标
+│   ├── robots.txt                 # 爬虫规则（含 AI 搜索爬虫显式放行）
+│   ├── sitemap.xml                # [脚本生成] 站点地图（视图/维度/模型详情）
+│   └── llms.txt                   # [脚本生成] AI 助手摘要文件
 ├── scripts/
 │   ├── fetch_and_build.py         # 采集 → 归一化 → 加权 → 审核
+│   ├── seo_generate.py            # [npm run seo:data] 由 models.json 生成 SEO 资产
+│   ├── postbuild-seo.mjs          # 构建后校验 dist 元信息对齐
 │   └── sources/                   # 各数据源适配器
 └── src/                           # Vite + React + TypeScript + Tailwind 前端
 ```
@@ -243,7 +252,26 @@ P_perf = 85% · Σ wᵢ·sᵢ  +  15% · exp( Σ wᵢ·ln sᵢ )
 
 ---
 
-## 12. 已知局限
+## 12. 搜索引擎与 AI 搜索优化
+
+规范地址：`https://orderye.github.io/AI-Large-Model-Leaderboard/`。页面为单页应用静态基线优化，前端状态经 URL 参数同步（`?view=`、`?dimension=`、`?mode=`、`?model=`、`?q=`、`?vram=`、`?archived=`、`?lang=en`），切换视图、维度、模式与模型详情时同步更新文档标题与 canonical，深链接可被索引与分享。
+
+| 事项 | 内容 |
+| --- | --- |
+| 元信息 | 标题、描述、关键词、robots（`index, follow, max-image-preview:large`）、canonical、hreflang（zh-CN / en / x-default）、Open Graph、Twitter Card、`og:image` 为 1200×630 分享图 |
+| 结构化数据 | JSON-LD `@graph`：WebSite、Organization、WebPage、Dataset（含 models.json / leaderboard-data.json / llms.txt 三种分发）、综合战力 Top 10 ItemList、FAQPage |
+| 爬虫规则 | `robots.txt` 全站放行并显式放行 GPTBot、OAI-SearchBot、ChatGPT-User、ClaudeBot、PerplexityBot、Google-Extended、Applebot-Extended、CCBot 等 AI 搜索爬虫，声明 sitemap |
+| 站点地图 | `sitemap.xml`（115 条）：根地址 × 1、视图 × 3、维度 × 8、极客维度 × 8、数据文件 × 2、模型详情（`?model=`）× 92，`lastmod` 取数据同步日期 |
+| AI 搜索摘要 | `llms.txt`：站点说明、数据源表、归一化方法、选型/极客/AA 三份 Top 10 表格与详情直达链接，供 AI 助手抓取引用 |
+| 结构化数据副本 | `leaderboard-data.json`：113 款模型的精简 JSON（七维分、原始基准、价格、上下文、速度、详情 URL） |
+| 页面文本 | 尾部「榜单说明与数据来源」区陈述数据源、归一化原则、维度构成、数据同步日期与数据/文档链接，为弱渲染抓取器提供可读文本 |
+| 维护方式 | 数据同步后运行 `npm run seo:data`（`scripts/seo_generate.py`）重新生成 og-image、sitemap、llms.txt 与 leaderboard-data.json；构建命令 `npm run build` 末尾自动校验 dist 元信息 |
+
+后续扩展项（独立任务）：构建时预渲染各维度静态文本快照，供百度等弱渲染搜索引擎直接索引完整榜单文本。
+
+---
+
+## 13. 已知局限
 
 1. **GDPval 覆盖不全**：Command Code 只收录约 117 款，国内闭源与归档模型的办公分是估值（详情页标注 `estimated`）。
 2. **AA 依赖 Key**：未配置官方 API 时用镜像 + 种子，长尾模型可能有 ±2 分差异。

@@ -1,6 +1,6 @@
 import { toPng } from 'html-to-image';
 import { AlertTriangle } from 'lucide-react';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { AaRankingTable } from './components/AaRankingTable';
 import { FilterToolbar } from './components/FilterToolbar';
 import { HeaderBar } from './components/HeaderBar';
@@ -19,24 +19,29 @@ import type {
   ViewLayout,
 } from './types/model';
 import { computeLadderLayout, getActiveScore } from './utils/ladderLayout';
+import { applySeo } from './utils/seo';
 import { showToast } from './utils/toast';
+import { parseUrlState, serializeUrlState } from './utils/urlState';
 import { matchModelVram } from './utils/vramFilter';
 
 export default function App() {
   const { dataset, loading, error } = useModelsData();
   const { theme, toggleTheme } = useTheme();
 
-  const [viewLayout, setViewLayout] = useState<ViewLayout>('ladder');
-  const [mode, setMode] = useState<AudienceMode>('consumer');
-  const [dimension, setDimension] = useState<DimensionKey>('overall');
-  const [selectedVramGb, setSelectedVramGb] = useState<number | null>(null);
-  const [searchQuery, setSearchQuery] = useState('');
-  const [showArchived, setShowArchived] = useState(false);
+  const initialUrl = useMemo(() => parseUrlState(), []);
+
+  const [viewLayout, setViewLayout] = useState<ViewLayout>(initialUrl.view);
+  const [mode, setMode] = useState<AudienceMode>(initialUrl.mode);
+  const [dimension, setDimension] = useState<DimensionKey>(initialUrl.dimension);
+  const [selectedVramGb, setSelectedVramGb] = useState<number | null>(initialUrl.vram);
+  const [searchQuery, setSearchQuery] = useState(initialUrl.query);
+  const [showArchived, setShowArchived] = useState(initialUrl.archived);
+  const [lang] = useState<string | null>(initialUrl.lang);
 
   const [anchorModelId, setAnchorModelId] = useState<string | null>(null);
   const [pkIds, setPkIds] = useState<string[]>([]);
   const [isPkModalOpen, setIsPkModalOpen] = useState(false);
-  const [detailModel, setDetailModel] = useState<LLMModel | null>(null);
+  const [detailModelId, setDetailModelId] = useState<string | null>(initialUrl.modelId);
   const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
   const [isExporting, setIsExporting] = useState(false);
 
@@ -116,6 +121,69 @@ export default function App() {
         .filter((m): m is LLMModel => Boolean(m)),
     [pkIds, allModels]
   );
+
+  const detailModel = useMemo(
+    () =>
+      detailModelId
+        ? (allModels.find((m) => m.id === detailModelId) ?? null)
+        : null,
+    [detailModelId, allModels]
+  );
+
+  const handleSelectDetail = (model: LLMModel | null) => {
+    setDetailModelId(model?.id ?? null);
+  };
+
+  // URL ↔ state 同步：视图/维度/模式/模型详情等可深链接；搜索词防抖写入，历史防污染
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      const next = serializeUrlState({
+        view: viewLayout,
+        mode,
+        dimension,
+        modelId: detailModelId,
+        query: searchQuery,
+        vram: selectedVramGb,
+        archived: showArchived,
+        lang,
+      });
+      const current = window.location.pathname + window.location.search;
+      if (next !== current) {
+        window.history.replaceState(null, '', next);
+      }
+    }, 300);
+    return () => window.clearTimeout(t);
+  }, [
+    viewLayout,
+    mode,
+    dimension,
+    detailModelId,
+    searchQuery,
+    selectedVramGb,
+    showArchived,
+    lang,
+  ]);
+
+  // 浏览器前进/后退时从 URL 恢复状态
+  useEffect(() => {
+    const onPop = () => {
+      const s = parseUrlState();
+      setViewLayout(s.view);
+      setMode(s.mode);
+      setDimension(s.dimension);
+      setDetailModelId(s.modelId);
+      setSelectedVramGb(s.vram);
+      setSearchQuery(s.query);
+      setShowArchived(s.archived);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  // 动态标题与 canonical：视图/维度/模型详情切换时同步文档元信息
+  useEffect(() => {
+    applySeo({ view: viewLayout, mode, dimension, detailModel, lang });
+  }, [viewLayout, mode, dimension, detailModel, lang]);
 
   const handleToggleAnchor = (model: LLMModel) => {
     setAnchorModelId((prev) => (prev === model.id ? null : model.id));
@@ -281,7 +349,7 @@ export default function App() {
           anchorScore={anchorScore}
           pkModels={pkModels}
           selectedVramGb={selectedVramGb}
-          onSelectDetail={setDetailModel}
+          onSelectDetail={handleSelectDetail}
           onToggleAnchor={handleToggleAnchor}
           onTogglePk={handleTogglePk}
         />
@@ -302,11 +370,53 @@ export default function App() {
           anchorModel={anchorModel}
           pkModels={pkModels}
           selectedVramGb={selectedVramGb}
-          onSelectDetail={setDetailModel}
+          onSelectDetail={handleSelectDetail}
           onToggleAnchor={handleToggleAnchor}
           onTogglePk={handleTogglePk}
         />
       )}
+
+      <footer className="mx-auto max-w-[1440px] px-4 pb-28 sm:px-6">
+        <section
+          aria-label="榜单说明与数据来源"
+          className="rounded-2xl border border-line-1 bg-surface-1 px-5 py-5 text-sm leading-relaxed text-ink-3"
+        >
+          <h2 className="text-sm font-bold text-ink-1">
+            AI 大模型天梯榜（LLM Leaderboard 2026）· {dataset.model_count} 款模型同尺排行
+          </h2>
+          <p className="mt-2">
+            本榜把 Artificial Analysis Intelligence Index（含 GPQA、MMLU-Pro、HLE、AIME、MATH-500、Coding Index、SciCode）、LMArena（Text / 中文 / Vision Elo）、LiveBench、SWE-bench Verified（单次尝试）、LiveCodeBench、Command Code GDPval（人类专家≈1450）与 OpenRouter 价格数据逐源归一化到同一把尺子：60 分恒等于数据源中位数、84 分恒等于前 5%，头部经软顶压缩防虚高，维度合成以几何均值约束偏科、缺项按覆盖度向先验收缩。当前在榜 {dataset.model_count} 款（含历史归档
+            {archivedCount} 款），综合战力（选型版）前三为 Claude Opus 5.6、GPT-6.3 Astra、Claude Opus 5.5。
+          </p>
+          <p className="mt-2">
+            八个维度：综合战力（选型版 62% 硬核性能指数 + 18% Arena + 12% 中文 + 8% 多模态；极客版 80% 极客性能 + 8% Arena + 8% 速度 + 4% 上下文）、AA 智力榜、编程开发、逻辑推理、中文写作、多模态视觉、办公文档、API 性价比。选型版面向大众选型，极客版面向开发者工程视角（含显存过滤与本地部署信息）。数据同步于{' '}
+            <span className="font-mono tabular-nums">{dataset.updated_date}</span>
+            {' '}，评分版本 {dataset.scoring_version ?? 'v2.6'}。
+          </p>
+          <nav aria-label="数据与文档链接" className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+            <a className="underline-offset-2 hover:underline" href="./data/models.json">
+              完整数据 models.json
+            </a>
+            <a className="underline-offset-2 hover:underline" href="./leaderboard-data.json">
+              结构化副本 leaderboard-data.json
+            </a>
+            <a className="underline-offset-2 hover:underline" href="./llms.txt">
+              AI 摘要 llms.txt
+            </a>
+            <a className="underline-offset-2 hover:underline" href="./sitemap.xml">
+              站点地图 sitemap.xml
+            </a>
+            <a
+              className="underline-offset-2 hover:underline"
+              href="https://github.com/orderye/AI-Large-Model-Leaderboard"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              GitHub 仓库（含评分方法说明）
+            </a>
+          </nav>
+        </section>
+      </footer>
 
       <ModelDetailModal
         key={detailModel?.id ?? 'closed'}
@@ -315,7 +425,7 @@ export default function App() {
         initialMode={mode}
         isAnchor={detailModel ? anchorModelId === detailModel.id : false}
         isPkSelected={detailModel ? pkIds.includes(detailModel.id) : false}
-        onClose={() => setDetailModel(null)}
+        onClose={() => handleSelectDetail(null)}
         onToggleAnchor={handleToggleAnchor}
         onTogglePk={handleTogglePk}
       />

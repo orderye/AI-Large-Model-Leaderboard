@@ -6,10 +6,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/postbuild-seo.mjs",
     "preview": "vite preview",
     "sync:data": "python3 scripts/fetch_and_build.py --offline-cache",
-    "sync:live": "python3 scripts/fetch_and_build.py"
+    "sync:live": "python3 scripts/fetch_and_build.py",
+    "seo:data": "python3 scripts/seo_generate.py"
   },
   "dependencies": {
     "html-to-image": "^1.11.13",
