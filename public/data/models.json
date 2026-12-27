@@ -4,7 +4,7 @@
   "updated_date": "2026-12-26",
   "model_count": 114,
   "sync_mode": "live",
-  "scoring_version": "v2.6-office-gdpval-c",
+  "scoring_version": "v2.6-office-gdpval-d",
   "audit_passed": true,
   "sources": {
     "openrouter": {
