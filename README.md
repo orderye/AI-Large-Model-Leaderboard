@@ -2,7 +2,7 @@
 
 一个把公开基准换算成**同一把尺子**的模型排行榜：8 个数据源、7 个评测维度、双视角总分，外加一套可复核的权重矩阵与自动审核。
 
-当前口径：`scoring_version = v2.6-office-gdpval-c` · 在榜 107 款（87 款 2026 主力 + 20 款历史归档）。
+当前口径：`scoring_version = v2.6-office-gdpval-d` · 在榜 107 款（87 款 2026 主力 + 20 款历史归档）。
 
 ---
 
@@ -199,7 +199,7 @@ P_perf = 85% · Σ wᵢ·sᵢ  +  15% · exp( Σ wᵢ·ln sᵢ )
 | 硬核性能指数 | 54–66 | 74–84 | 84–92 | 0–4 |
 | AA 智力（标化） | 54–66 | 74–84 | 84–92 | 0–4 |
 | 逻辑推理 | 56–68 | 74–86 | 84–92 | 0–6 |
-| 编程开发 | 56–68 | 74–84 | 84–92 | 0–6 |
+| 编程开发 | 56–68 | 74–85 | 84–92 | 0–6 |
 | 中文写作 | 54–68 | 72–84 | 80–90 | 0–4 |
 | 多模态视觉 | 54–68 | 72–84 | 82–92 | 0–6 |
 | 办公文档 | 52–68 | 72–86 | 82–92 | 0–6 |
@@ -261,9 +261,9 @@ P_perf = 85% · Σ wᵢ·sᵢ  +  15% · exp( Σ wᵢ·ln sᵢ )
 | 元信息 | 标题、描述、关键词、robots（`index, follow, max-image-preview:large`）、canonical、hreflang（zh-CN / en / x-default）、Open Graph、Twitter Card、`og:image` 为 1200×630 分享图 |
 | 结构化数据 | JSON-LD `@graph`：WebSite、Organization、WebPage、Dataset（含 models.json / leaderboard-data.json / llms.txt 三种分发）、综合战力 Top 10 ItemList、FAQPage |
 | 爬虫规则 | `robots.txt` 全站放行并显式放行 GPTBot、OAI-SearchBot、ChatGPT-User、ClaudeBot、PerplexityBot、Google-Extended、Applebot-Extended、CCBot 等 AI 搜索爬虫，声明 sitemap |
-| 站点地图 | `sitemap.xml`（115 条）：根地址 × 1、视图 × 3、维度 × 8、极客维度 × 8、数据文件 × 2、模型详情（`?model=`）× 92，`lastmod` 取数据同步日期 |
+| 站点地图 | `sitemap.xml`（116 条）：根地址 × 1、视图 × 3、维度 × 8、极客维度 × 8、数据文件 × 2、模型详情（`?model=`）× 93，`lastmod` 取数据同步日期 |
 | AI 搜索摘要 | `llms.txt`：站点说明、数据源表、归一化方法、选型/极客/AA 三份 Top 10 表格与详情直达链接，供 AI 助手抓取引用 |
-| 结构化数据副本 | `leaderboard-data.json`：113 款模型的精简 JSON（七维分、原始基准、价格、上下文、速度、详情 URL） |
+| 结构化数据副本 | `leaderboard-data.json`：114 款模型的精简 JSON（七维分、原始基准、价格、上下文、速度、详情 URL） |
 | 页面文本 | 尾部「榜单说明与数据来源」区陈述数据源、归一化原则、维度构成、数据同步日期与数据/文档链接，为弱渲染抓取器提供可读文本 |
 | 维护方式 | 数据同步后运行 `npm run seo:data`（`scripts/seo_generate.py`）重新生成 og-image、sitemap、llms.txt 与 leaderboard-data.json；构建命令 `npm run build` 末尾自动校验 dist 元信息 |
 
